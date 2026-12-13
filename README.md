@@ -93,3 +93,7 @@ Bug fixes, gameplay improvements, artwork and clearer instructions are welcome. 
 - **Names and marks:** [Oberin Trademark Policy](TRADEMARKS.md)
 
 Noncommercial community servers, packages, forks and asset improvements are welcome under the asset terms. Commercial asset reuse, standalone asset packs and reuse in unrelated projects require separate rights-holder permission. Bundled dependencies and third-party assets retain their own licenses and attribution. Keep the applicable notices when sharing the project.
+
+---
+
+Released in partnership with Oberin on the web
