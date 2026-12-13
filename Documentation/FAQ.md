@@ -2,11 +2,13 @@
 
 ## Why does my Mac say “Oberin Client” Not Opened?
 
-Some preview builds have a local signature but have not been notarized by Apple. macOS may show this alert the first time you open the client, the server or its local launcher.
+Starting with **v0.1.26**, the official Mac client and server apps are signed with Developer ID and notarized by Apple. Extract the complete download from the [release page](https://github.com/MatthewFrench/Oberin-Classic/releases/latest) before opening an app. macOS can still ask you to confirm opening a downloaded application.
+
+Older releases and unsigned previews may show the verification alert below. **Start Local World.command** is a separate shell script and may need its own approval, even when the server app is notarized. Check which file the alert names.
 
 <img src="images/macos-not-opened.png" width="320" alt="macOS says it could not verify Oberin Client is free of malware and offers Move to Trash or Done.">
 
-Only proceed if you recognize the file, downloaded it from the [Oberin Classic release page](https://github.com/MatthewFrench/Oberin-Classic/releases) and trust that build. If you're unsure, stop and wait for a notarized build.
+Only proceed if you recognize the file, downloaded it from the release page and trust that build. For an older app, download the current notarized release first.
 
 1. Click **Done** to dismiss the alert. **Move to Trash** removes the app.
 2. Open the **Apple menu → System Settings → Privacy & Security**.
@@ -23,6 +25,21 @@ See Apple’s [guide to opening a specific app](https://support.apple.com/guide/
 ## Why does my Mac say “The application can’t be opened” after an update?
 
 Quit the earlier client completely before opening the new one. If the earlier app is still running when you replace it in Downloads, macOS can report that the old location is busy. Extract the new download into a fresh folder and try again. If a separate verification alert appears, follow the instructions above only for a build you trust. Your saved worlds and preferences can stay in place.
+
+## Why does Start Local World.cmd close or stop during startup on Windows?
+
+**Blank window and exit code `-1073740791` on v0.1.26?** We reproduced a Windows networking startup failure with that symptom. Download a newer matching client and server together. Extract each into a fresh folder. Your saved world stays in place.
+
+Starting with **v0.1.26**, the launcher checks for essential package files, saves server output and keeps early exits or errors visible.
+
+1. Quit any other **Oberin Server** running on this computer.
+2. Download the Windows **Server** ZIP from the [release page](https://github.com/MatthewFrench/Oberin-Classic/releases). Right-click the ZIP and choose **Extract All**. Open the extracted **Oberin Server** folder. Keep its executable, DLLs, resources and subfolders together.
+3. Open **Start Local World.cmd** from that folder. Leave the console open while playing. If it reports a missing file, extract the complete ZIP again. The Release package already includes the Visual C++ runtime.
+4. If the server stops, note the displayed error and exit code. Paste `%LOCALAPPDATA%\Oberin\Local World startup.log` into File Explorer's address bar and open the file with Notepad. Copy the relevant lines before trying again, because the next launch replaces this log.
+
+The world lives in `%LOCALAPPDATA%\Oberin\Local World`. If startup got far enough, it also writes `%LOCALAPPDATA%\Oberin\Local World\Oberin Logs\Oberin Error Log`. Keep that world folder when updating or re-extracting the application.
+
+When [reporting a problem](../CONTRIBUTING.md#reporting-problems), include your Windows version, the downloaded ZIP's filename, the exit code and the last 20–30 lines around the error. Check those lines first and remove passwords, account details, player names, chat, IP addresses and personal folder names. Send only the relevant excerpt. Keep the world and Accounts folders private.
 
 ## Which server should I choose?
 
