@@ -22,6 +22,8 @@ IDENTITY = "Developer ID Application: Example Developer (EXAMPLE123)"
 FINGERPRINT = "A" * 40
 SUBMISSION_ID = "01234567-89ab-cdef-0123-456789abcdef"
 IDENTITIES = f'  1) {FINGERPRINT} "{IDENTITY}"\n     1 valid identities found\n'
+KEYCHAINS = ["/Users/runner/Library/Keychains/login.keychain-db",
+             "/Users/runner/Library/Keychains/Additional Keychain.keychain-db"]
 
 
 class SigningTests(unittest.TestCase):
@@ -71,6 +73,30 @@ class SigningTests(unittest.TestCase):
         with patch.object(signing, "run") as run, self.assertRaisesRegex(ValueError, "exact Developer ID"):
             signing.local_signing_identity("Apple Development: Example Developer")
         run.assert_not_called()
+
+    def test_ci_identity_lookup_is_scoped_to_the_imported_keychain(self):
+        with patch.object(signing, "run", return_value=IDENTITIES) as run:
+            self.assertEqual(signing.local_signing_identity(IDENTITY, Path("isolated.keychain-db")),
+                             FINGERPRINT)
+        self.assertEqual(run.call_args.args[-1], Path("isolated.keychain-db"))
+
+    def test_notarization_configuration_requires_one_complete_method(self):
+        api = dict(ASC_API_KEY_P8="private key", ASC_KEY_ID="key id")
+        apple = dict(APPLE_ID="example@example.com", APPLE_TEAM_ID="team", APPLE_APP_SPECIFIC_PASSWORD="private password")
+        for values, expected in ((api, "api"), ({**api, "ASC_ISSUER_ID": "issuer"}, "api"), (apple, "apple")):
+            with self.subTest(keys=list(values)), patch.dict(os.environ, values, clear=True):
+                self.assertEqual(signing.notarization_credentials_kind(), expected)
+        invalid = [{}, {**api, **apple}, {**api, "APPLE_ID": "example@example.com"},
+                   {**apple, "ASC_ISSUER_ID": "issuer"}]
+        invalid += [{k: v for k, v in values.items() if k != missing}
+                    for values in (api, apple) for missing in values]
+        invalid += [{"ASC_ISSUER_ID": "issuer"}, {**api, "ASC_API_KEY_P8": "   "},
+                    {**apple, "APPLE_APP_SPECIFIC_PASSWORD": "\n"}]
+        for values in invalid:
+            with self.subTest(keys=list(values)), patch.dict(os.environ, values, clear=True), \
+                    self.assertRaises(ValueError) as error:
+                signing.notarization_credentials_kind()
+            self.assertNotIn("private", str(error.exception))
 
     def test_missing_ci_secrets_fail_before_external_commands(self):
         with self.main_context(["--input-dir", "input", "--output-dir", "output"]), \
@@ -144,13 +170,21 @@ class SigningTests(unittest.TestCase):
             f"{checksum}  {name}\n" for name, checksum in entries.items()))
         return entries
 
-    def perform_signing(self, *, local=True, reject=False, fail_cleanup=False):
+    def perform_signing(self, *, local=True, reject=False, fail_cleanup=False,
+                        individual_key=False, fail_import=False, fail_restore=False,
+                        wrong_identity=False, apple_password=False, fail_apple_validation=False):
         calls = []
         def fake_run(arguments, **kwargs):
             calls.append(arguments)
             output = ""
             if arguments[:2] == ["security", "find-identity"]:
-                output = IDENTITIES
+                output = IDENTITIES if not wrong_identity else IDENTITIES.replace(IDENTITY, "Different identity")
+            if arguments == ["security", "list-keychains", "-d", "user"]:
+                output = "\n".join('    "' + path + '"' for path in KEYCHAINS)
+            if arguments == ["security", "list-keychains", "-d", "user", "-s", *KEYCHAINS] and fail_restore:
+                return subprocess.CompletedProcess(arguments, 1, "private output", "private output")
+            if arguments[:2] == ["security", "import"] and fail_import:
+                return subprocess.CompletedProcess(arguments, 1, "private output", "private output")
             if arguments[:2] == ["security", "create-keychain"]:
                 Path(arguments[-1]).touch()
             if arguments[:2] == ["security", "delete-keychain"]:
@@ -161,6 +195,8 @@ class SigningTests(unittest.TestCase):
                 Path(arguments[-1]).write_bytes(b"mock submission")
             if arguments[:3] == ["xcrun", "notarytool", "submit"]:
                 output = json.dumps(dict(status="Invalid" if reject else "Accepted", id=SUBMISSION_ID))
+            if arguments[:3] == ["xcrun", "notarytool", "store-credentials"] and fail_apple_validation:
+                return subprocess.CompletedProcess(arguments, 1, "private password", "private password")
             if arguments[:3] == ["xcrun", "stapler", "staple"]:
                 (Path(arguments[-1]) / "Contents/test-ticket").write_text("mock ticket")
             if arguments[:3] == ["xcrun", "stapler", "validate"]:
@@ -181,10 +217,29 @@ class SigningTests(unittest.TestCase):
                            MACOS_CERTIFICATE_PASSWORD="test password", MACOS_SIGNING_IDENTITY=IDENTITY,
                            ASC_API_KEY_P8="test key", ASC_KEY_ID="test key id", ASC_ISSUER_ID="test issuer",
                            GITHUB_ACTIONS="true")
+                if individual_key:
+                    del env["ASC_ISSUER_ID"]
+                if apple_password:
+                    for key in ("ASC_API_KEY_P8", "ASC_KEY_ID", "ASC_ISSUER_ID"):
+                        env.pop(key, None)
+                    env.update(APPLE_ID="example@example.com", APPLE_TEAM_ID="team", APPLE_APP_SPECIFIC_PASSWORD="private password")
             with self.main_context(arguments, env), \
                     patch.object(signing.subprocess, "run", side_effect=fake_run), \
                     patch.object(signing, "verify", return_value=entries) as verify:
-                if reject:
+                if fail_import:
+                    with self.assertRaisesRegex(RuntimeError, "Importing the protected signing certificate"):
+                        signing.main()
+                elif wrong_identity:
+                    with self.assertRaisesRegex(ValueError, "one valid matching"):
+                        signing.main()
+                elif fail_restore:
+                    with self.assertRaisesRegex(RuntimeError, "Restoring the keychain search list"):
+                        signing.main()
+                elif fail_apple_validation:
+                    with self.assertRaisesRegex(RuntimeError, "Validating the Apple notarization credentials") as error:
+                        signing.main()
+                    self.assertNotIn("private password", str(error.exception))
+                elif reject:
                     with patch("sys.stderr", new_callable=io.StringIO) as errors, \
                             self.assertRaisesRegex(RuntimeError, SUBMISSION_ID):
                         signing.main()
@@ -234,18 +289,70 @@ class SigningTests(unittest.TestCase):
     def test_ci_mode_still_imports_and_cleans_up_temporary_credentials(self):
         calls = self.perform_signing(local=False)
         self.assertEqual([args[1] for args in calls if args[0] == "security"], [
-            "create-keychain", "set-keychain-settings", "unlock-keychain", "import",
-            "set-key-partition-list", "delete-keychain"])
+            "list-keychains", "create-keychain", "set-keychain-settings", "unlock-keychain", "import",
+            "set-key-partition-list", "list-keychains", "find-identity", "delete-keychain", "list-keychains"])
+        modifications = [args for args in calls if args[:5] == ["security", "list-keychains", "-d", "user", "-s"]]
+        self.assertEqual(modifications[0][6:], KEYCHAINS)
+        self.assertEqual(modifications[-1][5:], KEYCHAINS)
         for args in calls:
             if args[:2] == ["codesign", "--force"]:
-                self.assertIn(IDENTITY, args)
+                self.assertIn(FINGERPRINT, args)
+                self.assertNotIn(IDENTITY, args)
                 self.assertIn("--keychain", args)
             if args[:3] == ["xcrun", "notarytool", "submit"]:
                 self.assertIn("--key", args)
+                self.assertIn("--issuer", args)
                 self.assertNotIn("--keychain-profile", args)
+
+    def test_ci_individual_api_key_omits_issuer(self):
+        calls = self.perform_signing(local=False, individual_key=True)
+        submits = [args for args in calls if args[:3] == ["xcrun", "notarytool", "submit"]]
+        self.assertEqual(len(submits), 2)
+        for args in submits:
+            self.assertIn("--key-id", args)
+            self.assertNotIn("--issuer", args)
+
+    def test_ci_apple_password_is_stored_once_in_the_temporary_keychain(self):
+        calls = self.perform_signing(local=False, apple_password=True)
+        stores = [args for args in calls if args[:3] == ["xcrun", "notarytool", "store-credentials"]]
+        self.assertEqual(len(stores), 1)
+        self.assertIn("--validate", stores[0])
+        self.assertEqual(stores[0][stores[0].index("--password") + 1], "private password")
+        keychain = stores[0][stores[0].index("--keychain") + 1]
+        self.assertTrue(keychain.endswith("signing.keychain-db"))
+        submits = [args for args in calls if args[:3] == ["xcrun", "notarytool", "submit"]]
+        self.assertEqual(len(submits), 2)
+        for args in submits:
+            self.assertIn("--keychain-profile", args)
+            self.assertIn("oberin-release", args)
+            self.assertIn(keychain, args)
+            for hidden in ("--password", "--apple-id", "--team-id", "--key", "--issuer", "private password"):
+                self.assertNotIn(hidden, args)
+
+    def test_ci_bad_apple_password_cleans_up_before_signing(self):
+        calls = self.perform_signing(local=False, apple_password=True, fail_apple_validation=True)
+        self.assertFalse(any(args[0] == "codesign" for args in calls))
+        self.assertEqual(calls[-1], ["security", "list-keychains", "-d", "user", "-s", *KEYCHAINS])
+        self.assertTrue(any(args[:2] == ["security", "delete-keychain"] for args in calls))
+
+    def test_ci_import_failure_restores_keychain_preferences(self):
+        calls = self.perform_signing(local=False, fail_import=True)
+        self.assertEqual(calls[-1], ["security", "list-keychains", "-d", "user", "-s", *KEYCHAINS])
+        self.assertTrue(any(args[:2] == ["security", "delete-keychain"] for args in calls))
+        self.assertFalse(any(args[0] == "codesign" for args in calls))
+
+    def test_ci_rejects_a_different_imported_identity(self):
+        calls = self.perform_signing(local=False, wrong_identity=True)
+        self.assertEqual(calls[-1], ["security", "list-keychains", "-d", "user", "-s", *KEYCHAINS])
+        self.assertFalse(any(args[0] == "codesign" for args in calls))
+
+    def test_ci_fails_if_restoring_keychain_preferences_fails(self):
+        calls = self.perform_signing(local=False, fail_restore=True)
+        self.assertEqual(calls[-1], ["security", "list-keychains", "-d", "user", "-s", *KEYCHAINS])
 
     def test_ci_cleans_up_after_rejection_and_retains_the_submission_id(self):
         calls = self.perform_signing(local=False, reject=True, fail_cleanup=True)
+        self.assertEqual(calls[-1], ["security", "list-keychains", "-d", "user", "-s", *KEYCHAINS])
         self.assertIn("delete-keychain", [args[1] for args in calls if args[0] == "security"])
         self.assertFalse(any(args[:3] == ["xcrun", "stapler", "staple"] for args in calls))
 

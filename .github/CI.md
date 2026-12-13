@@ -1,25 +1,28 @@
 # Native builds and releases
 
-[The workflow](workflows/native.yml) uses [standard GitHub-hosted runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners). Their compute is [free for public repositories](https://docs.github.com/en/billing/concepts/product-billing/github-actions). The project uses no self-hosted or larger runners. Keep Actions disabled on the private preservation repository. The public-only job condition also guards against accidental private execution.
-
-## Preparing a public repository
-
-1. Follow the [community source guide](../Documentation/COMMUNITY_SOURCE.md). Use a reviewed, clean Git history for publication. GitHub attaches the tagged tree as source downloads. Check that the historical ZIPs and private font copies are absent. The workflow checks the current checkout, not your Git history.
-2. Verify the public repository name and release URLs. Only `MatthewFrench/Oberin-Classic` may sign or publish here. Review both the YAML and `release.py` before moving to another upstream.
-3. Once the intended repository is public, enable Actions in its settings. Review Actions policy and runner availability. Configure protected release environments before using credentials.
-4. Run **Actions → Native builds and releases → Run workflow** on `main` with `release_build=true`. Check all four platforms, the combined verification job and the release preview. This never creates a tag or a release.
-5. Download and extract the packages. Confirm launch, local play and recovery. Resolve any outstanding rehearsal draft for the same version before tagging. The tagged workflow refuses to take over a draft belonging to another commit or with mismatched assets.
+Merge a pull request into `MatthewFrench/Oberin-Classic:main` to release it. [GitHub Actions](workflows/native.yml) builds the game, signs and notarizes the Mac apps and publishes the tested downloads. It uses [standard GitHub-hosted runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners), whose [compute is free for public repositories](https://docs.github.com/en/billing/concepts/product-billing/github-actions). No maintainer computer needs to be online. Apple Developer membership is separate.
 
 ## What runs
 
-| Event | Checks and artifacts |
+| Event | Result |
 | --- | --- |
-| Push to `main` or PR targeting `main` | Four Debug builds, tests and package verification. No publication or signing credentials. Public forks can use these checks. |
-| Manual run with Release disabled | Debug checks and developer packages, retained for three days. |
-| Manual run with Release enabled | Debug and Release, eight archives, cross-platform verification, checksums and a release page preview. |
-| Upstream `vMAJOR.MINOR.PATCH` tag | Verify the version and ancestry, build all four targets, optionally sign the Mac apps, verify downloads, then publish through GitHub Releases. |
+| Pull request or direct push to main | Four Debug builds, tests and package checks. No release credentials. |
+| A merged pull request pushes to upstream main | Debug and Release checks, mandatory Mac signing and notarization, verification of eight archives, then a stable GitHub release. |
+| Manual run with Release enabled | All four Release bundles and a preview of checksums and release notes. No publication. |
+| Manual run with **signed_preview** on upstream main | The full release checks including Apple submissions. No tag or publication. |
+| Manual run with both options off | Debug builds and temporary developer packages. |
 
-Release artifacts are retained for 14 days. Failure diagnostics are retained for seven days. The public release page contains only the eight Release archives and a combined `SHA256SUMS.txt`, in addition to GitHub's default source links. A failed build, verification or requested signing step prevents publication. Only the publication job gets write permission.
+The push workflow checks GitHub's pull request metadata for the exact merge commit, including squash and rebase merges. A tag push never starts a second release. Forks can build the project but cannot run the upstream signing or publication jobs. Keep Actions disabled on the private preservation repository.
+
+## Versions, notes and downloads
+
+The workflow queues pushes to main so the next merge plans its version after the previous run finishes. It increments the latest stable patch number, using the version in [OberinVersion.cmake](../OberinGame/cmake/OberinVersion.cmake) as a minimum. For example, the first merge after v0.1.25 normally produces v0.1.26. Raise the source version in a PR to choose a higher minor or major version. Protocol and save format versions remain independent.
+
+Every job receives the same `OBERIN_RELEASE_VERSION`. GitHub creates the release tag on the tested merge commit. The workflow makes no version-bump commit. To reproduce a release from a checkout or source archive, set that environment variable to the release number without the leading `v` for both configuration and packaging.
+
+Write a short PR title that explains the change to players or contributors. Release notes group PR titles and direct changes since the previous release, link to each change and the full comparison, and include a download table and instructions for playing and hosting. Labels such as `bug`, `enhancement`, `documentation` or `breaking change` help organize the notes.
+
+A release includes the eight archives below and `SHA256SUMS.txt`, plus GitHub's automatic source links. The intermediate Mac signing inputs expire after one day. Final build artifacts and previews expire after three days and diagnostics after seven days. Published downloads remain on GitHub Releases.
 
 | Standard runner | Target | Download format |
 | --- | --- | --- |
@@ -32,110 +35,28 @@ Each download extracts to one **Oberin Client** or **Oberin Server** directory. 
 
 Release builds on macOS and Linux also launch six clients against a temporary local server. They verify new-world registration, the writable world files before first login, reconnection, restored saves and preservation of disabled registration. Every Release bundle is checked against the runtime asset hashes, including the full server settings and all 1,147 historical hall and container files for servers. Run `just playtest` after `just release` to include additional recovery drills. Windows uses the native test suite and ZIP checks.
 
-## Rehearsal and publication
+## One-time signing setup
 
-From a clean community checkout with Python 3.12+ and the [build dependencies](../BUILDING.md), run the platform job locally.
+1. Restrict the GitHub environments `release-signing` and `release` to the **main branch**. Only trusted maintainers should merge changes to workflows or signing tools. Use branch protection and required checks appropriate to the project.
+2. In **Settings → Environments → release-signing**, add the three signing secrets below. Use GitHub's secret entry form or `gh secret set --env release-signing` with input on stdin. Keep credentials out of source, command history and build artifacts.
+3. Configure **one** Apple notarization method in the same environment.
+4. Run **Actions → Native builds and releases → Run workflow** on main with **signed_preview** enabled. Inspect both Mac signing jobs and the combined verification job. Download the four `native-release-*` artifacts and the `release-preview` artifact. Check the apps from a fresh extraction.
 
-```sh
-python3 OberinGame/tools/ci/native_ci.py --community --release
-```
-
-Combine the four `native-release-*` artifacts in one directory, keeping all four per-platform checksum files. Preview the release without GitHub credentials.
-
-```sh
-python3 OberinGame/tools/ci/release.py assemble --directory release-assets
-```
-
-This writes `RELEASE_NOTES.md` and `SHA256SUMS.txt`. To upload a review-only draft, a maintainer can use `release.py draft --directory release-assets` via Python from a clean checkout matching upstream main. This explicit operation uses the authenticated GitHub CLI. It creates no tag and leaves the draft unpublished. A private rehearsal draft is for reviewing the assets. Future public distribution should use the reviewed public tag workflow.
-
-When ready to publish from a public repository, run `just release-tag vMAJOR.MINOR.PATCH` with the version in `OberinGame/cmake/OberinVersion.cmake`. The helper checks visibility, Actions, the community source, version, a clean tree and matching upstream main before pushing a tag. It does not change repository settings. The workflow checks the live tag again before publication. Uploads are verified against remote sizes and digests. A retry can resume matching assets. Conflicting drafts and previously published releases require maintainer review.
-
-Use a local volume outside iCloud-managed folders for Mac builds so Finder metadata does not interfere with signing.
-
-## Contribution and reporting setup
-
-Test one fork pull request with an intentional test failure, then a correction,
-when activating the public workflow. Build jobs have read-only repository access
-and use no signing credentials. Require the passing platform checks before
-merging once their hosted runs have been verified. Review the workflow's upstream
-name if the public repository uses a different name.
-
-Before inviting vulnerability reports, enable GitHub's private vulnerability
-reporting and verify that **Report a vulnerability** appears in the Security tab.
-See [the reporting policy](../SECURITY.md). This repository does not configure
-that setting automatically. The [bug form](ISSUE_TEMPLATE/bug_report.yml) and
-[PR template](pull_request_template.md) collect reproduction and test details.
-
-## Optional Developer ID signing and notarization
-
-By default the workflow uses ad-hoc signatures for Mac releases and labels them
-**not notarized**. Windows packages are not Authenticode signed. Build and pull
-request jobs run without signing credentials.
-
-### Sign on a Mac
-
-For a local release, keep your [Developer ID Application certificate](https://developer.apple.com/help/account/certificates/create-developer-id-certificates/)
-and its matching private key in Keychain. Confirm the identity appears in
-`security find-identity -v -p codesigning`. Use an existing `notarytool` profile
-or run `xcrun notarytool store-credentials Oberin-Classic` and follow Apple's
-interactive prompts. Keep private keys and passwords out of the checkout,
-command history and GitHub.
-
-Download a trusted `native-release-macos-arm64` or `native-release-macos-x86_64`
-artifact from a reviewed release build. Extract it into its own input directory.
-Each input must contain just one architecture's client and server archives and
-the matching `SHA256SUMS-macos-*.txt`. Use a checkout matching the release
-version. For example, run this from the repository root after substituting the
-exact identity printed by `security`.
-
-```sh
-python3 OberinGame/tools/ci/sign_macos.py \
-  --input-dir dist/unsigned/macos-arm64 \
-  --output-dir dist/signed/macos-arm64 \
-  --identity 'Developer ID Application: NAME (TEAMID)' \
-  --keychain-profile Oberin-Classic
-```
-
-Repeat with separate directories for `macos-x86_64`. Each run submits both apps
-to Apple, staples the accepted tickets and creates a new checksum manifest.
-The script reopens the finished archives to check their signatures, tickets
-and Gatekeeper assessments. Use the signed archives and their new checksums
-together. This command leaves the inputs untouched and publishes nothing.
-If Apple rejects a submission, use the reported ID to inspect the log locally
-with `xcrun notarytool log SUBMISSION_ID --keychain-profile Oberin-Classic`.
-
-### Sign from a protected GitHub tag job
-
-Before enabling signing, create a protected GitHub environment `release-signing`
-with a required reviewer and deployment rules limited to release tags. Configure
-these environment secrets through GitHub's secure UI/CLI, never source or chat:
-
-| Secret | Secure setup requirement |
+| Signing secret | Value |
 | --- | --- |
-| `MACOS_CERTIFICATE_P12_BASE64` | Developer ID Application certificate and private key exported as password-protected P12, then base64-encoded |
-| `MACOS_CERTIFICATE_PASSWORD` | P12 export password |
-| `MACOS_SIGNING_IDENTITY` | Exact Developer ID Application signing identity |
-| `ASC_API_KEY_P8` | App Store Connect API private key authorized for notarization |
-| `ASC_KEY_ID` | That API key's identifier |
-| `ASC_ISSUER_ID` | Its issuer identifier |
+| `MACOS_CERTIFICATE_P12_BASE64` | Base64 of a password-protected P12 containing one [Developer ID Application](https://developer.apple.com/help/account/certificates/create-developer-id-certificates/) certificate and its matching private key |
+| `MACOS_CERTIFICATE_PASSWORD` | The P12 export password |
+| `MACOS_SIGNING_IDENTITY` | Exact Developer ID Application name with team ID |
 
-Set repository variable `MACOS_SIGNING_ENABLED=true` only after these are ready.
-Missing credentials or rejected notarization fail the release; there is no silent
-unsigned fallback. The script creates a temporary keychain, signs nested code from
-inside out with hardened runtime and timestamps, submits to Apple, staples and
-validates the ticket, verifies Gatekeeper assessment, and removes its keychain/key
-files. It does not change the user's default keychain or keychain search list.
-Notarization requires Apple Developer membership and appropriate Developer ID/API
-access. Local Keychain profiles are disabled in CI.
+| Notarization method | Environment secrets |
+| --- | --- |
+| App Store Connect API key | `ASC_API_KEY_P8` (multiline key), `ASC_KEY_ID`, and `ASC_ISSUER_ID` for a team key. Omit the issuer for an individual key. |
+| Apple Account | `APPLE_ID`, `APPLE_TEAM_ID` and an [app-specific password](https://support.apple.com/en-us/102654) stored as `APPLE_APP_SPECIFIC_PASSWORD`. Never use the account login password. |
 
-Also protect the `release` environment and `main`/release tags against unreviewed
-changes. All actions are pinned to reviewed commit SHAs; checkout credentials are
-not persisted. Jobs default to `contents: read`; only the publishing job receives
-`contents: write`. No `pull_request_target` or cross-workflow artifact execution is
-used. These repository protections and credentials require owner setup; the code
-does not pretend they are configured.
+The signing jobs use a temporary keychain on each hosted Mac. They sign nested code and the app with hardened runtime and secure timestamps, submit each app to [Apple](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution), staple its ticket, then extract the final archive and check signatures, tickets and Gatekeeper. Only successfully notarized Mac artifacts use the final download names. Missing secrets, rejected submissions and failed verification block publication. Windows applications are currently unsigned.
 
-References: [runner labels](https://docs.github.com/en/actions/reference/runners/github-hosted-runners),
-[Actions permissions API](https://docs.github.com/en/rest/actions/permissions),
-[workflow security](https://docs.github.com/en/actions/reference/security/secure-use),
-[Apple notarization](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution).
+## Recovery and local checks
+
+For a transient failure, rerun the failed jobs from the same Actions run to reuse matching artifacts. A retried published merge leaves existing releases unchanged. The uploader can resume a draft with matching files and commit. Conflicting assets, a reused tag or a newer release require maintainer review. Only the final publishing job has write access. It checks the remote draft and asset digests before publishing and checks the Git tag afterward.
+
+For a local build use `python3 OberinGame/tools/ci/native_ci.py --community --release`. To assemble four downloaded artifacts offline, extract them to a common folder with all four per-platform checksum files and run `python3 OberinGame/tools/ci/release.py assemble --directory release-assets` with the matching version override. Local builds need no Apple credentials. The optional local signing helper accepts `--identity` and `--keychain-profile` together for maintainers testing their own builds outside Actions.

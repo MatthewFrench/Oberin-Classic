@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate release inputs; publication and tag pushes are explicit subcommands."""
+"""Verify release bundles and publish only a notarized upstream main merge."""
 import argparse
 import hashlib
 import json
@@ -15,8 +15,10 @@ import zipfile
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import github_release
+import release_notes as changes
+import release_plan
 import shipping
-REPOSITORY = "MatthewFrench/Oberin-Classic"
+REPOSITORY = release_plan.UPSTREAM
 PLATFORMS = ("linux-x86_64", "macos-arm64", "macos-x86_64", "windows-x86_64")
 TEST_DRIVER_MARKER = b"OBERIN_TEST_COMMAND"
 ARCHIVE_READ_CHUNK = 64 * 1024
@@ -29,24 +31,14 @@ def command(*args, capture=False):
 
 
 def version():
-    content = (ROOT / "OberinGame/cmake/OberinVersion.cmake").read_text()
-    return re.search(r'set\(OBERIN_APP_VERSION "([0-9]+\.[0-9]+\.[0-9]+)"\)', content)[1]
+    return release_plan.effective_version()
 
 
 def validate_tag(tag, expected_version):
     if not re.fullmatch(r"v(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)\.(?:0|[1-9][0-9]*)", tag):
         raise ValueError("Release tags must be stable vMAJOR.MINOR.PATCH versions")
     if tag != "v" + expected_version:
-        raise ValueError("Tag must match OberinVersion.cmake")
-
-
-def trusted_tag(tag):
-    validate_tag(tag, version())
-    head = command("git", "rev-parse", "HEAD", capture=True)
-    tagged = command("git", "rev-parse", "refs/tags/" + tag + "^{commit}", capture=True)
-    if head != tagged:
-        raise ValueError("Checkout is not the tagged commit")
-    command("git", "merge-base", "--is-ancestor", head, "origin/main")
+        raise ValueError("Tag must match the build version")
 
 
 def verify_remote_tag(tag):
@@ -195,13 +187,6 @@ def verify(directory, require_all=False):
     return entries
 
 
-def require_public_actions():
-    repo = json.loads(command("gh", "api", "repos/" + REPOSITORY, capture=True))
-    settings = json.loads(command("gh", "api", "repos/" + REPOSITORY + "/actions/permissions", capture=True))
-    if repo["private"] or not settings["enabled"]:
-        raise ValueError("Publication requires a public repository with Actions explicitly enabled")
-
-
 def check_source(root):
     """A public tag exposes the tracked tree as well as the downloadable assets."""
     game = root / "OberinGame"
@@ -220,7 +205,7 @@ def check_source(root):
             raise ValueError("Missing or unexpected community font or notice: " + name)
 
 
-def release_notes(tag, repo, signed=False):
+def release_notes(tag, repo, signed=False, changelog=""):
     validate_tag(tag, version())
     if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
         raise ValueError("Invalid repository name")
@@ -238,6 +223,7 @@ def release_notes(tag, repo, signed=False):
                       for label, platform in systems)
     mac = ("The Mac apps are Developer ID signed and notarized." if signed else
            "The Mac apps have local signatures only. They are not notarized and Gatekeeper may block them.")
+    changed = "\n" + changelog.strip() + "\n" if changelog else ""
     return f"""## Play Oberin Classic
 
 **Joining a world?** Download the **Client** for your computer. Graphics, audio, fonts and game data are included. No compiler or source checkout is required.
@@ -245,20 +231,20 @@ def release_notes(tag, repo, signed=False):
 | Your computer | Play | Host a world |
 | --- | --- | --- |
 {table}
-
-### Start playing
+{changed}
+## Start playing
 
 1. Extract the archive and keep the entire folder together. On macOS open `Oberin Client.app`. On Windows open `Oberin Client.exe`. On Linux run `./launch-oberin-client.sh` from the extracted folder.
 2. **Local Server** is selected by default on a first run. Start the matching server on this computer before connecting. For a remote world or custom address, choose **Other** and enter the host supplied by its operator. Use a separate password for each test world.
 3. Select **Create a Character** if your host allows new accounts, or sign in with an existing character.
 
-### Start a world on your computer
+## Start a world on your computer
 
 New worlds accept character creation immediately. The server includes the world map, guild halls, saved containers, respawning chest definitions and game settings. Upgrading preserves your existing registration setting and saved data.
 
 Download and extract the matching **Server** too. In the server folder open `Start Local World.command` on Mac, `Start Local World.cmd` on Windows, or run `./start-local-world.sh` on Linux. Leave it running, then select **Local Server** in the client. This launcher accepts connections from this computer only and stores your world outside the application folder.
 
-### Installation and verification
+## Installation and verification
 
 {mac} Windows packages include the Visual C++ runtime and are not Authenticode signed. Linux requires a compatible desktop environment and system libraries.
 
@@ -266,8 +252,8 @@ Each folder includes **README.txt** and **Legal**. [SHA-256 checksums]({url}/SHA
 """
 
 
-def assemble(directory, *, tag, repo, signed=False):
-    """Exercise the same checks for a rehearsal, draft and tagged release."""
+def assemble(directory, *, tag, repo, signed=False, changelog=""):
+    """Exercise the same checks for a rehearsal, draft and merged release."""
     validate_tag(tag, version())
     entries = verify(directory, require_all=True)
     for name in sorted(entries):
@@ -277,27 +263,33 @@ def assemble(directory, *, tag, repo, signed=False):
     sums = directory / "SHA256SUMS.txt"
     sums.write_text("".join(f"{entries[name]}  {name}\n" for name in sorted(entries)), encoding="ascii")
     notes = directory / "RELEASE_NOTES.md"
-    notes.write_text(release_notes(tag, repo, signed), encoding="utf-8")
+    notes.write_text(release_notes(tag, repo, signed, changelog), encoding="utf-8")
     return notes, [directory / name for name in sorted(entries)] + [sums]
 
 
 def publish_gate(tag):
-    if (os.environ.get("GITHUB_REPOSITORY") != REPOSITORY or
-            os.environ.get("GITHUB_EVENT_NAME") != "push" or
-            os.environ.get("GITHUB_REF") != "refs/tags/" + tag):
-        raise ValueError("Publishing is restricted to trusted repository tag-push jobs")
-    trusted_tag(tag)
-    verify_remote_tag(tag)
+    if (not release_plan.upstream_main() or os.environ.get("GITHUB_EVENT_NAME") != "push"
+            or os.environ.get("MACOS_NOTARIZED") != "true"):
+        raise ValueError("Publishing is restricted to notarized upstream main merges")
+    head = release_plan.checked_head()
+    if not changes.is_merge(REPOSITORY, head):
+        raise ValueError("Commit is not a merged pull request into main")
+    expected, previous, published = release_plan.release_version(head)
+    if published or previous != os.environ.get("PREVIOUS_TAG", ""):
+        raise ValueError("Published releases changed during this build")
+    validate_tag(tag, expected)
     repo = json.loads(command("gh", "api", "repos/" + REPOSITORY, capture=True))
     if repo["private"]:
         raise ValueError("Refusing to publish while private")
+    refs = json.loads(command("gh", "api", f"repos/{REPOSITORY}/git/matching-refs/tags/{tag}", capture=True))
+    if any(ref["ref"] == "refs/tags/" + tag for ref in refs):
+        raise ValueError("Refusing to reuse an existing release tag")
     check_source(ROOT)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("verify", "check-source", "check-tag", "tag",
-                                               "assemble", "draft", "publish"))
+    parser.add_argument("operation", choices=("verify", "check-source", "assemble", "draft", "publish"))
     parser.add_argument("--directory", type=Path, default=ROOT / "dist/archives/release")
     parser.add_argument("--tag")
     args = parser.parse_args()
@@ -307,29 +299,8 @@ def main():
     if args.operation == "check-source":
         check_source(ROOT)
         return
-    tag = args.tag or (os.environ.get("GITHUB_REF_NAME", "") if args.operation == "publish"
-                       else "v" + version())
+    tag = args.tag or "v" + version()
     validate_tag(tag, version())
-    if args.operation == "check-tag":
-        trusted_tag(tag)
-        check_source(ROOT)
-        return
-    if args.operation == "tag":
-        if not args.tag:
-            raise ValueError("An explicit --tag is required")
-        require_public_actions()
-        check_source(ROOT)
-        if command("git", "status", "--porcelain", capture=True):
-            raise ValueError("Commit or preserve local changes before tagging")
-        if command("git", "branch", "--show-current", capture=True) != "main":
-            raise ValueError("Create release tags from main")
-        remote = command("git", "ls-remote", "origin", "refs/heads/main", capture=True).split()[0]
-        if remote != command("git", "rev-parse", "HEAD", capture=True):
-            raise ValueError("Local main must match remote main")
-        command("git", "tag", "-a", tag, "-m", "Oberin " + tag)
-        command("git", "push", "origin", "refs/tags/" + tag)
-        return
-
     publish = args.operation == "publish"
     repo = REPOSITORY
     if publish:
@@ -339,8 +310,14 @@ def main():
     elif os.environ.get("GITHUB_ACTIONS") == "true":
         raise ValueError("Local draft creation is disabled in Actions")
 
+    changelog = ""
+    if publish or (args.operation == "assemble" and os.environ.get("GITHUB_ACTIONS") == "true"
+                   and release_plan.upstream_main()):
+        changelog = changes.build_changelog(repo, os.environ.get("PREVIOUS_TAG") or None,
+                                            release_plan.checked_head())
     notes, assets = assemble(args.directory, tag=tag, repo=repo,
-                             signed=publish and os.environ.get("MACOS_NOTARIZED") == "true")
+                             signed=bool(changelog) and os.environ.get("MACOS_NOTARIZED") == "true",
+                             changelog=changelog)
     if args.operation == "assemble":
         print("Verified eight player and host packages. Preview:", notes)
         return
@@ -360,6 +337,8 @@ def main():
                                     title="Oberin Classic " + tag, notes_path=notes,
                                     assets=assets, publish=publish,
                                     before_publish=(lambda: publish_gate(tag)) if publish else None))
+    if publish:
+        verify_remote_tag(tag)
 
 
 if __name__ == "__main__":

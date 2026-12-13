@@ -1,4 +1,4 @@
-<!-- Keep the description focused on the final change. Link the issue if there is one. -->
+<!-- The release notes use your PR title. Describe the change in terms players or contributors will recognize. Link any related issue below. -->
 
 ## Change
 

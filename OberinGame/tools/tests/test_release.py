@@ -312,13 +312,6 @@ class ReleaseValidationTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 release.verify(directory)
 
-    def test_private_repository_and_disabled_actions_block_tagging(self):
-        for private, enabled in ((True, False), (True, True), (False, False)):
-            with patch.object(release, "command", side_effect=[
-                    '{"private":' + str(private).lower() + '}',
-                    '{"enabled":' + str(enabled).lower() + '}']), self.assertRaises(ValueError):
-                release.require_public_actions()
-
     def test_macos_dependency_scan_handles_fat_headers_and_rejects_homebrew(self):
         with tempfile.TemporaryDirectory() as temporary:
             app = Path(temporary)

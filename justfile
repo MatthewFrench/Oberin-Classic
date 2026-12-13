@@ -77,12 +77,3 @@ ci-release:
 # Verify local Release archives and checksums (Mac also checks extracted signatures).
 release-check:
     {{ python }} tools/ci/release.py verify
-
-# FUTURE PUBLIC RELEASE: push a version tag after public/Actions/main/clean checks.
-[unix]
-release-tag $tag:
-    {{ python }} tools/ci/release.py tag --tag "$tag"
-
-[windows]
-release-tag $tag:
-    {{ python }} tools/ci/release.py tag --tag "$env:tag"
