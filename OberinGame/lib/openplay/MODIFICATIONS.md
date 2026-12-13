@@ -91,3 +91,9 @@ Prepared this source record and removed the unused Rendezvous module from the co
 - Removed `Source/OPNetModules/Rendezvous/XRendezvous/XNetwork.h`
 - Removed `Source/OPNetModules/Rendezvous/XRendezvous/XRendezvous.cpp`
 - Removed `Source/OPNetModules/Rendezvous/XRendezvous/XRendezvous.h`
+
+### 2026-12-13
+
+Kept full Windows socket handles when building the Winsock readiness sets. Deferred disconnect callbacks now honor the same notifier lock as other endpoint events.
+
+- Changed `Source/OPNetModules/Posix/TCP_IP/tcp_module_communication.cpp`

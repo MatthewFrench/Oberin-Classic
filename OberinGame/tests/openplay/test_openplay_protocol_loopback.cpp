@@ -10,6 +10,15 @@
 #include <thread>
 #include <vector>
 
+#if defined(_WIN32)
+#include <winsock2.h>
+#include <ws2tcpip.h>
+#else
+#include <arpa/inet.h>
+#include <sys/socket.h>
+#include <unistd.h>
+#endif
+
 #include "OpenPlay.h"
 #include "openplay_test_port_selector.h"
 
@@ -422,7 +431,8 @@ bool ConfigValueIsTrue(const std::string& value)
     return value == "true" || value == "TRUE" || value == "1";
 }
 
-NMErr CreateIPConfig(std::uint16_t port, const char* host, PConfigRef* out_config)
+NMErr CreateIPConfig(std::uint16_t port, const char* host, PConfigRef* out_config,
+                     int mode = kOpenPlayLoopbackMode, bool netSprocket = true)
 {
     PConfigRef default_config = nullptr;
     NMErr err = ProtocolCreateConfig(
@@ -448,8 +458,8 @@ NMErr CreateIPConfig(std::uint16_t port, const char* host, PConfigRef* out_confi
 
     std::string config_string(config_buffer.data());
     SetConfigField(config_string, "IPport", std::to_string(port));
-    SetConfigField(config_string, "mode", std::to_string(kOpenPlayLoopbackMode));
-    SetConfigField(config_string, "netSprocket", "true");
+    SetConfigField(config_string, "mode", std::to_string(mode));
+    SetConfigField(config_string, "netSprocket", netSprocket ? "true" : "false");
     if (host != nullptr)
     {
         SetConfigField(config_string, "IPaddr", host);
@@ -1127,3 +1137,129 @@ TEST_CASE("OpenPlay Protocol close from endpoint-died callback does not deadlock
     CAPTURE(last_result.detail);
     REQUIRE(success);
 }
+
+TEST_CASE("OpenPlay defers receive EOF callbacks until the notifier is released",
+          "[integration][openplay][network][teardown]")
+{
+    const ScopedLoopbackMode loopback("1");
+    static EndpointEvents listener_events;
+    static EndpointEvents accepted_events;
+    static ListenerContext listener_context{&listener_events, &accepted_events};
+    ResetEvents(listener_events);
+    ResetEvents(accepted_events);
+    const auto port = openplay::tests::PortForAttempt(
+        openplay::tests::BuildPortSeed("openplay_deferred_eof"), 0);
+
+    PConfigRef config = nullptr;
+    REQUIRE(CreateIPConfig(port, nullptr, &config, kNMStreamMode, false) == kNMNoError);
+    PEndpointRef listener = nullptr;
+    const NMErr opened = ProtocolOpenEndpoint(config, ListenerCallback, &listener_context,
+                                              &listener, kOpenNone);
+    (void) ProtocolDisposeConfig(config);
+    REQUIRE(opened == kNMNoError);
+
+    struct SessionCleanup
+    {
+        PEndpointRef listener;
+        EndpointEvents& accepted;
+#if defined(_WIN32)
+        SOCKET peer = INVALID_SOCKET;
+        void ClosePeer() { if (peer != INVALID_SOCKET) { closesocket(peer); peer = INVALID_SOCKET; } }
+#else
+        int peer = -1;
+        void ClosePeer() { if (peer >= 0) { close(peer); peer = -1; } }
+#endif
+        ~SessionCleanup()
+        {
+            ClosePeer();
+            CloseEndpointIfOpen(accepted.endpoint.load(std::memory_order_acquire));
+            CloseEndpointIfOpen(listener);
+        }
+    } session{listener, accepted_events};
+
+    session.peer = socket(AF_INET, SOCK_STREAM, IPPROTO_TCP);
+#if defined(_WIN32)
+    REQUIRE(session.peer != INVALID_SOCKET);
+#else
+    REQUIRE(session.peer >= 0);
+#endif
+    sockaddr_in address{};
+    address.sin_family = AF_INET;
+    address.sin_port = htons(port);
+    address.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+    REQUIRE(connect(session.peer, reinterpret_cast<const sockaddr*>(&address), sizeof(address)) == 0);
+    REQUIRE(PumpUntil([&]() { return accepted_events.accept_complete.load() == 1; },
+                      listener, nullptr, accepted_events));
+    const auto accepted = accepted_events.endpoint.load();
+    REQUIRE(accepted != nullptr);
+
+    // Receiving EOF sets the module's deferred-disconnect flag. The documented
+    // notifier exclusion must cover this callback path just as it covers reads.
+    REQUIRE(ProtocolEnterNotifier(accepted, kNMNormalMode) == kNMNoError);
+    session.ClosePeer();
+    const auto deadline = std::chrono::steady_clock::now() + std::chrono::milliseconds(1500);
+    while (std::chrono::steady_clock::now() < deadline && accepted_events.endpoint_died.load() == 0)
+    {
+        char byte;
+        NMUInt32 length = 1;
+        NMFlags flags = 0;
+        (void) ProtocolReceive(accepted, &byte, &length, &flags);
+        (void) ProtocolIdle(accepted);
+        // OBERIN_ALLOW_TEST_POLL_SLEEP: bounded observation of notifier exclusion across a worker cycle.
+        std::this_thread::sleep_for(kOpenPlayPumpInterval);
+    }
+    const int while_locked = accepted_events.endpoint_died.load();
+    const NMErr released = ProtocolLeaveNotifier(accepted, kNMNormalMode);
+    REQUIRE(released == kNMNoError);
+    CHECK(while_locked == 0);
+    REQUIRE(PumpUntil([&]() { return accepted_events.endpoint_died.load() == 1; },
+                      listener, nullptr, accepted_events));
+}
+
+#if defined(_WIN32)
+TEST_CASE("OpenPlay accepts Windows socket handles above the POSIX select limit",
+          "[integration][openplay][network][windows-handles]")
+{
+    const ScopedLoopbackMode loopback("1");
+    const auto port = openplay::tests::PortForAttempt(
+        openplay::tests::BuildPortSeed("openplay_windows_high_handles"), 0);
+
+    // Initialize the normal OpenPlay module before reserving handles, so lazy
+    // DLL loading cannot release low file handles during the measured setup.
+    PConfigRef config = nullptr;
+    REQUIRE(CreateIPConfig(port, nullptr, &config) == kNMNoError);
+    REQUIRE(ProtocolDisposeConfig(config) == kNMNoError);
+
+    struct SocketReservations
+    {
+        std::vector<SOCKET> sockets;
+        ~SocketReservations()
+        {
+            for (const SOCKET socket : sockets)
+                closesocket(socket);
+        }
+    } held;
+
+    // The module is compiled with FD_SETSIZE=1024. Windows socket values are
+    // process handles and can readily exceed it in a GUI application. Keep
+    // unbound sockets alive while exercising the existing full TCP/UDP test.
+    constexpr std::uintptr_t high_handle = 2048;
+    constexpr std::size_t max_reservations = 4096;
+    std::size_t consecutive_high = 0;
+    while (held.sockets.size() < max_reservations && consecutive_high < 16)
+    {
+        const SOCKET socket = ::socket(AF_INET, SOCK_DGRAM, IPPROTO_UDP);
+        INFO("Winsock error " << WSAGetLastError());
+        REQUIRE(socket != INVALID_SOCKET);
+        held.sockets.push_back(socket);
+        consecutive_high = static_cast<std::uintptr_t>(socket) >= high_handle
+            ? consecutive_high + 1 : 0;
+    }
+    CAPTURE(held.sockets.size(), consecutive_high);
+    REQUIRE(consecutive_high == 16);
+
+    const auto result = RunLoopbackAttempt(port);
+    INFO(result.detail);
+    REQUIRE(result.success);
+}
+#endif

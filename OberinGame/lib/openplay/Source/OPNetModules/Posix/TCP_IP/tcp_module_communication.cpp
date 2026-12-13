@@ -222,13 +222,14 @@ static NMBoolean should_include_socket_in_select(op_socket_t socketFd)
 	{
 		return false;
 	}
-#endif
-
 #ifdef FD_SETSIZE
+	// POSIX fd_set is indexed by descriptor. Winsock stores SOCKET handles in
+	// a counted array, so FD_SETSIZE limits its entry count, not handle values.
 	if ((unsigned long long) socketFd >= (unsigned long long) FD_SETSIZE)
 	{
 		return false;
 	}
+#endif
 #endif
 
 	return true;
@@ -2311,7 +2312,9 @@ void SetNonBlockingMode(op_socket_t fd)
 NMBoolean processEndpoints(NMBoolean block)
 {
 	struct timeval timeout;
+#ifdef OP_API_NETWORK_SOCKETS
 	long nfds = 0;
+#endif
 	long numEvents;
 	NMBoolean gotEvent = false;
 	NMEndpointPriv *theEndPoint;
@@ -2364,8 +2367,10 @@ NMBoolean processEndpoints(NMBoolean block)
 	if (should_include_socket_in_select(wakeHostSocket))
 	{
 		FD_SET(wakeHostSocket,&input_set);
+#ifdef OP_API_NETWORK_SOCKETS
 		if ((long) wakeHostSocket + 1 > nfds)
 			nfds = (long) wakeHostSocket + 1;
+#endif
 	}
 
 	//add all endpoints to our lists to check
@@ -2376,6 +2381,18 @@ NMBoolean processEndpoints(NMBoolean block)
 		//first off, if the endpoint needs to die, start it dying.
 		if ((theEndPoint->needToDie == true) && (theEndPoint->dying == false))
 		{
+			// A receive can mark EOF outside processEndPointSocket. Its deferred
+			// callback needs the same notifier exclusion as socket callbacks,
+			// including protection against NMClose freeing the borrowed endpoint.
+			// Never wait for the notifier while holding the endpoint list lock:
+			// the closing thread acquires those locks in the opposite order.
+			if (TRY_ENTER_NOTIFIER() == false)
+			{
+				UNLOCK_ENDPOINT_LIST();
+				if (block)
+					usleep(10000);
+				return false;
+			}
 			theEndPoint->dying = true;
 
 			if (theEndPoint->alive == true)
@@ -2385,6 +2402,7 @@ NMBoolean processEndpoints(NMBoolean block)
 				theEndPoint->callback(theEndPoint,theEndPoint->user_context,kNMEndpointDied,0,NULL);
 				LOCK_ENDPOINT_LIST();
 			}
+			LEAVE_NOTIFIER();
 		}
 
 		//if the list has changed, we need to abort and do it next time
@@ -2404,8 +2422,10 @@ NMBoolean processEndpoints(NMBoolean block)
 				if (theEndPoint->flowBlocked[_datagram_socket])
 					FD_SET(datagramSocket,&output_set);
 				FD_SET(datagramSocket,&exc_set);
+#ifdef OP_API_NETWORK_SOCKETS
 				if ((long) datagramSocket + 1 > nfds)
 					nfds = (long) datagramSocket + 1;
+#endif
 			}
 			else if (datagramSocket != INVALID_SOCKET)
 			{
@@ -2423,8 +2443,10 @@ NMBoolean processEndpoints(NMBoolean block)
 				if (theEndPoint->flowBlocked[_stream_socket])
 					FD_SET(streamSocket,&output_set);
 				FD_SET(streamSocket,&exc_set);
+#ifdef OP_API_NETWORK_SOCKETS
 				if ((long) streamSocket + 1 > nfds)
 					nfds = (long) streamSocket + 1;
+#endif
 			}
 			else if (streamSocket != INVALID_SOCKET)
 			{
@@ -2437,10 +2459,19 @@ NMBoolean processEndpoints(NMBoolean block)
 	}
 
 	//check for events
+#ifdef OP_API_NETWORK_WINSOCK
+	// Winsock ignores select's first argument. Test the actual set counts,
+	// without narrowing a pointer-sized SOCKET handle into a signed long.
+	if (endpointList && (input_set.fd_count || output_set.fd_count || exc_set.fd_count))
+	{
+		numEvents = select(0,&input_set,&output_set,&exc_set,&timeout);
+	}
+#else
 	if (endpointList && nfds > 0)
 	{
 		numEvents = select(nfds,&input_set,&output_set,&exc_set,&timeout);
 	}
+#endif
 	else
 		numEvents = 0; //save ourselves some time with good ol' common sense!
 

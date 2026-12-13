@@ -106,6 +106,9 @@ def main():
                     check_linux_desktop(GAME.parent / "dist/release/linux-x86_64")
         if release and sys.platform in ("darwin", "linux"):
             run(sys.executable, "tools/ci/packaged_playtest.py")
+        elif release and sys.platform == "win32":
+            run(sys.executable, "tools/ci/windows_package_smoke.py",
+                "--packages", GAME.parent / "dist/release/windows-x86_64")
 
 
 if __name__ == "__main__":
