@@ -152,6 +152,7 @@ __declspec(dllimport) DWORD __stdcall GetEnvironmentVariableW(const wchar_t*, wc
 __declspec(dllimport) DWORD __stdcall GetCurrentDirectoryW(DWORD, wchar_t*);
 __declspec(dllimport) HANDLE __stdcall CreateFileW(const wchar_t*, DWORD, DWORD, void*, DWORD, DWORD, HANDLE);
 __declspec(dllimport) int __stdcall WriteFile(HANDLE, const void*, DWORD, DWORD*, void*);
+__declspec(dllimport) HANDLE __stdcall GetStdHandle(DWORD);
 __declspec(dllimport) int __stdcall CloseHandle(HANDLE);
 __declspec(dllimport) void __stdcall ExitProcess(unsigned int);
 }
@@ -159,6 +160,9 @@ static wchar_t buffer[32768];
 static const wchar_t* names[] = {L"OBERIN_RUNTIME_SERVER_ROOT",L"OBERIN_OPENPLAY_LOOPBACK_ONLY",L"OBERIN_SERVER_TCP_PORT",L"OBERIN_CHARACTER_CREATION_BIND_ADDRESS",L"OBERIN_CHARACTER_CREATION_PORT",L"OBERIN_RUNTIME_SERVER_SEED_ROOT",L"OBERIN_TEST_COMMAND",L"OBERIN_SERVER_RUNTIME_CONFIG_PATH",L"OBERIN_RUNTIME_FORCE_ROLE",L"SDL_VIDEODRIVER",L"OPENPLAY_LIB"};
 static void output(HANDLE file,const wchar_t* data,DWORD size) { DWORD wrote; WriteFile(file,data,size*2,&wrote,0); }
 extern "C" void mainCRTStartup() {
+ DWORD written;
+ WriteFile(GetStdHandle((DWORD)-11),"Probe stdout\r\n",14,&written,0);
+ WriteFile(GetStdHandle((DWORD)-12),"Probe stderr\r\n",14,&written,0);
  GetEnvironmentVariableW(L"LOCAL_WORLD_PROBE",buffer,32768);
  HANDLE file=CreateFileW(buffer,0x40000000,0,0,2,128,0);
  if(file==(HANDLE)-1) ExitProcess(91);
@@ -193,6 +197,7 @@ class WindowsWorldTests(unittest.TestCase):
         shutil.copyfile(TEMPLATES / self.script.name, self.script)
         self.appdata = self.root / 'app data'
         self.world = self.appdata / 'Oberin/Local World'
+        self.log = self.appdata / 'Oberin/Local World startup.log'
         self.record = self.root / 'observed.txt'
         self.env = dict(os.environ, OBERIN_RUNTIME_SERVER_ROOT='other world',
                         OBERIN_CHARACTER_CREATION_PORT='12345',
@@ -224,21 +229,48 @@ class WindowsWorldTests(unittest.TestCase):
         if binary is None or not binary.is_file():
             self.skipTest('A C++ compiler or OBERIN_LOCAL_WORLD_TEST_PROBE is required')
         shutil.copyfile(binary, self.package / 'Oberin Server.exe')
+        for name in ('SDL3.dll', 'OpenPlay.dll', 'OpenPlay Modules/TCPIP.dll', 'Oberin World'):
+            path = self.package / name
+            path.parent.mkdir(exist_ok=True)
+            path.touch()
 
-    def run_script(self):
+    def run_script(self, *, interactive=False):
         wrapper = self.root / 'run.cmd'
         wrapper.write_text('@echo off\nset "LOCALAPPDATA=' + self.windows_path(self.appdata) +
                            '"\nset "LOCAL_WORLD_PROBE=' + self.windows_path(self.record) +
-                           '"\ncall "' + self.windows_path(self.script) + '"\n', encoding='utf-8')
+                           '"\ncall "' + self.windows_path(self.script) +
+                           ('"\n' if interactive else '" --no-pause\n'), encoding='utf-8')
         command = ['cmd.exe', '/d', '/c', self.windows_path(wrapper)]
         if os.name != 'nt':
             command.insert(0, WINE)
-        return subprocess.run(command, env=self.env, cwd=self.root, capture_output=True, timeout=40)
+        return subprocess.run(command, env=self.env, cwd=self.root, capture_output=True,
+                              input=b'\r\n' if interactive else b'', timeout=40)
 
     def test_missing_binary_does_not_create_world(self):
         result = self.run_script()
         self.assertNotEqual(result.returncode, 0)
+        self.assertIn(b'Oberin Server.exe', result.stdout)
+        self.assertIn(b'Extract All', result.stdout)
         self.assertFalse(self.appdata.exists())
+
+    def test_incomplete_extraction_is_reported_before_creating_world(self):
+        self.install_probe()
+        (self.package / 'OpenPlay Modules/TCPIP.dll').unlink()
+        result = self.run_script()
+        self.assertEqual(result.returncode, 1, result.stdout + result.stderr)
+        self.assertIn(b'TCPIP.dll', result.stdout)
+        self.assertFalse(self.appdata.exists())
+        self.assertFalse(self.record.exists())
+
+    def test_world_path_is_a_file(self):
+        self.install_probe()
+        self.world.parent.mkdir(parents=True)
+        self.world.write_bytes(b'keep me')
+        result = self.run_script()
+        self.assertEqual(result.returncode, 1)
+        self.assertIn(b'not a directory', result.stdout)
+        self.assertEqual(self.world.read_bytes(), b'keep me')
+        self.assertFalse(self.record.exists())
 
     def test_new_world_and_override_reset_with_space_paths(self):
         self.install_probe()
@@ -271,7 +303,22 @@ class WindowsWorldTests(unittest.TestCase):
     def test_failed_launch_exit_status(self):
         self.install_probe()
         self.env['LOCAL_WORLD_EXIT'] = '17'
-        self.assertEqual(self.run_script().returncode, 17)
+        result = self.run_script(interactive=True)
+        self.assertEqual(result.returncode, 17, result.stdout + result.stderr)
+        self.assertIn(b'Exit code: 17', result.stdout)
+        self.assertIn(b'Local World startup.log', result.stdout)
+        self.assertIn(b'Oberin Error Log', result.stdout)
+        self.assertIn(b'Probe stdout', self.log.read_bytes())
+        self.assertIn(b'Probe stderr', self.log.read_bytes())
+        self.assertIn(b'Exit code: 17', self.log.read_bytes())
+        self.assertIn(b'Probe stderr', result.stdout)
+
+    def test_quick_clean_exit_also_exposes_startup_messages(self):
+        self.install_probe()
+        result = self.run_script()
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+        self.assertIn(b'Exit code: 0', result.stdout)
+        self.assertIn(b'Probe stdout', result.stdout)
 
 
 if __name__ == '__main__':
