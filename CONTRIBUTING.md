@@ -1,5 +1,7 @@
 # Contributing
 
+[Join the Oberin Discord](https://discord.gg/JhkeSwHfcT) to meet players and contributors, discuss ideas, and find a first project to help with.
+
 Maintainers preparing source for redistribution should follow the
 [community source export guide](Documentation/COMMUNITY_SOURCE.md).
 

@@ -6,7 +6,7 @@ Oberin is an online fantasy role-playing game created by David M. Bourg and Glen
 
 [Play](Documentation/FIRST_STEPS.md) · [FAQ](Documentation/FAQ.md) · [Build](BUILDING.md) · [Host a server](HOSTING.md) · [Contribute](CONTRIBUTING.md)
 
-[oberin.io](https://oberin.io/) · [oberin.org](https://oberin.org/) · [oberin.net](https://oberin.net/)
+[oberin.io](https://oberin.io/) · [oberin.org](https://oberin.org/) · [oberin.net](https://oberin.net/) · [Join the Oberin Discord](https://discord.gg/JhkeSwHfcT)
 
 ![A Ranger exploring Oberin Classic](Documentation/images/oberin-native-linux-gameplay.jpg)
 
