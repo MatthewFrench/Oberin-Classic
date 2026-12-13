@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 1,
+  "server": {
+    "id": "local-debug",
+    "featureFlags": {},
+    "runtimeConfig": {},
+    "presentation": {
+      "loginMessageLines": [
+        "Welcome to Oberin.",
+        "Behave."
+      ]
+    },
+    "notifications": {
+      "events": {
+        "targets": {
+          "default": {
+            "ntfy": {},
+            "discord": {
+              "username": "Oberin Bot"
+            }
+          },
+          "helpRequests": {
+            "ntfy": {},
+            "discord": {
+              "username": "Oberin Help"
+            }
+          },
+          "gmAudit": {
+            "ntfy": {},
+            "discord": {
+              "username": "Oberin GM Audit"
+            }
+          },
+          "characterCreation": {
+            "ntfy": {},
+            "discord": {
+              "username": "Oberin Character Creator"
+            }
+          }
+        },
+        "routes": {
+          "helpRequest": "helpRequests",
+          "gmCommandAudit": "gmAudit",
+          "characterCreated": "characterCreation",
+          "characterCreatorEnabled": "characterCreation",
+          "characterCreatorDisabled": "characterCreation"
+        },
+        "queueCapacity": 256
+      },
+      "secretValues": {
+        "default": {
+          "ntfy": {
+            "topicUrl": "https://ntfy.sh/your-topic",
+            "authToken": "your-ntfy-token"
+          },
+          "discord": {
+            "webhookUrl": "https://discord.com/api/webhooks/your/default/webhook"
+          }
+        },
+        "helpRequests": {
+          "ntfy": {
+            "topicUrl": "https://ntfy.sh/your-help-topic",
+            "authToken": "your-ntfy-token"
+          },
+          "discord": {
+            "webhookUrl": "https://discord.com/api/webhooks/your/help/webhook"
+          }
+        },
+        "gmAudit": {
+          "ntfy": {
+            "topicUrl": "https://ntfy.sh/your-gm-audit-topic",
+            "authToken": "your-ntfy-token"
+          },
+          "discord": {
+            "webhookUrl": "https://discord.com/api/webhooks/your/gm-audit/webhook"
+          }
+        },
+        "characterCreation": {
+          "ntfy": {
+            "topicUrl": "https://ntfy.sh/your-character-topic",
+            "authToken": "your-ntfy-token"
+          },
+          "discord": {
+            "webhookUrl": "https://discord.com/api/webhooks/your/character/webhook"
+          }
+        }
+      },
+      "auditPaths": {
+        "gameMasterTextLogPath": "GM Logs/Oberin GM Command Audit Log",
+        "playerLoginTextLogPath": "Oberin Logs/Oberin Player Login Audit Log",
+        "characterCreationTextLogPath": "CC Logs/Oberin Character Creation Audit Log"
+      }
+    }
+  }
+}

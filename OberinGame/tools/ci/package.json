@@ -1,0 +1,15 @@
+{
+  "name": "oberin-ci-tools",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "bun@1.3.9",
+  "description": "Optional native server integration checks",
+  "devDependencies": {
+    "@types/node": "24.5.2",
+    "typescript": "5.9.2"
+  },
+  "scripts": {
+    "typecheck": "bunx tsc --project tsconfig.json --noEmit",
+    "character-creation:http-integration": "bun run ts/character_creation_http_integration_check.ts"
+  }
+}

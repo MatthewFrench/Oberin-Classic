@@ -1,0 +1,6 @@
+Attribution extracted verbatim from name-table record 0 in BlackChancery-Regular.ttf.
+Font SHA-256: 532c89b9841cfbced0f4337863d6b062f4e8b92902f73d369bd302a2b39234d2
+The embedded public-domain statement is preserved below. The original
+distribution/source of this binary has not been independently verified.
+
+From Doug Miles' Black Chancery bitmap font. Outlines by Earl Allen & Doug Miles. Public domain.

@@ -1,0 +1,123 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Pixie
+//*************************************************************************//
+SPEED=31; // 35 is the max, might need to change this ?
+DOMAIN=3;
+MOBILE=TRUE;
+HIT_POINTS=60;
+STRENGTH=40;
+INTELLIGENCE=90;
+DEXTERITY=90;
+ALIGNMENT=0;
+MIN_GOLD=1;
+MAX_GOLD=3;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=TRUE;
+CORPSE_ID=192;
+LOCK=0;
+MIN_DAMAGE=1;
+MAX_DAMAGE=5;
+ATTACK_RANGE=3;
+ARMOR_RATING=10;
+MAGIC_RESIST=35;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=FALSE;
+VEG_EATER=TRUE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=5;
+TRACKING_LEVEL=5;
+TAMING_LEVEL=10;
+SIZE=0;
+MAGERY_LEVEL=4;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=100;
+SELFHEAL_TRIGGER=20;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=2;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=560;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(1011,0,25);  //Chaos //20
+#spell(339,100,15); //explosion //20
+#spell(330,75,20);  //poison
+#spell(337,75,10);  //disorient
+//#spell(321,0,10); //weaken
+#spell(338,75,20);  //paralyze
+#spell(1001,50,10); // Magic Arrow
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+#if (ENGLISH,ATTACKING,HUMAN) say(Die you big nasty thing you!);
+#if (ENGLISH,ATTACKING,HUMAN) say(Take that!);
+#if (ENGLISH,ATTACKING,HUMAN) say(Take that!);
+#if (ENGLISH,ATTACKING,HUMAN) say(Hiyaww!!);
+#if (ENGLISH,ATTACKING,CLERIC) say(The forest hates your kind!);
+#if (ENGLISH,ATTACKING,ROGUE) say(The forest hates your kind!);
+#if (ENGLISH,ATTACKING,WIZARD) say(The forest hates your kind!);
+#if (ENGLISH,ATTACKING,WIZARD) say(Stop it!);
+#if (ENGLISH,ATTACKING,FIGHTER) say(Brute!);
+#if (ENGLISH,ATTACKING,FIGHTER) say(I'm too fast for your flyswatter!);
+#if (ENGLISH,ATTACKING,RANGER) say(Brute!);
+#if (ENGLISH,ATTACKING,RANGER) say(Haha! I'm too fast for your sticks!);
+#if (ENGLISH,ATTACKING,PET) say(Why beastie? Why?);
+#if (ENGLISH,ATTACKING,PET) say(Poor thing is brainwashed!);
+#if (ENGLISH,ATTACKING,DRUID) say(Why beastie? Why?);
+
+#if (ENGLISH,RETREATING) say(You would kill me?!);
+#if (ENGLISH,RETREATING) say(That hurts!);
+#if (ENGLISH,RETREATING) say(Someone help me!);
+#if (ENGLISH,RETREATING) say(Please, no!);
+
+#if (ENGLISH,CHASING,HUMAN) say(I'm too fast for you!);
+#if (ENGLISH,CHASING,HUMAN) say(You cannot outrun us!);
+#if (ENGLISH,CHASING,HUMAN) say(We have wings human!);
+
+#if (ENGLISH,KILLING,HUMAN) say(Now you pay!);
+#if (ENGLISH,KILLING,HUMAN) say(Yay!);
+#if (ENGLISH,KILLING,HUMAN) say(Hooray!);
+
+#if (ENGLISH,HIDING,HUMAN) say(I know I saw something...);
+
+#if (ENGLISH,JUST_HID,HUMAN) say(Hmmm....);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+//#inventory(352,1,2); // 2 to 4 raw steaks
+//#inventory(291,0,2); // 30 to 50 feathers
+//#inventory(411,0,1); // 0 to 1 red egg
+#inventory(751,0,1); // x dust

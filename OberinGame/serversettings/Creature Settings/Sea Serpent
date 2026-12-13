@@ -1,0 +1,90 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Sea Serpent
+//*************************************************************************//
+SPEED=50;
+DOMAIN=2;
+MOBILE=TRUE;
+HIT_POINTS=175;
+STRENGTH=175;
+INTELLIGENCE=60;
+DEXTERITY=50;
+ALIGNMENT=0;
+MIN_GOLD=850;
+MAX_GOLD=1200;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=TRUE;
+CORPSE_ID=42;
+LOCK=0;
+MIN_DAMAGE=60;
+MAX_DAMAGE=90;
+ATTACK_RANGE=2;
+ARMOR_RATING=65;
+MAGIC_RESIST=40;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=11;
+TRACKING_LEVEL=11;
+TAMING_LEVEL=15;
+SIZE=2;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(352,6,10); // 6 to 10 raw steaks
+#inventory(387,0,5); // 0 to 2 green crystals
+#inventory(388,0,5); // 0 to 2 red crystals
+#inventory(389,0,5); // 0 to 2 blue crystals
+#inventory(390,0,5); // 0 to 2 purple crystals
+#inventory(391,0,5); // 0 to 2 orange crystals
+#inventory(392,0,5); // 0 to 2 yellow crystals
+#inventory(409,0,5); // 0 to 2 fire crystals
+#inventory(416,0,5); // 0 to 2 black crystals
+#inventory(412,0,1); // purple egg

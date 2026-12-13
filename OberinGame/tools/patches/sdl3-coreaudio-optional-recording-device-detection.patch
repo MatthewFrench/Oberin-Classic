@@ -1,0 +1,62 @@
+diff --git a/src/audio/coreaudio/SDL_coreaudio.m b/src/audio/coreaudio/SDL_coreaudio.m
+--- a/src/audio/coreaudio/SDL_coreaudio.m
++++ b/src/audio/coreaudio/SDL_coreaudio.m
+@@ -146,8 +146,14 @@ static void RefreshPhysicalDevices(void)
+         }
+     }
+ 
++    // Keep upstream behavior by default, but allow downstream apps that only
++    // need playback to opt out of touching CoreAudio recording-device
++    // enumeration paths.
++    const bool include_recording_devices = SDL_GetHintBoolean("SDL_AUDIO_COREAUDIO_INCLUDE_RECORDING_DEVICES", true);
++    const int recording_device_passes = include_recording_devices ? 2 : 1;
++
+     // any non-zero items remaining in `devs` are new devices to be added.
+-    for (int recording = 0; recording < 2; recording++) {
++    for (int recording = 0; recording < recording_device_passes; recording++) {
+         const AudioObjectPropertyAddress addr = {
+             kAudioDevicePropertyStreamConfiguration,
+             recording ? kAudioDevicePropertyScopeInput : kAudioDevicePropertyScopeOutput,
+@@ -284,6 +290,8 @@ static OSStatus DefaultRecordingDeviceChangedNotification(AudioObjectID inObject
+ static void COREAUDIO_DetectDevices(SDL_AudioDevice **default_playback, SDL_AudioDevice **default_recording)
+ {
+     RefreshPhysicalDevices();
++    const bool include_recording_devices = SDL_GetHintBoolean("SDL_AUDIO_COREAUDIO_INCLUDE_RECORDING_DEVICES", true);
++
+ 
+     AudioObjectAddPropertyListener(kAudioObjectSystemObject, &devlist_address, DeviceListChangedNotification, NULL);
+ 
+@@ -299,14 +307,16 @@ static void COREAUDIO_DetectDevices(SDL_AudioDevice **default_playback, SDL_Aud
+     }
+     AudioObjectAddPropertyListener(kAudioObjectSystemObject, &default_playback_device_address, DefaultPlaybackDeviceChangedNotification, NULL);
+ 
+-    size = sizeof(AudioDeviceID);
+-    if (AudioObjectGetPropertyData(kAudioObjectSystemObject, &default_recording_device_address, 0, NULL, &size, &devid) == noErr) {
+-        SDL_AudioDevice *device = FindCoreAudioDeviceByHandle(devid, true);
+-        if (device) {
+-            *default_recording = device;
++    if (include_recording_devices) {
++        size = sizeof(AudioDeviceID);
++        if (AudioObjectGetPropertyData(kAudioObjectSystemObject, &default_recording_device_address, 0, NULL, &size, &devid) == noErr) {
++            SDL_AudioDevice *device = FindCoreAudioDeviceByHandle(devid, true);
++            if (device) {
++                *default_recording = device;
++            }
+         }
++        AudioObjectAddPropertyListener(kAudioObjectSystemObject, &default_recording_device_address, DefaultRecordingDeviceChangedNotification, NULL);
+     }
+-    AudioObjectAddPropertyListener(kAudioObjectSystemObject, &default_recording_device_address, DefaultRecordingDeviceChangedNotification, NULL);
+ }
+ 
+ #else  // iOS-specific section follows.
+@@ -1005,7 +1015,9 @@ static void COREAUDIO_DeinitializeStart(void)
+ #ifdef MACOSX_COREAUDIO
+     AudioObjectRemovePropertyListener(kAudioObjectSystemObject, &devlist_address, DeviceListChangedNotification, NULL);
+     AudioObjectRemovePropertyListener(kAudioObjectSystemObject, &default_playback_device_address, DefaultPlaybackDeviceChangedNotification, NULL);
+-    AudioObjectRemovePropertyListener(kAudioObjectSystemObject, &default_recording_device_address, DefaultRecordingDeviceChangedNotification, NULL);
++    if (SDL_GetHintBoolean("SDL_AUDIO_COREAUDIO_INCLUDE_RECORDING_DEVICES", true)) {
++        AudioObjectRemovePropertyListener(kAudioObjectSystemObject, &default_recording_device_address, DefaultRecordingDeviceChangedNotification, NULL);
++    }
+ #endif
+ }
+

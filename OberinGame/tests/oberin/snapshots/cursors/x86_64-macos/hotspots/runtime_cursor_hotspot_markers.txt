@@ -1,0 +1,15 @@
+Runtime cursor hotspot overlays
+crsr_128: hotspot=5,8 overlay=crsr_128_hotspot.png
+crsr_129: hotspot=7,0 overlay=crsr_129_hotspot.png
+crsr_130: hotspot=8,1 overlay=crsr_130_hotspot.png
+crsr_131: hotspot=8,14 overlay=crsr_131_hotspot.png
+crsr_132: hotspot=1,8 overlay=crsr_132_hotspot.png
+crsr_133: hotspot=14,8 overlay=crsr_133_hotspot.png
+crsr_134: hotspot=2,13 overlay=crsr_134_hotspot.png
+crsr_135: hotspot=13,13 overlay=crsr_135_hotspot.png
+crsr_136: hotspot=2,2 overlay=crsr_136_hotspot.png
+crsr_137: hotspot=13,2 overlay=crsr_137_hotspot.png
+crsr_138: hotspot=7,7 overlay=crsr_138_hotspot.png
+crsr_139: hotspot=1,1 overlay=crsr_139_hotspot.png
+crsr_140: hotspot=1,1 overlay=crsr_140_hotspot.png
+crsr_228: hotspot=8,8 overlay=crsr_228_hotspot.png

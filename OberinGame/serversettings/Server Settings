@@ -1,0 +1,3883 @@
+// GM JUMPS
+#gmjump("/neivdorm",2015,40);
+#gmjump("/neivstudy",2115,40);
+#gmjump("/arr",1278,1589);
+#gmjump("/five",942,799);
+#gmjump("/suzugane",1091,690); // Suzugane
+#gmjump("/diluculo",600,1629); // Diluculo Guardians
+#gmjump("/hiddenv",1430,655); // Near-duplicate of hv... I swear I didn't do it! -F.
+#gmjump("/cem2",823,659);
+#gmjump("/mine",1595,444); // South Duldrus
+#gmjump("/bank2",962,696);
+#gmjump("/bank3",181,1109);
+#gmjump("/bank",792,1599);
+#gmjump("/ruins",1349,1596); // The Endless Night goes here. The Shrine was built when Aborek was still Brogan's Keep. What might have been here? A prison?
+#gmjump("/trees",1503,966);
+#gmjump("/cavestart",1498,584);
+#gmjump("/caveend",1552,701);
+#gmjump("/lizard",868,205);
+#gmjump("/temple",414,1285);
+#gmjump("/temple2",1534,1369); // There weren't any temples here... so we added a ruined/overgrown one. Former Silver Knight Temple, perhaps?
+#gmjump("/caves",1074,558);
+#gmjump("/town",640,383);
+#gmjump("/beach",1168,1008); // AKA "Center Island" or "Medius Island". The Lotus Portal at the end of Rem's Revenge goes here
+#gmjump("/tunnel",1087,588);
+#gmjump("/tunnel2",1006,342);
+#gmjump("/jink",31,28);
+#gmjump("/volc2",1398,115);
+#gmjump("/testcave",267,1932);
+#gmjump("/gmhome",1979,26);
+#gmjump("/sewer",988,732);
+#gmjump("/sewer2",1841,1958);
+#gmjump("/volcano",307,1554);
+#gmjump("/blackisle",1114,1724);
+#gmjump("/lair",1366,1942);
+#gmjump("/bd",1382,1591);
+#gmjump("/cem1",669,1704);
+#gmjump("/room",1287,1937);
+#gmjump("/portp",1510,1578);
+#gmjump("/portb",1528,615);
+#gmjump("/porto",757,1514);
+#gmjump("/portw",820,1956);
+#gmjump("/portr",260,969);
+#gmjump("/portg",940,903);
+#gmjump("/portf",259,1593);
+#gmjump("/pillars",902,1346);
+#gmjump("/batcave",1044,587); // Or Spider Cave, less ambiguous
+#gmjump("/town2",987,1025);
+#gmjump("/hermit",544,1524);
+#gmjump("/town3",1338,822);
+#gmjump("/bank4",1631,1636);
+#gmjump("/cavedun",1964,1267); // Sometimes called Avesne's Cave
+#gmjump("/bonehouse",1364,1298); // "Cannibal" or Special Items Buyer
+#gmjump("/king",1005,727);
+#gmjump("/gamble",1001,1015);
+#gmjump("/trollcave",1393,1061); // Now called Dragon's Mouth
+#gmjump("/stab2",1005,679);
+#gmjump("/stab3",209,1056);
+#gmjump("/stab3b",174,1217);
+#gmjump("/stab1",767,1595);
+#gmjump("/stab4",1644,1601);
+#gmjump("/store",539,1929);
+#gmjump("/hag",611,414);
+#gmjump("/snow",1791,61);
+#gmjump("/noob",1932,1715);
+#gmjump("/posta",562,1035); // Port Gast
+#gmjump("/postb",540,640); // "Forgetown" or "Wolf Forge"
+#gmjump("/mine2",1659,418);
+#gmjump("/mr",1467,939);
+#gmjump("/ant",707,1608);
+#gmjump("/queen",1570,1870);
+#gmjump("/cent",1627,1971);
+#gmjump("/centroad",1361,1090);
+#gmjump("/temp3",153,1080);
+#gmjump("/temp4",1630,1587);
+#gmjump("/temp5",1670,745);
+#gmjump("/temp1",733,1628);
+#gmjump("/temp2",949,681);
+#gmjump("/temp6",357,338);
+#gmjump("/pvptemp",1449,1965);
+#gmjump("/jail3",176,1202);
+#gmjump("/jail1",752,1607);
+#gmjump("/abr",526,756);
+#gmjump("/dbr",1646,793);
+#gmjump("/mbr",1203,1278);
+#gmjump("/lbr",831,1193);
+#gmjump("/redbat",826,1254);
+#gmjump("/sam",361,1563);
+#gmjump("/gypsy",1657,398);
+#gmjump("/srcn",664,396);
+#gmjump("/scamp",1132,1019);
+#gmjump("/nether",1534,377);
+#gmjump("/oasis",447,1096);
+#gmjump("/crypt",1970,1970);
+#gmjump("/ca",1561,1557);
+#gmjump("/raven",593,1073);
+#gmjump("/rebels",847,1483);
+#gmjump("/gmroom",1970,1932);
+#gmjump("/cem3",124,1269);
+#gmjump("/cem4",1529,1652);
+#gmjump("/brose",145,335);
+#gmjump("/paths",756,1419);
+#gmjump("/riders",1653,1216);
+#gmjump("/lcave",440,1603); // Rat Cave
+#gmjump("/sect",1326,873);
+#gmjump("/gest",948,1043);
+#gmjump("/king3",171,1174);  // Andris throne
+#gmjump("/ebony",1123,536);
+#gmjump("/mav",1313,1569);
+#gmjump("/black",725,1067); // Black Roses, the Guild
+#gmjump("/guardian",359,897); // Guardians GH
+#gmjump("/merc",1433,1155);
+#gmjump("/lv",0689,1664);
+#gmjump("/av",0161,0981);
+#gmjump("/abridge",0527,0756); // Near duplicate of abr
+#gmjump("/mv",0934,0924);
+#gmjump("/jesters",1648,1525);
+#gmjump("/tipsy",1716,0729);
+#gmjump("/mlake",1457,1333);
+#gmjump("/pdawn",1441,0864);
+#gmjump("/cavs",1549,0633);
+#gmjump("/ck",1543,0655); // Their other hall
+#gmjump("/noob2",1931,1740);
+#gmjump("/whe",1515,1591);
+#gmjump("/sun",328,1134);
+#gmjump("/lairi",1973,579);
+#gmjump("/lairf",1933,530); // Later used as Arena, later used as GM Jail, now The Realm Between.
+#gmjump("/lairl",1893,522);
+#gmjump("/lairb",1893,591);
+#gmjump("/pvpw",1490,1883);
+#gmjump("/pvpe",1490,1953);
+#gmjump("/pledge",891,537);
+#gmjump("/cof",712,1573);
+#gmjump("/dg",599,1629); // Near-duplicate of "diluculo"; also creates an ambiguity with "gate"
+#gmjump("/lava",1194,1910);
+#gmjump("/brosein",457,1924);
+#gmjump("/bdent",700,1977);
+#gmjump("/bdend",779,1965);
+#gmjump("/gohoran",1338,822); // Exact duplicate of "town3", probably why this one doesn't work
+#gmjump("/misle",1769,1769); // Marali island
+#gmjump("/gate",1307,971); // Dragon's Gate GH
+#gmjump("/dorm",1892,1501);  // RTQ Cells - now the basement of Mirith Castle
+#gmjump("/tower",69,927);  // Outside of Nystral's Tower
+#gmjump("/acave",177,1253); // Pixie Cave
+#gmjump("/ekeep",1940,1490);  // Formerly "RTQ Keep". The Black Asylum - The DDD's Hideout before it was Destroyed in 438
+#gmjump("/forest",1977,984);  // RTQ Forest - now an intermediate level of The Hidden Peak
+#gmjump("/ccave",724,752);    // Crassaur's Descent
+#gmjump("/ttemp",1899,1269);  // Nystral's Tower Dragon Temple
+#gmjump("/tlava",1964,1164);  // Nystral's Tower Lava Maze
+#gmjump("/tower2",1906,1169);  // Nystral's Tower 2nd Floor Classrooms
+#gmjump("/tower3",1904,1228);  // Nystral's Tower 3rd Floor Maze Halls
+#gmjump("/tower4",1889,1315);  // Nystral's Tower 4rd Floor Pixies
+#gmjump("/tower5",1873,1264);  // Nystral's Tower 5th Floor Dragons
+#gmjump("/tower6",1925,1316);  // Nystral's Tower 6th Floor Golems
+#gmjump("/tower7",1970,1314);  // Nystral's Tower 7th Floor Nystral's Quarters
+#gmjump("/gld",1524,595);  // Gold of the Gods GH - Can't start a GM Jump with /go
+#gmjump("/priv",53,162);  // Privateer Hideout - "Floating Fortress"
+#gmjump("/token",350,225);  // The Island Formerly Known as Token Island
+#gmjump("/al",822,607);  // Arctic Legion GH
+#gmjump("/mc",1964,892);  // Marali crypt
+#gmjump("/ko",1930,987);  // Knocking a Player Out
+#gmjump("/ordo",669,672);  // Ordo Chao
+#gmjump("/uwcave",1934,922); // Underwater Cave - currently inaccessible, playing host to GM Bank.
+#gmjump("/ac",1932,947); // Andris Crypt
+#gmjump("/tlost",1874,1370); // Nystral's Tower Ritual Floor
+#gmjump("/hv",1429,664); // Hidden Vale Guild Hall
+
+
+// GM JUMPS 04-28-2013
+#gmjump("/atoll",1307,130); // Atoll Entrance
+#gmjump("/atoll2",1453,114); // Atoll House
+#gmjump("/mc2",1974,763); // Marali Crypt L2
+#gmjump("/sand1",1959,682); // Sand Tunnel L1 - future entrance to Lost Desert
+#gmjump("/sand2",1951,706); // Sand Tunnel L2
+#gmjump("/sand3",1937,732); // Sand Tunnel L3
+#gmjump("/twist",1928,750); // Twisting Caves Start
+#gmjump("/twist2",1909,799); // Twisting Caves Entrance 2
+#gmjump("/twist3",1912,696); // Twisting Cave L3
+#gmjump("/rcave",1914,310); // Random Cave - used by Peytra Gray now
+#gmjump("/sknights",1966,292); // Silver Knights' Cave
+#gmjump("/brigo2",1956,378); // Brigobaen L2
+#gmjump("/lab1",1867,475); // Lab ladder
+#gmjump("/lab2",1890,397); // Lab portal
+#gmjump("/ipath",1973,481); // Ice Path
+#gmjump("/ispiral",1932,619); // Ice Spiral
+#gmjump("/jail4",1966,664); // Marali Jail
+#gmjump("/sewersp",1969,619); // Marali Sewer Spiral
+#gmjump("/vaupbed",1933,671); // Marali City L2
+#gmjump("/phase",1899,756); // Phase Serpent Lake
+#gmjump("/vale",1470,655); // Hidden Vale (not the guild)
+#gmjump("/turtle",1006,1406); // Turtle Island
+#gmjump("/revenge",1951,821); // Rem's Revenge
+#gmjump("/snakep",1959,334); // Snake Pit - Druids can teleport here
+#gmjump("/den1",1876,1445); // Bear Den 1
+#gmjump("/den2",1924,1451); // Bear Den 2
+#gmjump("/den3",1895,1432); // Bear Den 3
+#gmjump("/den4",1935,1450); // Bear Den 4 - the one with the chest
+#gmjump("/den5",1977,1442); // Bear Den 5 - connects to Fyod
+#gmjump("/mtunnel",1942,428); // Marali Tunnel
+#gmjump("/port",76,1328); // Andris Port of Morganstown
+
+// GM JUMPS - UPDATE 2019-05-05
+// Misc.
+#gmjump("/pokedeye",1968,1363); // Eye prison chamber
+#gmjump("/thirteen",1943,1395); // The abandoned Black Hand hideout beneath Bear Den 5
+
+// Creed Lair
+#gmjump("/guillotine",398,1907);
+
+// The Shrine of the Disciples
+#gmjump("/atolldoor",1397,106); // The Door Between
+#gmjump("/wolf",1885,1732); // The Wolf - Altar of Dethras
+#gmjump("/dove",1948,1683); // The Dove - Altar of Valdonna
+#gmjump("/fish",1921,1655); // The Fish - Altar of Mha
+#gmjump("/spider",1900,1620); // The Spider - Altar of Elara
+#gmjump("/tranquility",1960,1541); // The Hall of Tranquility (Phern)
+#gmjump("/illusions",1947,1588); // The Walk of Illusions
+#gmjump("/twilight",1978,1588); // Twilight Harbor
+#gmjump("/cosmic",1982,1664); // The Cosmic Library
+#gmjump("/shrineport1",1981,1627); // The Cosmic Portal
+#gmjump("/shrineport2",1900,1589); // The Shrine Portal
+#gmjump("/repose",1873,1571); // The Cavern of Repose
+#gmjump("/endnight",1911,1808); // The Endless Night
+#gmjump("/nightends",1870,1795); // This is one pace SW of the hidden exit
+
+// Misc. and Ruins
+#gmjump("/memorial",461,1783); // Memorial Island
+#gmjump("/watering",1535,1128); // Watering Hole - Marali
+#gmjump("/bird",1218,993); // Vermillion Bird - Ruins
+#gmjump("/crimson",295,1343); // Crimson Thorns - Ruins
+#gmjump("/equal",489,1437); // Equitas Concilium - Ruins
+#gmjump("/grove",1088,1220); // Eucalyptus Grove - Lion Peninsula
+#gmjump("/trince",1964,506); // Ancient Ruins of Trince
+
+// GM JUMPS - TWEAK 2020-03-10 and beyond
+#gmjump("/voidgate",1025,999); // Foehan Voidgate
+// #gmjump("/voidrealm",1919,113); // Snow-like area of the Void - deleted
+// #gmjump("/ardent1",1944,206); // Void - Ardent Building N - deleted
+// #gmjump("/ardent2",1891,244); // Void - Ardent Building S - deleted
+#gmjump("/rellia",1294,1971); // Rellia's Library
+#gmjump("/arena",181,1276); // Grand Arena of the BMF. Formerly a dupe of Lair F.
+#gmjump("/rockcrown",582,549); // Troll Woods "Rock Crown". Now the eastern entrance to Troll Palace.
+#gmjump("/morganstown",124,1392); // Morganstown East
+#gmjump("/crescent",171,1458); // Crescent Island
+#gmjump("/poisonmirith",818,520); // Poison Island Mirith
+#gmjump("/poisonmarali",1309,1670); // Poison Island Marali
+#gmjump("/avesne",1939,1290); // Avesne's Cave and Golem 58
+#gmjump("/phaseisland",450,673); // Phase Island, Former ARDENT Rift
+#gmjump("/lerisoutheast",728,1671); // SE Gate of Lerilin
+#gmjump("/lerieast",776,1659); // E Door of Lerilin
+#gmjump("/dograce",811,1647); // The Dog Race on the Sands (N Beach of Lerilin)
+#gmjump("/leribeach",794,1668); // E Beach of Lerilin
+#gmjump("/lerigambler",798,1587); // Gambler's Corner of Lerilin
+#gmjump("/peytra",1416,1433); // Peytra Gray's Haunt
+#gmjump("/peytra2",1910,321); // Peytra Gray's Abode
+
+// GM JUMPS 2020-06-26
+#gmjump("/newmirith",825,1794); // New Mirith
+#gmjump("/bgrove",31,1924); // Bracken Grove (Inside)
+#gmjump("/plum",62,1908); // Plum Library
+#gmjump("/shadowcave",287,1886); // Shadow Cave
+#gmjump("/icehouse",1765,235); // Ice House
+#gmjump("/msl",717,1653); // MSL
+#gmjump("/mslhut",676,1579); // MSL Observation Hut
+#gmjump("/bath",59,1972); // MSL Bath House
+#gmjump("/palace1",1873,161); // Troll Palace - East Camp
+#gmjump("/palace2",1906,143); // Troll Palace - Forge
+#gmjump("/palace3",1887,93); // Troll Palace - Central Camp
+#gmjump("/palace4",1895,43); // Troll Palace - West Camp
+#gmjump("/palace5",658,488); // Troll Palace - Backdoor
+#gmjump("/wind1",81,1711); // Windswept Islands - Lighthouse
+#gmjump("/wind2",80,1761); // Windswept Islands - Southern Cliffs
+#gmjump("/wind3",137,1749); // Windswept Islands - Big Bay
+#gmjump("/wind4",140,1658); // Windswept Islands - NW Corner
+#gmjump("/wind5",100,1670); // Windswept Islands - Oasis
+#gmjump("/cove1",1972,251); // Windswept Islands - Cove 1 - Big Bay
+#gmjump("/cove2",1969,272); // Windswept Islands - Cove 2 - Backdoor
+#gmjump("/cove3",1949,255); // Windswept Islands - Cove 3 - The Mountain Passage
+#gmjump("/cove4",1924,272); // Windswept Islands - Cove 4 - SE Corner
+#gmjump("/cove5",1903,239); // Windswept Islands - Cove 5 - Southern Cliffs
+#gmjump("/cove6",1924,174); // Windswept Islands - Cove 6 - Southwest of Lighthouse
+#gmjump("/cove7",1939,212); // Windswept Islands - Cove 7 - The Lighthouse
+#gmjump("/cove8",1958,127); // Windswept Islands - Cove 8 - West Edge
+#gmjump("/cove9",1975,175); // Windswept Islands - Cove 9 - Double Lake Island
+#gmjump("/cove10",1976,198); // Windswept Islands - Cove 10 - Small Bay
+#gmjump("/cove11",1976,219); // Windswept Islands - Cove 11 - North Mountains
+#gmjump("/uni1",1259,1944); // (Old) University of Andris
+#gmjump("/sw1",199,98); // SW Archipelago 1 - Pirate's Cove
+#gmjump("/sw2",173,189); // SW Archipelago 2 - N of the Floating Fortress
+#gmjump("/sw3",152,311); // SW Archipelago 3 - Skull Island
+#gmjump("/sw4",175,486); // SW Archipelago 4 - Split Island
+#gmjump("/sw5",309,133); // SW Archipelago 5 - James Island
+#gmjump("/sw6",251,225); // SW Archipelago 6 - Shelter Island
+#gmjump("/sw7",260,289); // SW Archipelago 7 - Small Island
+#gmjump("/sw8",241,380); // SW Archipelago 8 - Sandpiper Island
+#gmjump("/sw9",354,222); // SW Archipelago 9 - Token Island
+#gmjump("/sw10",374,365); // SW A1chipelago 10 - Temple Island
+#gmjump("/sw11",355,457); // SW Archipelago 11 - Canopy Island
+#gmjump("/pvp",1490,1919); // OOC PVP
+#gmjump("/lancaster",133,1094); // Lancaster Hollow (where Serene was drained to create the ID)
+
+// GM JUMPS 2021-02-24
+#gmjump("/gmbank",1874,900); // Permanent chests in uwcave for damaged magic items to use as RTQ loot, inaccessible to PCs.
+#gmjump("/bdbank",779,1899);
+
+// GM JUMPS 2021-04-12
+#gmjump("/gpark",926,611); // Gooey Park - Can't start a GM Jump with /go
+#gmjump("/gapercoast",1690,806); // Gaper Coast
+#gmjump("/eduldrusroad",1634,521); // East Duldrus Road
+#gmjump("/bloodpass",1447,566); // Blood Pass
+#gmjump("/valleytrib",1440,455); // Valley of Tribulations
+#gmjump("/treewall1",1454,1205); // Wall of Trees - Northwest
+#gmjump("/treewall2",1431,1272); // Wall of Trees - Center
+#gmjump("/treewall3",1387,1339); // Wall of Trees - Southeast
+#gmjump("/treewall4",1371,1261); // Wall of Trees - Southwest
+#gmjump("/dragonbelly",1557,1017); // Belly of the Dragon
+#gmjump("/dragonmouth",1896,1558); // Dragon's Mouth Cave
+#gmjump("/serpentspass",1350,1010); // Serpents' Pass
+#gmjump("/fightingriver",1417,911); // Fighting River
+#gmjump("/fightingdelta",1615,801); // Fighting River Delta
+#gmjump("/sleepingriver",1073,913); // Sleeping River
+#gmjump("/vilohin",979,818); // Vilohin Bridge
+#gmjump("/sleepingmouth",866,633); // Mouth of the Sleeping River
+#gmjump("/bleedingriver",1259,1421); // Bleeding River
+#gmjump("/wakingcreek",1094,1033); // Waking Creek
+#gmjump("/slithering1",1563,758); // Slithering Woods - North
+#gmjump("/slithering2",1491,718); // Slithering Woods - South
+#gmjump("/fighterwoods",1384,743); // Fighter Woods
+#gmjump("/westerntrail",1295,520); // Western Trail
+#gmjump("/belethroad",1247,757); // Beleth Road
+#gmjump("/mirithwest",973,659); // Mirith - West Gate
+#gmjump("/miritheast",934,740); // Mirith - East Gate
+#gmjump("/bootrock",1314,1163); // Marali Wilderness - Boot Rock
+#gmjump("/cauldron",1373,1219); // Marali Wilderness - The Cauldron
+#gmjump("/northerntrail",1640,930); // Northern Trail
+#gmjump("/adamsroad",1612,1276); // Adams Road
+#gmjump("/kangroad",1007,1248); // Kang Road
+#gmjump("/nmaraliwoods",1591,1447); // North Marali Woods
+#gmjump("/smaraliwoods",1199,1425); // South Marali Woods
+#gmjump("/leridocks",843,1621); // Lerilin Docks
+#gmjump("/maralidocks",1679,1605); // Marali Docks
+#gmjump("/welifdocks",705,369); // Welif Docks
+#gmjump("/maraliback",1584,1680); // Marali Backyard
+#gmjump("/smirithroad",745,832); // South Mirith Road
+#gmjump("/lungrock",827,763); // Lung Rock
+#gmjump("/galandirroad",887,1044); // Galandir Road
+#gmjump("/easterntrail",777,1131); // Eastern Trail
+#gmjump("/anchorrock",678,1054); // Anchor Rock
+#gmjump("/gastpath",574,896); // Gast Path
+#gmjump("/gastbeach",503,993); // Gast Beach
+#gmjump("/leper",604,1170); // Leper Island
+#gmjump("/shack",530,1141); // D'aark's Fishing Shack
+#gmjump("/merchant",439,908); // Merchant Island
+#gmjump("/trollisland",462,603); // Troll Island
+#gmjump("/houndhollow",698,969); // Hound Hollow
+#gmjump("/welifroad",734,553); // Welif Road
+#gmjump("/stingingisland",373,685); // Stinging Island
+#gmjump("/stingingforest",267,861); // Stinging Forest
+#gmjump("/walthamroad",320,832); // Waltham Road
+#gmjump("/brackenpark",207,1170); // Bracken Park
+#gmjump("/chaosbeach",112,1109); // Chaos Beach
+#gmjump("/lizardlanding",762,346); // Lizard Landing
+#gmjump("/lizardback",868,255); // Lizard Backyard
+#gmjump("/gauntletpath",931,285); // Lizard Isle - Gauntlet Path
+#gmjump("/poisoncoast",514,577); // Poison Coast
+#gmjump("/southerntrail",525,452); // Southern Trail
+#gmjump("/venomroad",160,1324); // Venom Road
+#gmjump("/brigoroad",541,1324); // Brigobaen Road
+#gmjump("/zombiecoast",697,1216); // Zombie Coast
+#gmjump("/palmerroad",784,1333); // Palmer Road
+#gmjump("/hermitpath",520,1471); // Hermit Path
+#gmjump("/volcanoroad",401,1494); // Volcano Road
+#gmjump("/ratcave",440,1605); // Rat Cave
+#gmjump("/foragerrock",621,1595); // Forager Rock
+#gmjump("/snow2",1715,89); // Ice Island - Middle
+#gmjump("/snow3",1663,129); // Ice Island - South
+#gmjump("/treeroom",1228,1078); // Tree Room - The Dragon's Mouth
+
+// BANKS*****
+
+
+#bank(962,687,976,705); // Mirith
+#bank(164,1108,182,1131); // Andris
+#bank(792,1589,799,1605); // Lerilin
+#bank(1629,1632,1641,1640);  // Marali
+#bank(1968,34,1976,38); // GM
+//#bank(1662,424,1671,429); //Temporary Siege Bank - Duldrus
+
+// TEMPLES*****
+
+#temple(945,674,953,684);
+#temple(402,1268,427,1296);
+#temple(151,1075,155,1085);
+#temple(730,1625,735,1630);
+#temple(1628,1585,1631,1589);
+#temple(355,335,360,342);
+// #temple(1071,1768,1075,1773); // Old PvP
+#temple(1666,742,1674,750);
+
+// TEMPLES 05-05-2013
+#temple(1433,146,1437,150); // Atoll
+#temple(1943,768,1945,770); // Marali Crypt L2
+#temple(1931,289,1941,299); // SIlver Knights
+#temple(1898,413,1902,417); // Lab
+#temple(1883,886,1883,894); // Mhara Cave
+
+//tower
+#temple(1906,1167,1906,1167); //Tower Level 2 Temple
+#temple(1879,1192,1881,1194);// Tower Level 3 Temple
+#temple(1868,1311,1870,1313);// Tower Level 4 Temple
+#temple(1901,1268,1903,1270);// Tower Level 5 Temple
+#temple(1941,1330,1944,1333); //Tower Level 6 Temple
+
+// TEMPLES - UPDATE 2019-05-05
+// Shrine
+#temple(1870,1568,1876,1575); // Before the Shrine Portal - The Cavern of Repose
+#temple(1954,1555,1959,1560); // Beyond the Shrine Portal - The Hall of Tranquility (Phern)
+#temple(1923,1600,1932,1605); // The Pyramid of the Sun (W)
+#temple(1923,1627,1932,1632); // The Pyramid of the Moon (E)
+
+// TEMPLES - UPDATE 2020-07-03
+#temple(1447,1963,1451,1968); // OOC PVP
+#temple(820,1772,823,1774); // New Mirith
+
+//GUILD TEMPLES
+#temple(594,1069,598,1073); // Ravenshield
+#temple(817,1252,821,1256);  // Roman
+#temple(657,396,661,398);  // SRCN
+//#temple(448,1096,453,1098); // Abashari - hall abandoned
+#temple(1653,1213,1659,1217);  // Dragon riders
+#temple(1657,397,1661,399);  // GYPSY
+#temple(1133,1015,1137,1019);  // Scamp
+#temple(361,1568,365,1572);  // Ronin  Samauia Feheniet
+#temple(846,1481,850,1485);  // Rebels 
+#temple(521,1140,525,1142);  // Sect
+#temple(948,1040,952,1044);  // Gestalts
+#temple(757,1414,760,1418);  // paths
+#temple(934,922,938,926);  // MiV
+#temple(1640,1515,1641,1533);  // Jesters
+#temple(1123,536,1127,538);  // Ebony Empire
+#temple(356,895,360,897);  // Guardians
+#temple(1712,726,1715,730);  // Tipsy
+#temple(683,1661,688,1663);  // LV
+#temple(721,1065,725,1069);  // black roses
+#temple(1321,870,1325,874);  // Sect of the crystal
+#temple(155,979,159,983);   // AV
+//#temple(1536,653,1540,657);   // Cav Knights
+#temple(1554,1554,1558,1558);   // Citrinitas Aegis
+#temple(1441,862,1445,866);   // Phoenix Dawn
+#temple(1090,688,1094,692);   // Suzugane
+#temple(1313,1566,1317,1570);   // MaV
+//#temple(492,1431,496,1435);   // Equitas Concilium - hall abandoned
+//#temple(134,1393,138,1395);   // Scarlet Spires - hall abandoned
+// #temple(1514,1588,1518,1591);   // Wu Tang - the hall was destroyed ~2011, but the temple existed until 2020...
+#temple(323,1131,328,1135);   // Children of the Sun
+#temple(891,536,895,538);   // Serpent's Pledge
+#temple(711,1570,715,1574);   // Circle of Friends
+#temple(1304,969,1308,973);    // Dragon's Gate
+#temple(1710,726,1714,731);    // Tipsy Socialists
+#temple(819,606,821,608);    // Arctic Legion
+#temple(665,670,668,672);    // Ordo Choa
+#temple(1429,662,1431,666);   // Hidden Vale
+#temple(941,797,945,801); // FIVE
+#temple(600,1628,603,1630) // Diluculo Guardians
+
+//Charnath
+#temple(716,1864,720,1869);
+//Charnath^
+
+
+// STABLES****
+
+// STABLES 05-05-2013
+#stable(1454,104,1458,108); // Atoll
+#stable(1902,386,1907,395); // Lab
+
+#stable(1004,674,1018,684); // Mirith
+#stable(208,1043,226,1060); // Andris West
+#stable(1965,14,1985,30); // GM Home
+#stable(761,1591,768,1597); // Lerilin
+#stable(1642,1595,1645,1602); // Marali
+#stable(567,1019,576,1024); // Port Gast
+#stable(172,1214,179,1220);  // Andris Minor
+//#stable(805,1607,813,1622); // Sea stables Lerilin - Ariki test
+//#stable(805,1607,813,1622); // Sea stables Mirith
+
+// STABLES - UPDATE 2019-05-05
+// Shrine
+#stable(1958,1535,1965,1544); // Beyond the Shrine Portal - The Hall of Tranquility (Phern)
+
+
+// STABLES - UPDATE 2020-07-03
+#stable(1455,1963,1464,1967); // OOC PVP
+#stable(795,1769,801,1779); // New Mirith
+
+// GUILD STABLES AND MORE
+// #stable(1079,1768,1081,1773); //PvP
+// #stable(1082,1768,1087,1770); //PvP 2
+#stable(597,1063,613,1079);  //Ravenshield
+#stable(820,1246,836,1262);  //Roman
+#stable(657,393,667,401);  // SRCN
+//#stable(448,1092,458,1101); //Abashari - hall abandoned
+#stable(757,1414,776,1424); //Three Paths
+#stable(1657,393,1667,402);  //GYPSY
+//#stable(152,1236,161,1245);  //Druid Circle
+#stable(314,1578,319,1585);  //Temp
+#stable(361,1561,380,1578);  //Ronin SF
+#stable(949,1040,953,1044);  //Gestalts
+#stable(934,922,938,926);  //MV
+#stable(1429,662,1433,666); // Hidden Vale
+//#stable(1214,980,1218,984);  //bird
+#stable(846,1474,865,1492); //Rebels
+#stable(1653,1213,1659,1217); //DR
+#stable(1710,726,1718,730); //Tipsy
+#stable(553,771,557,773); // AV Outdated. Now the Public Warehouse. Does anyone know it's still a stable?
+#stable(1313,1566,1317,1570); //MaV
+#stable(155,979,159,983); // AV
+#stable(1321,870,1325,874); // SotC
+#stable(1090,688,1094,692); // Suzugane
+#stable(1441,862,1445,866); // Phoenix Dawn
+//#stable(1554,1554,1558,1558); // CA before they were abandoned.
+#stable(1523,594,1527,596); //Gold of the Gods
+//#stable(721,1065,725,1069);  //black roses
+#stable(269,1554,273,1556); //Peace Givers   
+//#stable(1537,653,1541,657); //Cav Knights
+#stable(1304,969,1308,973); //Dragon's Gate                             
+#stable(356,895,360,897); // The Guardians
+#stable(1123,536,1126,538); // Ebony Empire
+#stable(712,1570,717,1574); //CoF
+#stable(1640,1522,1644,1526); //Looting Jesters
+#stable(683,1661,687,1663); //LV
+#stable(941,797,945,801); //FIVE
+#stable(818,606,821,608); //Arctic Legion
+#stable(1554,1554,1557,1559); // Citrinitas Aegis after rebuilding.
+#stable(600,1628,603,1630) // Diluculo Guardians
+
+// PORTALS*****
+
+// Temporary - Dancing Moon 453 Troll Palace Extension
+// #portal(600,535,604,539,751,627,528); // Primary to Secondary with Pixie Dust
+// #portal(625,526,629,530,751,602,537); // Secondary to Primary with Pixie Dust
+
+// Seasonal - Christmas Eggnog Portal from Welif Gifthouse to Mirith Bank, and back
+// #portal(603,391,607,395,742,958,696); // Welif to Mirith Bank
+// #portal(956,694,960,698,742,605,393); // Mirith Bank to Welif
+
+// Seasonal - Bracken Seed to Peytra Gray's Abode - Open During Full Harvest Moon
+// #portal(1412,1432,1417,1437,396,1893,297);
+// #portal(1908,319,1912,323,396,1412,1432);
+
+//Temp silver button to ekeep Black Asylum
+//#portal(818,1954,822,1958,717,1941,1490);
+//#portal(1939,1487,1943,1491,717,1929,1216);
+
+#portal(2020,381,2024,385,XYZ,1933,530); // Neiv Basement to Realm Between with Ice Gland
+#portal(1931,528,1935,532,XYZ,2022,383); // Realm Between to Neiv Basement with Ice Gland
+
+// HM Lab 1-Way Escape Portal - Temple to South End Exterior, for Ghost Exiting - 2020-12-01
+#portal(1898,413,1902,417,549,1880,474);
+
+// HM Lab - Viri's Wall - 2020-12-01
+#portal(1883,464,1883,464,549,1886,464); // South End, Going In 1
+#portal(1883,465,1883,465,549,1886,465); // South End, Going In 2
+#portal(1883,466,1883,466,549,1886,466); // South End, Going In 3
+#portal(1883,467,1883,467,549,1886,467); // South End, Going In 4
+#portal(1883,468,1883,468,549,1886,468); // South End, Going In 5
+#portal(1883,469,1883,469,549,1886,469); // South End, Going In 6
+#portal(1883,470,1883,470,549,1886,470); // South End, Going In 7
+#portal(1883,471,1883,471,549,1886,471); // South End, Going In 8
+#portal(1886,464,1886,464,549,1883,464); // South End, Going Out 1
+#portal(1886,465,1886,465,549,1883,465); // South End, Going Out 2
+#portal(1886,466,1886,466,549,1883,466); // South End, Going Out 3
+#portal(1886,467,1886,467,549,1883,467); // South End, Going Out 4
+#portal(1886,468,1886,468,549,1883,468); // South End, Going Out 5
+#portal(1886,469,1886,469,549,1883,469); // South End, Going Out 6
+#portal(1886,470,1886,470,549,1883,470); // South End, Going Out 7
+#portal(1886,471,1886,471,549,1883,471); // South End, Going Out 8
+#portal(1870,396,1870,396,549,1870,399); // West End, Going In 1
+#portal(1871,396,1871,396,549,1871,399); // West End, Going In 2
+#portal(1872,396,1872,396,549,1872,399); // West End, Going In 3
+#portal(1873,396,1873,396,549,1873,399); // West End, Going In 4
+#portal(1874,396,1874,396,549,1874,399); // West End, Going In 5
+#portal(1875,396,1875,396,549,1875,399); // West End, Going In 6
+#portal(1876,396,1876,396,549,1876,399); // West End, Going In 7
+#portal(1877,396,1877,396,549,1877,399); // West End, Going In 8
+#portal(1870,399,1870,399,549,1870,396); // West End, Going Out 1
+#portal(1871,399,1871,399,549,1871,396); // West End, Going Out 2
+#portal(1872,399,1872,399,549,1872,396); // West End, Going Out 3
+#portal(1873,399,1873,399,549,1873,396); // West End, Going Out 4
+#portal(1874,399,1874,399,549,1874,396); // West End, Going Out 5
+#portal(1875,399,1875,399,549,1875,396); // West End, Going Out 6
+#portal(1876,399,1876,399,549,1876,396); // West End, Going Out 7
+#portal(1877,399,1877,399,549,1877,396); // West End, Going Out 8
+
+#portal(257,1591,261,1595,456,1194,1910); // Fire portal
+#portal(1192,1908,1196,1912,456,259,1593); // Fire portal
+
+
+#portal(818,1954,822,1958,405,539,1929); // silver leaf
+//#portal(818,1954,822,1958,405,539,1929);
+
+//#portal(818,1954,822,1958,454,940,903); // BD to green
+#portal(818,1954,822,1958,455,1510,1578);  //green to red
+
+
+// Changed black (458) to Rustglad 565 and now to flatbread (683)
+#portal(938,901,942,905,455,1510,1578);  //green to purple
+#portal(938,901,942,905,453,757,1514);  //green to orange
+#portal(938,901,942,905,451,260,969);  //green to red
+#portal(938,901,942,905,683,1490,1919);  //green to black
+#portal(938,901,942,905,450,1528,615);  //green to blue
+//#portal(938,901,942,905,454,1460,110); //Green to atoll (Bunny event)
+
+#portal(1508,1576,1512,1580,454,940,903);  //purple to green
+#portal(1508,1576,1512,1580,451,260,969);  //purple to red
+#portal(1508,1576,1512,1580,683,1490,1919);  //purple to black
+#portal(1508,1576,1512,1580,453,757,1514);  //purple to orange
+#portal(1508,1576,1512,1580,450,1528,615);  //purple to blue
+
+#portal(755,1512,759,1516,454,940,903);  //orange to green
+#portal(755,1512,759,1516,455,1510,1578);  //orange to purple
+#portal(755,1512,759,1516,451,260,969);  //orange to red
+#portal(755,1512,759,1516,683,1490,1919);  //orange to black
+#portal(755,1512,759,1516,450,1528,615);  //orange to blue
+
+// #portal(1112,1722,1116,1726,454,940,903);  // black to green
+// #portal(1112,1722,1116,1726,453,757,1514);  // black to orange
+// #portal(1112,1722,1116,1726,451,260,969);  // black to red
+// #portal(1112,1722,1116,1726,455,1510,1578);  // black to purple
+// #portal(1112,1722,1116,1726,450,1528,615);  // black to blue
+
+#portal(258,967,262,971,454,940,903);  // red to green
+#portal(258,967,262,971,683,1490,1919);  // red to black
+#portal(258,967,262,971,453,757,1514);  // red to orange
+#portal(258,967,262,971,455,1510,1578);  // red to purple
+#portal(258,967,262,971,450,1528,615);  // red to blue
+
+#portal(1526,613,1530,617,451,260,969);  // blue to red
+#portal(1526,613,1530,617,683,1490,1919);  // blue to black
+#portal(1526,613,1530,617,453,757,1514);  // blue to orange
+#portal(1526,613,1530,617,454,940,903);  // blue to green
+#portal(1526,613,1530,617,455,1510,1578);  // blue to purple
+
+// #portal(1488,1917,1492,1921,683,260,969);  // PvP to Andris Portal - BMF Only
+#portal(1488,1917,1492,1921,683,757,1514);  // PvP to Lerilin Portal
+
+//#portal(0,0,2000,2000,395,30,29);  // pirates head test
+//#portal(258,967,262,971,284,1683,1965);  //Lia - temp to venom lair
+//#portal(1613,1968,1613,1968,376,260,969);  //Lia - temp from venom lair to red
+
+//Charnath
+#portal(717,1935,719,1937,299,711,1931); // Ash River Down
+#portal(710,1930,712,1932,299,718,1936); // Ash River Up
+
+#portal(764,1933,768,1937,455,1510,1578); // Exit Purple
+#portal(764,1933,768,1937,453,757,1514); // Exit Orange
+#portal(764,1933,768,1937,451,260,969); // Exit Red
+#portal(764,1933,768,1937,458,1114,1724); // Exit Black
+#portal(764,1933,768,1937,450,1528,615); // Exit Blue
+#portal(764,1933,768,1937,454,940,903); // Exit Green
+#portal(764,1933,768,1937,456,259,1593); // Exit Portal
+
+//Charnath^
+
+//Nystral's Tower Portals
+
+//#portal(1868,1225,1873,1230,761,1885,1369); //temp
+//#portal(1901,1400,1903,1402,294,414,1288); //temp
+
+#portal(1969,1231,1973,1235,760,1906,1167); //tower L1 to L2
+#portal(1969,1231,1973,1235,451,260,969); //tower L1 to red
+#portal(1969,1231,1973,1235,388,260,969); //tower L1 to red
+#portal(1904,1165,1908,1169,388,260,969); //tower L2 begin to red
+#portal(1904,1165,1908,1169,451,260,969); //tower L2 begin to red
+#portal(1904,1165,1908,1169,294,414,1285); //tower L2 begin to red
+#portal(1885,1147,1889,1151,752,1904,1228); //tower L2 to L3
+#portal(1903,1226,1906,1229,388,260,969); //tower L3 begin to red
+#portal(1903,1226,1906,1229,451,260,969); //tower L3 begin to red
+#portal(1868,1225,1873,1230,762,1904,1194); //exit L3 to corner L3
+#portal(1902,1192,1907,1197,388,260,969); //corner L3 to red
+#portal(1902,1192,1907,1197,451,260,969); //corner L3 to red
+#portal(1879,1192,1881,1194,294,414,1285); //tower L3 to Brigobaen
+#portal(1868,1225,1873,1230,761,1889,1312); //tower L3 to L4   GOOD
+#portal(1868,1341,1872,1345,759,1869,1262); //tower L4 to L5
+#portal(1868,1341,1872,1345,388,260,969); //tower L4 to red
+#portal(1868,1341,1872,1345,451,260,969); //tower L4 to red
+#portal(1868,1311,1870,1313,294,414,1285); //tower L4 to Brigobaen
+#portal(1900,1275,1903,1278,763,1925,1314); //tower L5 to L6
+#portal(1901,1268,1903,1270,294,414,1285); //tower L5 to Brigobaen
+#portal(1941,1330,1944,1333,754,1970,1314); //tower L6 to L7
+#portal(1941,1330,1944,1333,294,414,1285); //tower L6 to Brigobaen
+#portal(1965,1323,1969,1327,388,260,969); //tower L7 to red
+#portal(1965,1323,1969,1327,451,260,969); //tower L7 to red
+
+// PORTAL JUMPS 05-05-2013
+#portal(1965,290,1968,293,640,357,339); // Silver Knights to Temple Island with Crystal Token
+#portal(356,336,359,341,640,1966,291); // Temple Island to Silver Knights
+//#portal(1947,394,1950,397,733,1883,890); // Brigo L2 to UnderwaterC with Tiny Sea Shell
+#portal(1881,888,1885,892,733,1948,395); // UnderwaterC to Brigo L2
+#portal(1940,394,1943,397,294,1891,1505); // Brigo L2 to Mirith L2 with Ginseng
+#portal(1889,1503,1893,1507,294,1941,395); // Mirith L2 to Brigo L2
+#portal(1888,395,1892,399,416,1871,798); // Lab to Twisting Caves with Black Crystal
+#portal(1869,796,1872,799,416,1890,397); // Twisting Caves to Lab
+// #portal(1912,1084,1916,1088,457,1973,579); // ID to Ice Lair with Pure Ice Crystal - Changed to Lancaster Hollow in 2020-07-03
+#portal(1971,577,1975,581,457,1914,1086); // Ice Lair to ID
+#portal(1889,795,1892,798,284,1951,821); // Twisting to RemRev with Diamond
+#portal(1950,820,1953,823,284,1891,797); // RemRev to Twisting
+#portal(1966,831,1969,834,297,1950,791); // RemRev Lich to West with Amber
+#portal(1940,790,1952,793,297,1967,832); // RemRev West to Lich
+#portal(1936,799,1940,804,295,1174,1014); // RemRev Final to Island with Lotus
+//#portal(1883,838,1885,840,733,1637,1588); // Weird portals that connected Marali Empty Room to UW Cave
+//#portal(1634,1585,1639,1591,733,1884,839);
+
+// PORTALS - UPDATE 2019-05-05
+
+// The Shrine
+// Shrine Portal
+#portal(1889,1589,1893,1593,273,1885,1716); // Shrine Portal to Wolf with Pack of Nails
+// Cosmic Portal
+#portal(1977,1627,1981,1631,808,1926,1712); // Cosmic Portal to Demo Room with Wooden Bead
+#portal(1977,1627,1981,1631,810,1892,1620); // Cosmic Portal to Spider Room with Stone Bead
+#portal(1977,1627,1981,1631,809,1911,1808); // Cosmic Portal to Endless Night with Glass Bead
+// Experimental Escape Portals
+#portal(1953,1555,1959,1560,294,1936,1603); // The Hall of Tranquility (Temple) to The Pyramid of the Sun, using a Ginseng
+#portal(1943,1582,1947,1588,294,1936,1603); // The Walk of Illusions (Meeting Room) to The Pyramid of the Sun, using a Ginseng
+#portal(1870,1568,1876,1574,294,1964,1705); // Cavern of Repose (Temple) to The Crumbling Abode, using a Ginseng
+// Very Temporary and OOC Safeguard Portal for the infamous Jinker Island bug
+// #portal(13,13,18,18,361,1939,1765); // SW Corner of World Map to the spot right before the RB Hall, using a GHP.
+// Creed Lair
+#portal(397,1921,399,1923,378,1381,1605); // End of Lair to NE room of Aborek, surface level with skull
+#portal(396,1873,400,1877,378,484,1974); // Creed Library to First Room of Skull, using a skull
+
+// OLD PORTALS
+//Lair B jump - Vial of Blood
+#portal(1891,589,1895,593,466,979,727);
+#portal(976,725,981,729,466,1893,591);
+
+// Voidgate - Commented out for 2020-03-10 Tweak since Lord Fiadoryx destroyedit
+// #portal(1022,996,1028,1002,573,1919,113);
+// #portal(1916,110,1922,116,573,1025,999);
+
+// PORTALS - UPDATE 2020-07-03
+#portal(1912,1084,1916,1088,457,1973,313); // ID to Lancaster Hollow via Pure Ice Crystal
+// #portal(820,1793,823,1795,654,1946,316); // New Mirith to Pirate's Cove
+#portal(820,1793,823,1795,735,114,1873); // New Mirith to N'eroth's Bedroom (Kelp)
+
+// JUMPS****
+
+// Temp Jumps - Sleeping 453
+// #jump(1081,1045,1013,982); // Foehan Creek to Torpor Fort
+// #jump(1012,981,1081,1046); // Torpor Fort to Foehan Creek
+// #jump(1039,1014,1025,1000); // Outer Ring to Inner Ring
+// #jump(1025,999,1038,1013); // Inner Ring to Outer Ring
+// #jump(287,1886,1013,982); // Dream's End (One-Way from End of Fort to Entrance)
+
+// Temp Jumps - BMF 453
+// Bobley PVP Gauntlet
+// #jump(1470,1906,1479,1912);
+// #jump(1470,1907,1479,1912);
+// #jump(1470,1908,1479,1912);
+// #jump(1470,1909,1479,1912);
+// #jump(1470,1910,1479,1912);
+// #jump(1470,1911,1479,1912);
+// #jump(1470,1912,1479,1912);
+// #jump(1470,1913,1479,1912);
+// #jump(1470,1914,1479,1912);
+// #jump(1470,1915,1479,1912);
+// #jump(1470,1900,1479,1912);
+// #jump(1470,1901,1479,1912);
+// #jump(1470,1902,1479,1912);
+// #jump(1470,1903,1479,1912);
+// #jump(1470,1904,1479,1912);
+// #jump(1469,1904,1479,1912);
+// #jump(1468,1904,1479,1912);
+// #jump(1468,1903,1479,1912);
+// #jump(1468,1902,1479,1912);
+// #jump(1468,1901,1479,1912);
+// #jump(1468,1900,1479,1912);
+// #jump(1466,1900,1479,1912);
+// #jump(1465,1900,1479,1912);
+// #jump(1464,1900,1479,1912);
+// #jump(1463,1900,1479,1912);
+// #jump(1462,1900,1479,1912);
+// #jump(1462,1902,1479,1912);
+// #jump(1462,1903,1479,1912);
+// #jump(1461,1903,1479,1912);
+// #jump(1460,1903,1479,1912);
+// #jump(1459,1903,1479,1912);
+// #jump(1458,1903,1479,1912);
+// #jump(1458,1905,1479,1912);
+// #jump(1458,1906,1479,1912);
+// #jump(1458,1907,1479,1912);
+// #jump(1458,1908,1479,1912);
+// #jump(1458,1909,1479,1912);
+// #jump(1458,1910,1479,1912);
+// #jump(1458,1911,1479,1912);
+// #jump(1460,1911,1479,1912);
+// #jump(1460,1912,1479,1912);
+// #jump(1460,1913,1479,1912);
+// #jump(1459,1913,1479,1912);
+// #jump(1458,1913,1479,1912);
+// #jump(1457,1913,1479,1912);
+// #jump(1457,1915,1479,1912);
+// #jump(1458,1915,1479,1912);
+// #jump(1459,1915,1479,1912);
+// #jump(1460,1915,1479,1912);
+// #jump(1462,1915,1479,1912);
+// #jump(1462,1914,1479,1912);
+// #jump(1462,1913,1479,1912);
+// #jump(1462,1912,1479,1912);
+// #jump(1462,1911,1479,1912);
+// #jump(1462,1909,1479,1912);
+// #jump(1461,1909,1479,1912);
+// #jump(1460,1909,1479,1912);
+// #jump(1460,1908,1479,1912);
+// #jump(1460,1907,1479,1912);
+// #jump(1460,1906,1479,1912);
+// #jump(1460,1905,1479,1912);
+// #jump(1461,1905,1479,1912);
+// #jump(1462,1905,1479,1912);
+// #jump(1464,1905,1479,1912);
+// #jump(1464,1904,1479,1912);
+// #jump(1464,1903,1479,1912);
+// #jump(1464,1902,1479,1912);
+// #jump(1465,1902,1479,1912);
+// #jump(1466,1902,1479,1912);
+// #jump(1466,1903,1479,1912);
+// #jump(1466,1904,1479,1912);
+// #jump(1466,1906,1479,1912);
+// #jump(1467,1906,1479,1912);
+// #jump(1468,1906,1479,1912);
+// #jump(1469,1906,1479,1912);
+// #jump(1455,1931,1450,1932);
+// #jump(1455,1933,1450,1936);
+// #jump(1455,1935,1451,1942);
+// #jump(1455,1938,1450,1932);
+// #jump(1455,1940,1450,1932);
+// #jump(1455,1943,1451,1947);
+// #jump(1455,1945,1450,1932);
+// #jump(1455,1948,1450,1951);
+// #jump(1455,1950,1452,1896);
+// #jump(1455,1953,1450,1932);
+
+// Faelan Pirate's Cove Tri-Island Affair
+// #jump(171,188,271,148); // SW2 to SW5
+// #jump(270,149,172,188); // SW5 to SW2
+// #jump(215,72,172,188); // Piriate's Cove to SW2 (Escape Hatch)
+
+// Temp Jumps - Christmas 
+
+// First - Jump Back to Eggnog from Surface Fort
+
+// Second - Jumps to Puzzle PvP
+// #jump(590,408,1455,1879);
+// #jump(591,408,1455,1879);
+// #jump(592,408,1455,1879);
+// #jump(1450,1874,605,393); // Return Start
+// #jump(1521,1910,605,393); // Return End
+
+// Third - Jumps to Lair L (Arena Waves)
+// #jump(588,419,1895,532);
+// #jump(589,419,1895,532);
+// #jump(589,420,1895,532);
+// #jump(588,420,1895,532);
+// #jump(1891,565,605,393); // Return
+
+// Final - Jumps to Lair B
+// #jump(601,424,1893,591);
+// #jump(602,424,1893,591);
+// #jump(603,424,1893,591);
+// #jump(1893,640,605,393); // Return
+
+#jump(1964,508,2081,194); // Trince to The Wellspring
+#jump(2081,193,1964,507); // The Wellspring to Trince
+#jump(2081,265,2063,12); // The Wellspring to West Castle
+#jump(2063,11,2081,264); // West Castle to The Wellspring
+#jump(2075,16,2125,144); // Northwest Tower Floor 1 to 2
+#jump(2125,143,2075,17); // Northwest Tower Floor 2 to 1
+#jump(2121,143,2121,160); // Northwest Tower Floor 2 to 3
+#jump(2121,159,2121,144); // Northwest Tower Floor 3 to 2
+#jump(2052,16,2121,176); // Southwest Tower Floor 1 to 2
+#jump(2121,175,2052,17); // Southwest Tower Floor 2 to 1
+#jump(2125,175,2125,192); // Southwest Tower Floor 2 to 3
+#jump(2125,191,2125,176); // Southwest Tower Floor 3 to 2
+#jump(2060,45,2010,320); // South Courtyard to Forge
+#jump(2009,320,2059,45); // Forge to South Courtyard
+#jump(2067,45,2014,320); // North Courtyard to Forge
+#jump(2015,320,2068,45); // Forge to North Courtyard
+#jump(2062,96,2103,143); // Great Hall Antechamber to The Baths
+#jump(2103,142,2062,97); // The Baths to Great Hall Antechamber
+#jump(2106,142,2106,166); // The Baths to The Boiler Room
+#jump(2106,165,2106,143); // The Boiler Room to The Baths
+#jump(2065,96,2012,298); // Great Hall Antechamber to Bedroom
+#jump(2012,297,2065,97); // Bedroom to Great Hall Antechamber
+#jump(2081,107,2075,333); // NE Storage Closet to NE Basement 1
+#jump(2075,332,2081,108); // NE Basement 1 to NE Storage Closet
+#jump(2080,342,2080,363); // NE Basement 1 to NE Basement 2
+#jump(2080,364,2080,341); // NE Basement 2 to NE Basement 1
+#jump(2075,354,2049,369); // NE Basement 2 to North Armory
+#jump(2049,368,2075,355); // North Armory to NE Basement 2
+#jump(2046,107,2080,287); // SE Storage Closet to SE Basement 1
+#jump(2080,286,2045,107); // SE Basement 1 to SE Storage Closet
+#jump(2075,296,2076,319); // SE Basement 1 to SE Basement 2
+#jump(2075,319,2076,296); // SE Basement 2 to SE Basement 1
+#jump(2080,309,2013,369); // SE Basement 2 to South Armory
+#jump(2013,368,2080,310); // South Armory to SE Basement 2
+#jump(2064,114,2063,127); // East Castle to Ward of Snow
+#jump(2063,126,2064,113); // Ward of Snow to East Castle
+#jump(2064,157,2032,147); // Ward of Snow to Ward of Sky
+#jump(2032,146,2064,156); // Ward of Sky to Ward of Snow
+#jump(2032,221,2038,257); // Ward of Sky to Ward of Stone
+#jump(2038,256,2032,220); // Ward of Stone to Ward of Sky
+#jump(2038,343,1975,1355); // Ward of Stone to Poked Eye
+#jump(1975,1354,2038,342); // Poked Eye to Ward of Stone
+#jump(1969,527,1964,504 // Realm Between Teleportation Pool to Trince
+
+// LADDER JUMPS 05-05-2013
+#jump(1952,981,1467,652); // Forest to Hidden Vale
+#jump(1468,652,1951,980); // Hidden Vale to Forest 
+#jump(1970,411,1927,582); // Ice Path to Ice Lair
+#jump(1927,581,1970,413); // Ice Lair to Ice Path
+#jump(1974,588,1945,627); // Ice Lair to Ice Spiral
+#jump(1943,627,1974,586); // Ice Spiral to Ice Lair
+#jump(1975,481,1977,984); // Ice Path to Forest
+#jump(1978,985,1975,480); // Forest to Ice Path
+#jump(1932,622,1585,525); // Ice Spiral to Duldrus Mountains
+#jump(1586,526,1932,621); // Duldrus Mountains to Ice Spiral
+#jump(425,1271,1961,362); // Brigo L1 to Brigo L2
+#jump(1959,361,425,1272); // Brigo L2 to Brido L1
+#jump(1867,476,130,1928); // Lab to Volcano L2
+#jump(129,1927,1867,475); // Volcano L2 to Lab
+#jump(1941,648,1969,619); // Marali L2 to Sewer Spiral
+#jump(1969,620,1941,649); // Sewer Spiral to Marali L2
+#jump(1957,655,1969,629); // Marali Jail to Sewer Spiral
+#jump(1969,630,1957,656); // Sewer Spiral to Marali Jail
+#jump(1961,671,1959,334); // Marali Jail to Snake Pit
+#jump(1959,335,1962,671); // Snake Pit to Marali Jail
+#jump(1929,648,1942,428); // Marali L2 to Marali Tunnel
+#jump(1942,429,1929,649); // Marali Tunnel to Marali L2
+#jump(1610,1617,1933,671); // Marali City L1 to Marali L2
+#jump(1933,670,1610,1618); // Marali City L2 to Marali L1
+#jump(1956,723,1942,490); // Marali Crypt L2 to Marali Tunnel
+#jump(1941,490,1956,724); // Marali Tunnel to Marali Crypt L2
+#jump(1960,772,1950,905); // Marali Crypt L2 to Marali Crypt L1
+#jump(1950,906,1960,771); // Marali Crypt L1 to Marali Crypt L2
+#jump(1877,1446,898,873); // Den1 to Moutain
+#jump(899,874,1876,1445); // Mountain to Den1
+#jump(1925,1452,859,913); // Den2 to Mountain
+#jump(860,914,1924,1451); // Mountain to Den2
+#jump(1896,1433,825,947); // Den3 to Mountain
+#jump(826,948,1895,1432); // Mountain to Den3
+#jump(1894,1448,832,950); // Den3 Top to Mountain
+#jump(833,951,1893,1447); // Mountain to Den3 Top
+#jump(1936,1451,727,1044); // Den4 to Mountain
+#jump(728,1045,1935,1450); // Mountain to Den4
+#jump(1978,1443,813,1031); // Den5 to Mountain
+#jump(814,1032,1977,1442); // Mountain to Den5
+#jump(1955,691,1006,1408); // Sand Cave L1 to Turtle Island
+#jump(1006,1409,1955,692); // Turtle Island to Sand Cave L1
+#jump(1978,742,1951,706); // Sand Cave L1 to Sand Cave L2
+#jump(1952,707,1977,741); // Sand Cave L2 to Sand Cave L1
+#jump(1940,722,1937,732); // Sand Cave L2 to Sand Cave L3
+#jump(1938,733,1939,721); // Sand Cave L3 to Sand Cave L2
+#jump(1929,760,1913,696); // Twisting Caves Start to Twisting Caves 3
+#jump(1914,697,1928,759); // Twisting Cave 3 to Twisting Cave Start
+#jump(1910,801,1892,677); // Twisting Caves 2 to Twisting Caves 3
+#jump(1893,678,1909,800); //Twisting Caves 3 to Twisting Caves 2
+#jump(1920,947,122,1293); // Andris Crypt to Andris Cem
+#jump(121,1295,1922,948); // Andris Cem to Andris Crypt
+#jump(1877,1505,1000,732); // Mirith City L2 to Mirith L1
+#jump(999,732,1877,1504); // Mirith City L1 to Mirith L2
+#jump(1919,819,1872,959); // RemRev to MR
+#jump(1874,959,1919,821); // MR to RemRev
+#jump(1919,825,1940,857); // RemRev Safe to RemRev Lich
+#jump(1940,858,1919,824); // RemRev Lich to RemRev Safe
+#jump(1956,833,1872,959); // RemRev Main to MR
+#jump(1925,923,803,1667); // Underwater Cave to Lerilin Coast
+
+#jump(1466,650,1950,988); //HV up
+#jump(1950,988,1466,650); //forest ladder
+#jump(1978,985,1975,481); //cave in slash forest
+#jump(1975,481,1978,985); //Ice path down
+#jump(1970,411,1927,581); //Ice path up
+#jump(1927,581,1970,411); //Lairi bottom
+#jump(1974,588,1943,627); //lairi top
+#jump(1943,627,1974,588); //Ice spiral up
+#jump(1932,622,1586,526); //Ice spiral down
+#jump(1586,526,1932,622); //Out Duldrus
+
+//temp forest entrance
+//#jump(1462,649,1976,983);
+//#jump(1978,985,1468,653);
+//temp Mirth bank ladder
+//#jump(971,702,1924,840); //bank to sewer
+
+#jump(1156,1906,134,1929); //Hell ghost exit
+
+//Charnath
+#jump(727,751,700,1977); //Black Dragon Dungeon Entrance
+#jump(702,1979,725,750);
+#jump(685,1959,711,1970);
+#jump(688,1930,666,1925);
+#jump(696,1918,717,1951);
+#jump(711,1927,736,1976);
+#jump(772,1877,797,1911);
+
+#jump(669,1912,726,750); // Black Dragon Ghost Exit Main
+
+#jump(701,1963,691,1888); //Vertical I Y
+#jump(693,1890,700,1960); //U
+#jump(692,1882,695,1877); //U
+
+#jump(673,1925,689,1867); //Horizontal Y
+#jump(691,1869,671,1923); //U
+#jump(683,1867,677,1867); //Y
+
+#jump(806,1907,663,1864); // Final Lava U
+#jump(665,1866,804,1905); //U 
+#jump(670,1872,670,1877); //Y
+
+#jump(739,1972,665,1894); // Y Penultimate
+#jump(667,1896,737,1970); // U
+#jump(667,1887,670,1881); // U
+
+#jump(719,1940,706,1881); // Vertical IIY
+#jump(708,1883,717,1938); //U
+#jump(701,1881,695,1877); //Y
+
+//Charnath^
+
+//Nystral's Tower Jumps
+#jump(1926,1217,69,927); //Entrance 1
+#jump(1926,1216,69,927); //Entrance 2
+#jump(1926,1215,69,927); //Entrance 3
+#jump(71,927,1927,1216); //Front door
+#jump(1931,1216,1931,1145); //tower 1 down
+#jump(1931,1147,1931,1214); //tower 1 up
+#jump(1964,1219,1964,1149); //tower 2 down
+#jump(1964,1151,1964,1217); //tower 2 up
+#jump(1942,1203,1942,1132); //tower 3 down
+#jump(1942,1134,1942,1201); //tower 3 up
+#jump(1966,1193,1966,1124); //tower 4 down
+#jump(1966,1124,1966,1193); //tower 4 up
+#jump(1976,1208,1976,1138); //tower 5 down
+#jump(1976,1139,1976,1207); //tower 5 up
+#jump(1928,1233,1928,1164); //tower 6 down
+#jump(1928,1164,1928,1233); //tower 6 up
+
+
+//Andris Cave
+#jump(654,1982,179,1251);
+#jump(181,1253,652,1980);
+
+#jump(177,1175,1272,1976); // Andris Keep
+#jump(1272,1977,177,1174);
+
+
+#jump(1435,1156,1349,1975);  //merc cave
+#jump(1312,1970,1295,1974); 
+#jump(1349,1976,1433,1154);  //merc cave out
+#jump(1295,1975,1313,1970);
+
+
+#jump(1932,1743,789,1599); // Ler
+#jump(1934,1743,1624,1634); //Mar
+#jump(1930,1743,953,695); //Mir
+#jump(1928,1743,161,1120); //And
+
+
+#jump(709,1610,1572,1916); //to ant farm
+#jump(1574,1918,707,1608);
+
+#jump(1572,1872,1595,1916); // to queen room
+#jump(1597,1918,1570,1870);
+
+#jump(1791,59,1923,1054); // ice dungeon
+#jump(1923,1055,1791,61);
+
+#jump(1047,586,1923,716); // cave
+#jump(1925,718,1045,584);
+
+#jump(442,1607,1634,1951); // cave near Lerilin
+#jump(1636,1953,440,1605);
+
+#jump(1552,702,1964,1267); // cavedun
+#jump(1964,1266,1552,701);
+
+#jump(990,733,1871,1967); // sewer
+#jump(1871,1967,990,733);
+#jump(1841,1959,1816,1961);
+#jump(1816,1962,1841,1958);
+
+#jump(208,1066,1908,1913); // sewer 2
+#jump(1908,1914,208,1065);
+
+#jump(1611,1634,1883,1912); // sewer 3
+#jump(1883,1913,1611,1633);
+
+#jump(821,689,1973,1973); // cem
+#jump(1973,1973,821,689);
+#jump(1954,1963,1928,1949);
+#jump(1928,1949,1954,1963);
+
+#jump(1515,1684,1963,887); //Marali cem
+#jump(1963,885,1515,1684); //Marali cem
+
+
+#jump(1084,588,1924,494); // tunnel start
+#jump(1924,494,1084,588);
+
+#jump(1924,366,1004,342); // tunnel fort
+#jump(1004,342,1924,366);
+
+#jump(1382,1589,1147,1944); // Bone Dungeon
+#jump(1147,1944,1382,1589);
+
+#jump(1465,939,1920,964); // MR cellar
+#jump(1920,964,1465,939);
+
+#jump(309,1555,264,1933); // volcano
+#jump(266,1935,307,1553);
+
+#jump(272,1958,126,1953); // volcano
+#jump(128,1955,270,1956);
+
+#jump(1121,1947,1104,1952);  // UBER 2
+#jump(1104,1952,1121,1947);
+
+#jump(1080,1935,1061,1929);  // UBER 3
+#jump(1061,1929,1080,1935);
+
+#jump(1046,1953,1027,1953);  // UBER 4
+#jump(1027,1953,1046,1953);
+
+#jump(1005,1944,985,1962);  // UBER 5
+#jump(985,1962,1005,1944);
+// #jump(1008,1944,1061,1929); //Bug?!? Has this always been here?!? Cut 2020-03-22
+
+#jump(966,1923,935,1941);  // UBER 6
+#jump(935,1941,966,1923);
+
+#jump(920,1950,896,1959);  // UBER 7
+#jump(896,1959,920,1950);
+
+#jump(904,1960,860,1946);  // UBER 8
+#jump(860,1946,904,1960);
+
+#jump(877,1968,842,1961);  // UBER 9
+#jump(842,1961,877,1968);
+
+#jump(818,1954,1005,1944);  // UBER ?
+
+#jump(1395,1062,1930,1549);  // troll cave
+#jump(1930,1550,1394,1061); // 
+
+#jump(1011,734,1913,839);  // castle tunnel done
+#jump(1913,840,1011,733);
+
+#jump(1924,858,1908,1933);  // castle tunnel sewer
+#jump(1908,1934,1924,857);
+
+#jump(1937,840,1023,710);  // castle tunnel
+#jump(1023,711,1937,839);
+
+#jump(541,1930,949,693);  // special store
+
+#jump(500,1964,145,334);  // Draco Dungeon
+#jump(147,336,498,1962);
+
+
+#jump(1253,1924,1253,1904); // Wraiths
+#jump(1253,1905,1253,1923);
+
+#jump(1247,1905,1265,1904);
+#jump(1265,1905,1247,1904);
+
+#jump(1271,1905,1272,1922);
+#jump(1272,1923,1271,1904);
+
+#jump(1266,1923,1290,1908);
+#jump(1290,1907,1266,1922);
+
+#jump(1764,1764,1247,1923);
+#jump(1247,1924,1764,1763);
+
+// JUMPS - UPDATE 2019-05-05, TWEAKS 2019-10-21
+// MISCELLANEOUS
+// Phase Lake
+// Tweak 2019-10-21: Adding two jumps as a workaround to years-old server map file bug that blocks the narrow passage. -F.
+// Update 2020-07-03: Removing them now that I fixed it in map editor. -F
+// #jump(1931,772,1929,776); // Marali Catacombs to Phase Lake
+// #jump(1932,775,1930,771); // Phase Lake to Marali Catacombs
+
+// Bear Den 5
+#jump(1957,1416,1938,1408); // Bear Den 5: B1 to B2
+#jump(1937,1409,1958,1415); // Bear Den 5: B2 to B1
+
+// Poked Eye - Gaper Nest - Eye Remnants
+#jump(1511,691,1967,1363); // Surface cave to Eye prison chamber
+#jump(1968,1364,1512,690); // Eye prison chamber to Surface
+
+// Atoll Micro Room
+#jump(1444,132,1971,1793); // Surface to Atoll Silver Wolf Micro-space
+#jump(1972,1794,1445,133); // Atoll Silver Wolf Micro-space to Surface
+
+// Creed Lair
+#jump(435,1931,398,1870); // SW corner of Skull Island Lich room (trapdoor) to the library of the Creed Lair
+#jump(398,1868,437,1933); // Creed Lair to Skull Island Lich room
+
+// SHRINE OF THE DISCIPLES
+// The Door Between
+// Accessible from: Surface, Moat of Dead Trees (Trapdoor #4)
+#jump(1978,1718,1396,105); // Atoll Door to Surface
+#jump(1397,106,1976,1718); // Surface to Atoll Door
+
+// The Crooked Descent + Crumbling Abode
+// Accessible from: Surface, Cavern of Repose (Ginseng), Crimson Corridor (E Side of Clearing, also Door #3 of the Crossroads of Destiny)
+#jump(1940,1768,1880,1677); // S Side to Hall of Asphyxiation (S Side)
+#jump(1973,1768,1896,1698); // N Side to Sea of Magma (N Side)
+
+// The Sands of Time
+// Accessible from: Crimson Corridor (Door #4 of the Crossroads of Destiny), Cavern of Repose (E Side), Moat of Dead Trees (Door #2)
+#jump(1876,1537,1882,1602); // W Side to Altar of Naught (N Side)
+#jump(1876,1542,1882,1586); // E Side to Shrine Portal (SW Side))
+
+// Cavern of Repose (Temple + Forge)
+// Accessible from: Shrine Portal (E Side), Crimson Corridor (Door #2 of the Crossroads of Destiny)
+#jump(1868,1568,1877,1602); // W Side to Altar of Naught (S Side)
+#jump(1868,1573,1874,1541); // E Side to Sands of Time (E Side)
+
+// Chamber of Forgotten Memories (Chess)
+// Accessible from: Lava Pool (E Side)
+#jump(1901,1600,1880,1592); // NW Corner to Crimson Corridor (W Side of Clearing)
+#jump(1901,1607,1882,1586); // NE Corner to Shrine Portal (SW Side)
+#jump(1892,1607,1882,1602); // SE Corner to Altar of Naught (N Side)
+
+// The Shrine Portal
+// Accessible from: Sands of Time (E Side), Chamber of Forgotten Memories (NE Corner)
+#jump(1900,1590,1976,1718); // N Side to The Door Between
+#jump(1894,1597,1870,1569); // E Side to The Cavern of Repose (W Side)
+#jump(1883,1588,1871,1579); // SW Side to Lava Pool (W Side)
+
+// Altar of Naught (Statue + Pot)
+// Accessible from: Sands of Time (W Side), Cavern of Repose (W Side), Chamber of Forgotten Memories (SE Corner)
+#jump(1884,1604,1902,1678); // N Side to Hall of Asphyxiation (N Side)
+#jump(1875,1604,1871,1579); // S Side to Lava Pool (W Side)
+
+// The Lava Pool
+// Accessible from: Hall of Asphyxiation (S Side), Altar of Naught (S Side); Shrine Portal (SW Side)
+#jump(1868,1591,1899,1605); // E Side to Chamber of Forgotten Memories (NE Corner)
+#jump(1873,1581,1866,1674); // W Side to Crimson Corridor (Crossroads of Destiny)
+
+// The Crimson Corridor + Crossroads of Destiny
+// Accessible from: Sea of Magma (S Side), Hall of Asphyxiation (N Side), Lava Pool (W Side), Chamber of Forgotten Memories (NW Corner)
+#jump(1882,1593,1866,1674); // W Side of Clearing to Crimson Corridor (Crossroads of Destiny)
+#jump(1875,1607,1939,1765); // E Side of Clearing to The Crooked Descent (S Side)
+#jump(1866,1647,1880,1677); // Mid-Passage Door to Hall of Aspyhxiation (S Side)
+#jump(1869,1674,1872,1694); // From L to R, #1: to Sea of Magma (S Side)
+#jump(1870,1676,1870,1571); // #2: to Cavern of Repose (E Side)
+#jump(1868,1677,1971,1766); // #3: to The Crooked Descent (N Side)
+#jump(1866,1677,1873,1537); // #4: to Sands of Time (W Side)
+#jump(1864,1677,1864,1645); // #5: to Crimson Corridor (Mid-Passage Door)
+
+// Hall of Asphyxiation
+// Accessible from Sea of Magma (Middle), Altar of Naught (N Side), Crimson Corridor (Mid-Passage Door), The Crooked Descent (S Side)
+#jump(1904,1680,1880,1592); // N Side to Crimson Corridor (W Side of Clearing)
+#jump(1873,1678,1871,1579); // S Side to Lava Pool (W Side)
+
+// Sea of Magma
+// Accessible from: The Crooked Descent (N Side), Crimson Corridor (Door #1 of the Crossroads of Destiny), Moat of Dead Trees (Trapdoor #3)
+#jump(1896,1699,1939,1765); // N Side to The Crooked Descent (S Side)
+#jump(1884,1698,1880,1677); // Middle to Hall of Asphyxiation (S Side)
+#jump(1871,1699,1864,1645); // S Side to Crimson Corridor (Mid-Passage Door)
+
+// Line Break to separate the above Cave portion from the below Shrine portion
+
+// The Wolf - Altar of Dethras
+// Accessible from: The Shrine Portal (Pack of Nails)
+#jump(1885,1731,1934,1603); // to Pyramid 1
+
+// The Rat - Altar of Alvestia
+// Accessible from: Octopus (N Ladder), The Labyrinth of Penance (Center), The Pyramid of the Sun (#7W and #8E), The Pyramid of the Moon (#2W and #4W)
+#jump(1966,1594,1934,1603); // From N to S, #1: to The Pyramid of the Sun
+#jump(1960,1594,1945,1611); // #2: to Rat (SE Corner)
+#jump(1954,1594,1954,1586); // #3: to The Garden of Remembrance
+#jump(1948,1594,1934,1630); // #4: to The Pyramid of the Moon
+#jump(1965,1611,1947,1689); // NE Corner to Dove (SE Corner)
+#jump(1945,1613,1958,1550); // SE Corner to The Hall of Tranquility (W Side)
+
+// The Snake - Altar of Nystral
+// Accessible from: The Pyramid of the Moon (#5W), Dove (Dove's Head), Octopus (Walkable)
+#jump(1963,1624,1957,1654); // NE Eye to Octopus
+#jump(1961,1622,1976,1586); // SW Eye to The River of the Dead
+#jump(1945,1639,1939,1571); // SE Corner to The Walk of Illusions (E Side)
+
+// The Octopus - Altar of Paulena
+// Accessible from: Snake (NE Eye, also Walkable), The Pyramid of the Sun (#3W and #5E), The Pyramid of the Moon (#1W and #8W)
+#jump(1959,1656,1945,1611); // N Ladder to Rat (SE Corner)
+#jump(1956,1656,1982,1664); // S Ladder to The Cosmic Library (W Side)
+
+// The Dove - Altar of Valdonna
+// Accessible from: Rat (NE Corner), The Walk of Illusions (N Ladder), The Pyramid of the Sun (#6W and #8W), The Pyramid of the Moon (#6W and #5E)
+#jump(1948,1682,1947,1637); // Dove's Head to Snake (SE Corner)
+#jump(1945,1691,1974,1690); // SE Corner to The Cosmic Library (Trapdoor #2)
+
+// The Dove - Dancing Room Jumps - The SE corner is very safe from these if you need.
+#jump(1967,1689,1962,1690);
+#jump(1967,1687,1951,1678);
+#jump(1965,1675,1953,1677);
+#jump(1961,1672,1960,1676);
+#jump(1960,1684,1948,1676);
+#jump(1959,1680,1954,1690);
+#jump(1957,1677,1948,1688);
+#jump(1956,1687,1962,1680);
+#jump(1954,1673,1965,1690);
+#jump(1953,1684,1955,1690);
+#jump(1952,1689,1961,1687);
+#jump(1951,1678,1955,1691);
+#jump(1947,1673,1967,1683);
+#jump(1943,1676,1957,1683);
+
+// The Elephant - Altar of Ybarra
+// Accessible from: The Garden of Remembrance (W Ladder), Fish (Walkable), The Pyramid of the Moon (#3W)
+#jump(1935,1686,1954,1586); // Elephant Head to The Garden of Remembrance
+#jump(1915,1692,1949,1568); // SE Corner to The Walk of Illusions (W Bedroom Trapdoor)
+
+// The Fish - Altar of Mha
+// Accessible from: Elephant (Walkable), The Garden of Remembrance (E Ladder)
+#jump(1918,1655,1982,1664); // to The Cosmic Library (W Side)
+
+// The Spider - Altar of Elara
+// Accessible from: The Cosmic Portal (Stone Bead)
+// Numbers are from W to E
+#jump(1905,1624,1630,1587); // #1N to Marali Temple
+#jump(1905,1634,1670,744); // #2N to Duldrus Temple
+#jump(1877,1619,357,338); // #1S to Temple Island
+#jump(1877,1623,153,1080); // #2S to Andris Temple
+#jump(1877,1627,1435,148); // #3S to Atoll Temple
+#jump(1877,1631,733,1628); // #4S to Lerilin Temple
+#jump(1877,1635,1530,1375); // #5S to Wild Temple
+#jump(1877,1639,949,679); // #6S to Mirith Temple
+
+// Reality's Contortion (Ice Island)
+// Accessible from: The Walk of Illusions (W Side), The Pyramid of the Sun (#2E & #7E), The Pyramid of the Moon (#3E & #8E)
+#jump(1934,1583,1934,1603); // N Side to The Pyramid of the Sun
+#jump(1919,1583,1934,1630); // S Side to The Pyramid of the Moon
+
+// The Pyramid of the Sun (Pyramid 1)
+// Accessible from: Rat (#1), Reality's Contortion (N Side), The Labyrinth of Penance (N Statue) ...
+// Also from: The Walk of Illusions (W Bedroom Trapdoor), The Pyramid of the Moon (1E), and Wolf
+// Numbers are from N (1) to S (8)
+#jump(1931,1600,1957,1559); // #1W to The Hall of Tranquility (E Side)
+#jump(1930,1600,1934,1603); // #2W to The Pyramid of the Sun
+#jump(1929,1600,1957,1654); // #3W to Octopus
+#jump(1928,1600,1943,1533); // #4W to The Walk of Illusions (W Side)
+#jump(1927,1600,1953,1586); // #5W to The Garden of Remembrance
+#jump(1926,1600,1947,1689); // #6W to Dove (SE Corner)
+#jump(1925,1600,1945,1611); // #7W to Rat (SE Corner)
+#jump(1924,1600,1947,1689); // #8W to Dove (SE Corner)
+#jump(1924,1605,1957,1592); // #8E to Rat (Between #2 and #3)
+#jump(1925,1605,1921,1581); // #7E to Reality's Contortion (S Side)
+#jump(1926,1605,1934,1630); // #6E to The Pyramid of the Moon
+#jump(1927,1605,1957,1654); // #5E to Octopus
+#jump(1928,1605,1957,1559); // #4E to The Hall of Tranquility (E Side)
+#jump(1929,1605,1982,1664); // #3E to The Cosmic Library (W Side)
+#jump(1930,1605,1936,1582); // #2E to Reality's Contortion (N Side)
+#jump(1931,1605,1962,1705); // #1E to The Crumbling Abode (and thus home)
+
+// The Pyramid of the Moon (Pyramid 2)
+// Accessible from: Reality's Contortion (S Side), Rat (#4), The Labyrinth of Penance (S Statue) ...
+// Also from: The Cosmic Library (Trapdoor #1), The Pyramid of the Sun (#6E)
+#jump(1931,1627,1957,1654); // #1W to Octopus
+#jump(1930,1627,1945,1611); // #2W to Rat (SE Corner)
+#jump(1929,1627,1917,1690); // #3W to Elephant (SE Corner)
+#jump(1928,1627,1945,1611); // #4W to Rat (SE Corner)
+#jump(1927,1627,1947,1637); // #5W to Snake (SE Corner)
+#jump(1926,1627,1947,1689); // #6W to Dove (SE Corner)
+#jump(1925,1627,1939,1571); // #7W to The Walk of Illusions (E Side)
+#jump(1924,1627,1957,1654); // #8W to Octopus
+#jump(1924,1632,1936,1582); // #8E to Reality's Contortion (N Side)
+#jump(1925,1632,1975,1680); // #7E to The Cosmic Library (Trapdoor #1)
+#jump(1926,1632,1975,1543); // #6E to The Labyrinth of Penance (Center)
+#jump(1927,1632,1945,1685); // #5E to Dove (S Side)
+#jump(1928,1632,1934,1630); // #4E to The Pyramid of the Moon
+#jump(1929,1632,1921,1581); // #3E to Reality's Contortion (S Side)
+#jump(1930,1632,1968,1592); // #2E to Rat (NW Corner)
+#jump(1931,1632,1934,1603); // #1E to The Pyramid of the Sun
+
+// The River of the Dead + Twilight Harbor + Cosmic Portal
+// Accessible from: Snake (SW Eye), Labyrinth of Penance (Walkable)
+#jump(1975,1565,1970,1792); // From W to E, Trapdoor #1: to the Atoll Micro Cave
+
+// The Labyrinth of Penance
+// Accessible from: The Pyramid of the Moon (#6E), The River of the Dead (Walkable)
+#jump(1981,1562,1934,1603); // N Statue to The Pyramid of the Sun
+#jump(1976,1562,1934,1630); // S Statue to The Pyramid of the Moon
+#jump(1977,1552,1945,1611); // Center to The Rat (SE Corner)
+
+// The Cosmic Library
+// Accessible from: Octopus (S Ladder), Dove (SE Corner), Fish, The Hall of Tranquility (E Side), The Pyramid of the Sun (#3E), The Pyramid of the Moon (#7E)
+#jump(1972,1681,1934,1630); // Trapdoor #1, to The Pyramid of the Moon
+#jump(1972,1686,1954,1586); // Trapdoor #2, to The Garden of Remembrance
+#jump(1982,1661,1958,1550); // W Side to The Hall of Tranquility (W Side)
+
+// The Hall of Tranquility (Phern + Temple + Forge + Stable)
+// Accessible from: Rat (SE Corner), Cosmic Library (W Side), Pyramid of the Sun (#1W, #4E)
+#jump(1956,1548,1954,1586); // W Side to The Garden of Remembrance
+#jump(1962,1561,1975,1680); // E Side to The Cosmic Library (Trapdoor #1)
+
+// The Walk of Illusions (Bedroom + Storage)
+// Accessible from: itself, Snake (SE Corner), Elephant (SE Corner), The Pyramid of the Sun (#4W), The Pyramid of the Moon (#7W)
+#jump(1950,1572,1934,1603); // W Bedroom Trapdoor to The Pyramid of the Sun
+#jump(1940,1574,1947,1689); // N Ladder to Dove (SE Corner)
+#jump(1938,1574,1943,1533); // S Ladder to The Walk of Illusions (W Side)
+#jump(1941,1531,1921,1581); // W Side to Reality's Contortion (S Side)
+
+// The Garden of Remembrance (Pink Trees)
+// Accessible from: Rat (#3), The Cosmic Library (Trapdoor #2), Elephant (Elephant Head), Hall of Tranquility (W Side)
+#jump(1952,1584,1917,1690); // W Ladder to Elephant (SE Corner)
+#jump(1952,1588,1916,1657); // E Ladder to Fish
+
+// Endless Night
+#jump(1871,1796,1879,1843); // to Dark Cave
+
+// Dark Cave
+#jump(1881,1845,1349,1596); // to Aborek
+
+// JUMPS - UPDATE 2020-07-03
+#jump(581,547,1867,177); // Rock Crown to Troll Palace
+#jump(657,485,1932,113); // Backdoor to Troll Palace
+#jump(626,413,1915,37); // Hag Rocks to Troll Palace
+#jump(1867,179,583,548); // Troll Palace to Rock Crown
+#jump(1931,115,658,486); // Troll Palace to Backdoor
+#jump(1917,36,627,413); // Troll Palace to Hag Rock
+#jump(31,1921,1394,1309); // Bracken Grove to Wall of Trees
+#jump(1393,1309,32,1921); // Wall of Trees to Bracken Grove
+#jump(289,1882,1029,995); // Shadow Cave to Voidgate
+#jump(1027,995,288,1881); // Voidgate to Shadow Cave
+#jump(714,1648,26,1966); // MSL Surface to MSL B1
+#jump(26,1965,715,1649); // MSL B1 to MSL Surface
+#jump(26,1973,53,1972); // MSL B1 to MSL B2 (Bath)
+#jump(53,1973,26,1972); // MSL B2 (Bath) to MSL B1
+#jump(137,1753,1974,266); // Windswept Islands to Cove 1
+#jump(1973,266,135,1752); // Cove 1 to Windswept Islands
+#jump(134,1761,1970,272); // Windswept Islands to Cove 2
+#jump(1971,272,132,1760); // Cove 2 to Windswept Islands
+#jump(120,1747,1951,253); // Windswept Islands to Cove 3
+#jump(1953,253,118,1749); // Cove 3 to Windswept Islands
+#jump(87,1780,1923,271); // Windswept Islands to Cove 4
+#jump(1923,273,88,1781); // Cove 4 to Windswept Islands
+#jump(76,1755,1907,240); // Windswept Islands (Southern Cliff A) to Cove 5
+#jump(1907,242,77,1754); // Cove 5 to Windswept Islands (Southern Cliff A)
+#jump(66,1754,1901,239); // Windswept Islands (Southern Cliff B) to Cove 5
+#jump(1901,241,65,1753); // Cove 5 to Windswept Islands (Southern Cliff B)
+#jump(56,1686,1922,172); // Windswept Islands to Cove 6
+#jump(1922,171,57,1687); // Cove 6 to Windswept Islands
+#jump(87,1716,1938,216); // Windswept Islands to Cove 7
+#jump(1940,216,88,1717); // Cove 7 to Windswept Islands
+#jump(74,1623,1957,125); // Windswept Islands to Cove 8
+#jump(1957,123,75,1624); // Cove 8 to Windswept Islands
+#jump(127,1682,1976,198); // Windswept Islands to Cove 9
+#jump(1974,198,128,1683); // Cove 9 to Windswept Islands
+#jump(136,1704,1975,175); // Windswept Islands to Cove 10
+#jump(1976,173,137,1705); // Cove 10 to Windswept Islands
+#jump(142,1721,1976,217); // Windswept Islands to Cove 11
+#jump(1974,217,144,1721); // Cove 11 to Windswept Islands
+
+// The UA
+#jump(1252,1978,1248,1950); // Andris Basement to the UA
+#jump(1247,1950,1253,1978); // The UA to Andris Basement
+
+// Pirate's Cove
+#jump(197,98,1933,346); // Surface to Pirate's Cove
+#jump(1934,347,198,98); // Pirate's Cove to Surface
+#jump(215,78,1942,310); // Backdoor to Pirate's Cove
+#jump(1942,309,215,77); // Pirate's Cove to Backdoor
+
+// Lancaster Hollow
+#jump(1979,313,132,1094); // Lancaster Hollow to Chaos Beach
+#jump(133,1093,1978,313); // Chaos Beach to Lancaster Hollow
+
+// New Mirith and King's Bedroom
+#jump(112,1886,853,1764); // King's Bedroom to New Mirith
+
+// Temporary - Dancing Moon 453 Troll Palace Extension
+// #jump(616,526,602,528); // JP0 to JS0
+// #jump(604,528,617,524); // JS0 to JP0
+// #jump(567,500,601,465); // JP1 to JS1
+// #jump(599,466,566,502); // JS1 to JP1
+// #jump(629,505,602,503); // JP2 to JS2
+// #jump(604,505,629,503); // JS2 to JP2
+
+//NPC's*****
+
+
+//temp
+#shop("Marco");
+#additem(313,SELL,100,0); // lesser heal
+#additem(318,SELL,100,0); // NV
+#additem(325,SELL,100,0); // Str
+#additem(323,SELL,100,0); // EM
+#additem(327,SELL,100,0); // In
+#additem(333,SELL,100,0); // MR
+#additem(332,SELL,100,0); // RA
+#additem(367,SELL,100,0); // FD
+#additem(368,SELL,100,0); // FH
+#additem(369,SELL,100,0); // Res
+#additem(322,SELL,100,0); // Agil
+//#additem(337,SELL,100,0); // FH
+//#additem(336,SELL,100,0); // FH
+//#additem(340,SELL,100,0); // FH
+#endshop;
+
+//NPC Clerics***************
+
+#shop("Sister Cecilia");
+#additem(313,SELL,100,2); // Lesser Detox
+#additem(312,SELL,100,2); // Lesser Heal
+#additem(435,SELL,100,2); // Remove Curse
+#endshop;
+
+#shop("Cleric John");
+#additem(313,SELL,100,1); // Lesser Detox
+#additem(435,SELL,100,1); // Remove Curse
+#endshop;
+
+#shop("Cleric Sarducci");
+#additem(313,SELL,100,1); // Lesser Detox
+#additem(435,SELL,100,1); // Remove Curse
+#endshop;
+
+#shop("Cleric Egron");
+#additem(313,SELL,100,1); // Lesser Detox
+#additem(435,SELL,100,1); // Remove Curse
+#endshop;
+
+#shop("Cleric George");
+#additem(313,SELL,100,1); // Lesser Detox
+#additem(435,SELL,100,1); // Remove Curse
+#endshop;
+
+#shop("Cleric Johah");
+#additem(313,SELL,100,1); // Lesser Detox
+#additem(435,SELL,100,1); // Remove Curse
+#endshop;
+
+#shop("Elstin");
+//#additem(436,BUYANDSELL,100,1); // LH ring
+//#additem(437,BUYANDSELL,100,1); // LB ring
+//#additem(438,BUYANDSELL,100,1); // GH ring
+//#additem(439,BUYANDSELL,100,1); // LP ring
+//#additem(440,BUYANDSELL,100,1); // MP Ring
+//#additem(441,BUYANDSELL,100,1); // GP ring
+//#additem(442,BUYANDSELL,100,1); // Ring of remove curse
+// #additem(181,SELL,100,1); // black RoR
+//#additem(172,SELL,100,1); // black RoP
+//#additem(175,BUYANDSELL,100,1); // black RoP
+//#additem(196,BUYANDSELL,100,1); // neptune's trident
+#additem(195,BUYANDSELL,100,1); // frost axe
+//#additem(203,BUYANDSELL,100,1); // black jester hat
+//#additem(201,BUYANDSELL,100,1); // blue jester hat
+//#additem(57,BUYANDSELL,100,1); // black breast
+//#additem(63,BUYANDSELL,100,1); // black legs
+//#additem(86,BUYANDSELL,100,1); // black arms
+//#additem(88,BUYANDSELL,100,1); // black gauntlets
+//#additem(89,BUYANDSELL,100,1); // black open helm
+//#additem(90,BUYANDSELL,100,1); // black slotted helm
+//#additem(91,BUYANDSELL,100,1); // black closed helm
+//#additem(92,BUYANDSELL,100,1); // black viking helm
+//#additem(179,BUYANDSELL,100,1); // lt blue RoR
+//#additem(182,BUYANDSELL,100,1); // blue RoR
+//#additem(183,BUYANDSELL,100,1); // brown RoR
+//#additem(185,BUYANDSELL,100,1); // green RoR
+//#additem(186,BUYANDSELL,100,1); // purple RoR
+//#additem(187,BUYANDSELL,100,1); // yellow RoR
+//#additem(179,BUYANDSELL,100,1); // gray RoR
+//#additem(171,BUYANDSELL,100,1); // lt blue RoP
+//#additem(173,BUYANDSELL,100,1); // blue RoP
+//#additem(174,BUYANDSELL,100,1); // brown RoP
+//#additem(176,BUYANDSELL,100,1); // green RoP
+//#additem(177,BUYANDSELL,100,1); // purple RoP
+//#additem(178,BUYANDSELL,100,1); // yellow RoP
+//#additem(299,BUYANDSELL,100,1); // ash
+//#additem(300,BUYANDSELL,100,1); // PG's
+#additem(362,BUYANDSELL,100,1); // full heal pot
+// #additem(574,BUYANDSELL,100,1); // Merfolk Hair
+// #additem(572,BUYANDSELL,100,1); // nevia flower
+//#additem(576,BUYANDSELL,100,1); // PCR
+#additem(777,SELL,100,1); // Silver Leaf Token
+#additem(299,SELL,100,1); // Volcanic Ash
+#additem(300,SELL,100,1); // Poison Gland
+#additem(175,SELL,60,1); // Black RoP
+#additem(173,SELL,60,1); // Blue RoP
+#additem(174,SELL,60,1); // Brown RoP
+#additem(176,SELL,60,1); // Green RoP
+#additem(170,SELL,60,1); // Gray RoP
+#additem(171,SELL,60,1); // Light Blue RoP
+#additem(172,SELL,60,1); // Red RoP
+#additem(177,SELL,60,1); // Purple RoP
+#additem(178,SELL,60,1); // Yellow RoP
+#additem(184,SELL,60,1); // Black RoR
+#additem(182,SELL,60,1); // Blue RoR
+#additem(183,SELL,60,1); // Brown RoR
+#additem(185,SELL,60,1); // Green RoR
+#additem(179,SELL,60,1); // Grey RoR
+#additem(180,SELL,60,1); // Light Blue RoR
+#additem(181,SELL,60,1); // Red RoR
+#additem(186,SELL,60,1); // Purple RoR
+#additem(187,SELL,60,1); // Yellow RoR
+#additem(812,SELL,80,1); // Sandy Brown RoP
+#additem(813,SELL,80,1); // Sandy Brown RoR
+#additem(815,SELL,80,1); // Slate RoP
+#additem(816,SELL,80,1); // Slate RoR
+#additem(821,SELL,80,1); // Copper RoP
+#additem(822,SELL,80,1); // Copper RoR
+#additem(874,SELL,80,1); // Orange RoP
+#additem(875,SELL,80,1); // Orange RoR
+#additem(848,SELL,80,1); // Violet RoP
+#additem(849,SELL,80,1); // Violet RoR
+// #additem(165,SELL,80,1);
+// #additem(106,SELL,80,1);
+// #additem(116,SELL,80,1);
+#endshop;
+
+//#shop("Luskin");
+//#additem(313,SELL,100,1); // lesseer detox
+//#endshop;
+
+
+#shop("G'linder");
+#additem(295,BUYANDSELL,15,0.75); // lotus
+#additem(296,BUYANDSELL,15,0.75); // root
+#additem(297,BUYANDSELL,15,0.75); // amber
+#additem(298,BUYANDSELL,15,0.75); // garlic
+#additem(299,BUY,3,0.75); // ash
+#additem(300,BUYANDSELL,3,0.75); // PG
+#additem(301,BUYANDSELL,15,0.75); // coal
+#additem(275,BUYANDSELL,1,0.75); // DT
+#additem(302,BUYANDSELL,1,0.75); // eel
+#additem(294,BUYANDSELL,15,0.75); // ginseng
+#endshop;
+
+#shop("Trader Ren");
+#additem(341,SELL,10,3); // raft
+#additem(387,BUYANDSELL,100,1);
+#additem(76,SELL,90,1); // blacksmith hammer
+//#additem(381,SELL,15,1); // sack of spice
+#additem(1,BUYANDSELL,75,1); // katana 
+#additem(28,BUYANDSELL,75,1); // long sword
+#additem(29,BUYANDSELL,75,1); // broad sword
+#additem(30,BUYANDSELL,75,1); // scimitar
+#additem(31,BUYANDSELL,90,1); // knife
+#additem(34,BUYANDSELL,75,1); // sickle
+#additem(36,BUYANDSELL,75,1); // flail
+#additem(38,BUYANDSELL,75,1); // battle axe
+//#additem(258,BUY,90,1); // log
+//#additem(372,BUY,95,1); // ingot
+#additem(294,BUYANDSELL,90,1); // ginseng
+#endshop;
+
+#shop("Inslo");
+#additem(387,BUYANDSELL,95,1); // green
+#additem(392,BUYANDSELL,20,1); // yellow
+#additem(390,BUYANDSELL,20,1); // purple
+#additem(391,BUYANDSELL,20,1); // orange
+#endshop;
+
+#shop("Pusher");
+#additem(294,BUYANDSELL,90,5); // ginseng
+#additem(351,BUYANDSELL,60,5); // ale
+#endshop;
+
+#shop("Ralston");
+#additem(94,BUY,100,1); // 
+#additem(95,BUY,100,1); // 
+#additem(96,BUY,100,1); // 
+#additem(97,BUY,100,1); //  
+#additem(99,BUY,100,1); // 
+#additem(100,BUY,100,1); // 
+#additem(101,BUY,100,1); // 
+#additem(102,BUY,100,1); // 
+#additem(104,BUY,100,1); // 
+#additem(105,BUY,100,1); // 
+#additem(106,BUY,100,1); // 
+#additem(107,BUY,100,1); // 
+#additem(109,BUY,100,1); // 
+#additem(110,BUY,100,1); // 
+#additem(111,BUY,100,1); // 
+#additem(112,BUY,100,1); // 
+#additem(114,BUY,100,1); // 
+#additem(115,BUY,100,1); // 
+#additem(116,BUY,100,1); // 
+#additem(117,BUY,100,1); // 
+#additem(119,BUY,100,1); // 
+#additem(120,BUY,100,1); // 
+#additem(121,BUY,100,1); // 
+#additem(122,BUY,100,1); // 
+#additem(123,BUY,100,1); // 
+#additem(124,BUY,100,1); // 
+#additem(125,BUY,100,1); // 
+#additem(127,BUY,100,1); // 
+#additem(128,BUY,100,1); // 
+#additem(129,BUY,100,1); // 
+#endshop;
+
+// #shop("Elder Cleric");
+// #additem(369,SELL,100,1); // spell
+// #additem(276,SELL,100,1); // spell
+// #additem(435,SELL,100,1500); // spell
+// #endshop;
+
+
+//SHOPS*****
+
+// SHOPS 05-05-2013
+
+#shop(613,415,618,417); //  hag
+// #additem(275,SELL,60,1); //dt
+#additem(806,BUYANDSELL,60,1); //gmp
+#endshop;
+
+#shop(119,1394,121,1396); //  Potion Andris East
+#additem(257,BUYANDSELL,100,1); //EmptyBottle
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+#additem(282,BUYANDSELL,60,1); //LesserHealPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(294,BUYANDSELL,90,1); //Ginseng
+#additem(295,BUYANDSELL,90,1); //LotusFlower
+#additem(296,BUYANDSELL,90,1); //Mandrake
+#additem(297,BUYANDSELL,90,1); //Amber
+#additem(298,BUYANDSELL,90,1); //Garlic
+#additem(301,BUYANDSELL,90,1); //Coal
+#additem(302,BUYANDSELL,75,1); //Eels
+#additem(342,BUYANDSELL,60,1); //LesserDetox
+#additem(343,BUYANDSELL,75,1); //StrengthPotion
+#additem(344,BUYANDSELL,75,1); //AgilityPotion
+#additem(345,BUYANDSELL,75,1); //ElevateMindPotion
+#additem(346,BUYANDSELL,75,1); //NightVisionPotion
+#additem(361,BUYANDSELL,50,1); //GreaterHealPotion
+#additem(363,BUYANDSELL,50,1); //GreaterDetoxPotion
+#additem(365,BUY,60,1); //InvisibilityPotion
+#additem(366,BUYANDSELL,75,1); //NourishPotion
+#additem(304,BUYANDSELL,50,1); //RedDye
+#additem(671,BUYANDSELL,50,1); //GrayDye
+#additem(307,BUYANDSELL,50,1); //BlackDye
+#additem(308,BUY,50,1); //GreenDye
+#additem(309,BUY,50,1); //PurpleDye
+#additem(310,BUY,50,1); //YellowDye
+#additem(524,BUY,75,1); //Opportunity potion
+#endshop;
+
+#shop(117,1384,121,1389); // Pub Andris East
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(264,BUYANDSELL,50,1); //FishSteak
+#additem(267,BUYANDSELL,50,1); //DriedTrout
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,75,1); //MugofAle
+#additem(260,BUY,60,1); //Trout
+#additem(265,BUYANDSELL,75,1); //EelPie
+#additem(266,BUYANDSELL,75,1); //LobsterPie
+#additem(268,BUYANDSELL,75,1); //ApplePie
+#additem(269,BUYANDSELL,75,1); //GingerBread
+#additem(270,BUYANDSELL,75,1); //OatMealCake
+#additem(271,BUYANDSELL,50,1); //LobsterSoup
+#additem(272,BUY,60,1); //Lobster
+#additem(348,BUY,60,1); //TurtleShell
+#additem(382,SELL,25,1); //BoiledLobster
+#additem(646,SELL,50,1);//red wine
+#additem(720,SELL,50,1);//white wine
+#additem(685,SELL,80,1);//mug of mead
+#additem(384,BUYANDSELL,50,1); //BananaPie
+#endshop;
+
+// Shops for Duldrus   coal
+
+
+#shop(1603,440,1608,445); // Duldrus Armory
+#additem(48,BUYANDSELL,50,1); // PlateBreast
+#additem(249,BUYANDSELL,75,1); // LeatherBreast
+#additem(250,BUYANDSELL,75,1); // LeatherLegs
+#additem(251,BUYANDSELL,75,1); // LeatherArms
+#additem(58,BUYANDSELL,75,1); // Chain Breast
+#additem(62,BUYANDSELL,50,1); // PlateLegs
+#additem(64,BUYANDSELL,75,1); // MetalShield
+#additem(74,BUYANDSELL,60,1); // OpenPlateHelm
+#additem(75,BUYANDSELL,50,1); // PlateGuantlets
+#additem(78,BUYANDSELL,50,1); // SlottedPlateHelm
+#additem(79,BUYANDSELL,50,1); // ClosedPlateHelm
+#additem(80,BUYANDSELL,60,1); // VikingHelm
+#additem(81,BUYANDSELL,60,1); // ChainMailCoif
+#additem(82,BUYANDSELL,60,1); // WoodenShield
+#additem(83,BUYANDSELL,60,1); // ChainLegs
+#additem(84,BUYANDSELL,60,1); // ChainArms
+#additem(85,BUYANDSELL,50,1); // PlateArms
+#additem(87,BUYANDSELL,60,1); // ChainGloves
+#additem(293,BUY,60,1); // LeatherHide
+#additem(311,BUY,60,1); // Fur
+#additem(348,BUY,60,1); // TurtleShell
+#additem(350,BUYANDSELL,60,1); // LeatherBelt
+#endshop;
+
+#shop(1598,422,1603,432); // Duldrus Resturant
+#additem(678,BUYANDSELL,80,1); //bottle of water
+// #additem(683,SELL,60,1);//mushroom pizza
+#additem(687,SELL,20,1);//Hayates Sake
+#additem(685,SELL,80,1);//mug of mead
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,60,1);//garlic bread
+#additem(256,BUYANDSELL,60,1); // LoafofBread
+#additem(261,BUYANDSELL,60,1); // Steak
+#additem(262,BUYANDSELL,75,1); // RoastedStalk
+#additem(264,BUYANDSELL,50,1); // FishSteak
+#additem(267,BUYANDSELL,50,1); // DriedTrout
+#additem(272,BUY,60,1); // Lobster
+#additem(302,BUYANDSELL,60,1); // Eels
+#additem(351,BUYANDSELL,60,1); // MugofAle
+#additem(352,BUY,60,1); // RawSteak
+#additem(355,BUYANDSELL,60,1); // Apple
+#additem(356,BUYANDSELL,60,1); // Banana
+#additem(366,SELL,10,1); // NourishPotion
+#additem(383,BUYANDSELL,60,1); // BagofFlour
+#endshop;
+
+#shop(1572,447,1588,454); //Duldrus Blacksmith
+#additem(29,BUYANDSELL,90,1); //BroadSword
+#additem(30,BUYANDSELL,50,1); //Scimitar
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(39,BUYANDSELL,90,1); //HandAxe
+#additem(44,SELL,60,1); //MiningAxe
+#additem(45,SELL,90,1); //WoodworkTools
+#additem(46,SELL,90,1); //TinkeringTools
+#additem(76,BUYANDSELL,90,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,90,1); //Shears
+//#additem(258,BUY,60,1); //Log
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUY,60,1); //Nails
+//#additem(278,BUY,0,1); //Board
+#additem(284,BUY,60,1); //Diamond
+#additem(285,BUY,60,1); //Ruby
+#additem(297,BUYANDSELL,60,1); //Amber
+#additem(301,BUYANDSELL,60,1); //Coal
+#additem(311,BUY,60,1); //Fur
+//#additem(372,BUY,60,1); //Ingot
+#additem(373,BUY,60,1); //Kindling
+//#additem(379,BUY,60,1); //DragonScale
+#endshop;
+
+#shop(1604,450,1613,458); // Duldrus Provision
+#additem(764,BUYANDSELL,50,1); //candles
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(35,BUYANDSELL,60,1); //Club
+#additem(39,BUYANDSELL,60,1); //Handaxe
+#additem(44,SELL,60,1); //MiningAxe
+#additem(45,SELL,60,1); //WoodworkingTools
+#additem(70,BUYANDSELL,60,1); //BlackBoots
+#additem(76,BUYANDSELL,60,1); //BlackSmithHammer
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUY,60,1); //Sextant
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+//#additem(258,BUY,60,1); //Log
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(260,BUY,60,1); //Trout
+//#additem(263,BUY,60,1); //Ferrite
+//#additem(263,BUY,60,1); //FishSteak
+#additem(273,BUYANDSELL,75,1); //Nails
+//#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrow
+#additem(282,BUYANDSELL,75,1); //LesserHealPotion
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+#additem(292,BUYANDSELL,60,1); //RollofCloth
+#additem(293,BUY,60,1); //LeatherHide
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(301,BUYANDSELL,90,1); //Coal
+#additem(311,BUYANDSELL,75,1); //Fur
+#additem(342,BUYANDSELL,75,1); //LesserDetoxPotion
+#additem(348,BUY,60,1); //TurtleShell
+#additem(371,BUY,25,1); //RatTail
+#additem(615,BUYANDSELL,90,1); //north stone
+#additem(616,BUYANDSELL,90,1); //south stone
+#additem(617,BUYANDSELL,90,1); //east stone
+#additem(618,BUYANDSELL,90,1); //west stone
+//#additem(372,BUY,60,1); //Ingot
+
+#endshop;
+
+// Shops for Mirith  ginseng&mandrake root | blue&ltblue
+
+#shop(982,672,986,677); // Armory
+#additem(48,BUYANDSELL,50,1); // PlateBreast
+#additem(249,BUYANDSELL,75,1); // LeatherBreast
+#additem(250,BUYANDSELL,75,1); // LeatherLegs
+#additem(251,BUYANDSELL,75,1); // LeatherArms
+#additem(58,BUYANDSELL,75,1); // Chain Breast
+#additem(62,BUYANDSELL,50,1); // PlateLegs
+#additem(64,BUYANDSELL,75,1); // MetalShield
+#additem(74,BUYANDSELL,60,1); // OpenPlateHelm
+#additem(75,BUYANDSELL,50,1); // PlateGuantlets
+#additem(78,BUYANDSELL,50,1); // SlottedPlateHelm
+#additem(79,BUYANDSELL,50,1); // ClosedPlateHelm
+#additem(80,BUYANDSELL,60,1); // VikingHelm
+#additem(81,BUYANDSELL,60,1); // ChainMailCoif
+#additem(82,BUYANDSELL,60,1); // WoodenShield
+#additem(83,BUYANDSELL,60,1); // ChainLegs
+#additem(84,BUYANDSELL,60,1); // ChainArms
+#additem(85,BUYANDSELL,50,1); // PlateArms
+#additem(87,BUYANDSELL,60,1); // ChainGloves
+#additem(293,BUY,60,1); // LeatherHide
+#additem(311,BUY,60,1); // Fur
+#additem(348,BUY,60,1); // TurtleShell
+#additem(350,BUYANDSELL,60,1); // LeatherBelt
+#endshop;
+
+#shop(994,671,998,678); // Mirith ArcheryShop
+#additem(37,BUY,60,1); //ShortBow
+#additem(37,SELL,50,1); //ShortBow
+#additem(47,BUY,60,1); //LongBow
+#additem(47,SELL,50,1); //LongBow
+//#additem(258,BUY,60,1); //Log
+#additem(273,BUY,60,1); //Nails
+//#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrows
+#additem(279,SELL,100,1); //Arrows
+#additem(280,BUY,60,1); //Bolt
+// #additem(280,SELL,100,1); //Bolt
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+//#additem(291,SELL,100,1); //Feather
+#endshop;
+
+#shop(929,689,937,695); // Mirith Pub
+//#additem(690,SELL,10,1);//Foehan Vodka
+#additem(649,SELL,80,1);//mirith pale ale
+#additem(646,SELL,50,1);//red wine
+#additem(720,SELL,50,1);//white wine
+#additem(685,SELL,80,1);//mug of mead
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(260,BUY,60,1); //Trout
+#additem(261,BUYANDSELL,60,1); //Steak
+#additem(262,BUYANDSELL,60,1); //RoastedStalk
+#additem(264,BUYANDSELL,60,1); //FishSteak
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,100,1); //MugofAle
+#additem(352,BUY,60,1); //RawSteak
+#additem(355,BUYANDSELL,60,1); //Apple
+#additem(356,BUYANDSELL,60,1); //Banana
+#endshop;
+
+#shop(935,674,939,678); // Mirith Tinker
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(39,BUYANDSELL,80,1); //HandAxe
+#additem(44,SELL,80,1); //MiningAxe
+#additem(45,SELL,80,1); //WoodworkingTools
+#additem(46,SELL,80,1); //TinkeringTools
+#additem(76,BUYANDSELL,80,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUYANDSELL,80,1); //Sextant
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUYANDSELL,60,1); //Nails
+//#additem(278,BUY,0,1); //Board
+//#additem(347,BUY,30,1); //Lock
+//#additem(354,BUY,60,1); //Trap
+//#additem(372,BUY,60,1); //Ingot
+#endshop;
+
+#shop(959,673,968,679); // Mirith Sword
+#additem(1,BUYANDSELL,75,1); //Katana
+#additem(28,BUYANDSELL,75,1); //LongSword
+#additem(29,BUYANDSELL,75,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(33,BUYANDSELL,90,1); //Stave
+#additem(34,BUYANDSELL,75,1); //Sickle
+#additem(35,BUYANDSELL,75,1); //Club
+#additem(36,BUYANDSELL,75,1); //Flail
+#additem(38,BUYANDSELL,50,1); //BattleAxe
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(40,BUYANDSELL,50,1); //Glaive
+#additem(41,BUYANDSELL,75,1); //Spear
+#additem(42,BUYANDSELL,75,1); //Warhammer
+#additem(43,BUYANDSELL,75,1); //Mace
+//#additem(166,BUY,25,1); //HolyDagger
+//#additem(169,BUY,25,1); //BloodDagger
+#endshop;
+
+#shop(973,673,978,679); //  Mirith Tailor
+#additem(4,BUY,50,1); //GreyShirt
+#additem(5,BUYANDSELL,50,1); //LtBlueShirt
+#additem(8,BUY,50,1); //BrownShirt
+#additem(7,BUYANDSELL,50,1); //BlueShirt
+#additem(10,BUY,50,1); //GreenShirt
+#additem(11,BUY,50,1); //PurpleShirt
+#additem(12,BUY,50,1); //GreyPants
+#additem(13,BUYANDSELL,50,1); //LtBluePants
+#additem(16,BUY,50,1); //BrownPants
+#additem(17,BUY,5,1); //BlackPants
+#additem(18,BUY,50,1); //GreenPants
+#additem(19,BUY,50,1); //PurplePants
+#additem(21,BUYANDSELL,50,1); //LtBlueRobe
+#additem(23,BUYANDSELL,50,1); //BlueRobe
+#additem(25,BUY,2,1); //BlackRobe
+#additem(26,BUY,50,1); //GreenRobe
+#additem(27,BUY,50,1); //PurpleRobe
+#additem(59,BUY,50,1); //YellowShirt
+#additem(60,BUY,50,1); //YellowRobe
+#additem(61,BUY,50,1); //YellowPants
+#additem(66,BUYANDSELL,70,1); //LtBlueBoots
+#additem(68,BUYANDSELL,70,1); //BlueBoots
+#additem(69,BUY,70,1); //Brown Boots
+#additem(70,BUY,70,1); //BlackBoots
+#additem(71,BUY,70,1); //GreenBoots
+#additem(72,BUY,70,1); //PurpleBoots
+#additem(73,BUY,70,1); //YellowBoots
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(198,BUY,50,1); //GreyJhat
+#additem(199,BUYANDSELL,50,1); //LtBlueJhat
+#additem(201,BUYANDSELL,50,1); //BlueJhat
+#additem(203,BUY,50,1); //BlackJhat
+#additem(204,BUY,50,1); //GreenJhat
+#additem(205,BUY,50,1); //PurpleJhat
+#additem(206,BUY,50,1); //YellowJhat
+#additem(292,BUYANDSELL,70,1); //RollofCloth
+#additem(293,BUYANDSELL,50,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#endshop;
+
+#shop(981,685,985,689); //  Mirith Gem
+#additem(44,SELL,100,1); //MiningAxe
+#additem(284,BUYANDSELL,60,1); //Diamond
+#additem(285,BUYANDSELL,60,1); //Ruby
+//#additem(286,BUY,60,1); //CrystalRing
+//#additem(286,BUY,50,1); //CrystalRing
+//#additem(287,BUY,60,1); //PlatinumRing
+//#additem(288,BUY,60,1); //GoldRing
+//#additem(288,BUY,50,1); //GoldRing
+//#additem(289,BUY,60,1); //SilverRing
+#additem(349,BUYANDSELL,60,1); //SilverNecklace
+//#additem(386,BUY,60,1); //IceCrystal
+#additem(387,BUYANDSELL,60,1); //GreenCrystal
+#additem(388,BUYANDSELL,60,1); //RedCrystal
+#additem(389,BUYANDSELL,60,1); //BlueCrystal
+#additem(390,BUYANDSELL,60,1); //PurpleCrystal
+#additem(391,BUYANDSELL,60,1); //OrangeCrystal
+#additem(392,BUY,60,1); //YellowCrystal
+//#additem(409,BUY,60,1); //FireCrystal
+//#additem(416,BUY,60,1); //BlackCrystal
+#additem(537,BUY,60,1); // Infused Green Crystal
+#additem(538,BUY,60,1); // Infused Red Crystal
+#additem(539,BUY,60,1); // Infused Blue Crystal
+#additem(540,BUY,60,1); // Infused Yellow Crystal
+#additem(541,BUY,60,1); // Infused Orange Crystal
+#additem(542,BUY,60,1); // Infused Purple Crystal
+#additem(543,BUY,60,1); // Infused Black Crystal
+#additem(544,BUY,60,1); // Infused Pure Green Crystal
+#additem(545,BUY,60,1); // Infused Pure Red Crystal
+#additem(546,BUY,60,1); // Infused Pure Blue Crystal
+#additem(547,BUY,60,1); // Infused Pure Yellow Crystal
+#additem(548,BUY,60,1); // Infused Pure Orange Crystal
+#additem(549,BUY,60,1); // Infused Pure Purple Crystal
+#additem(550,BUY,60,1); // Infused Pure Black Crystal
+#additem(551,BUY,60,1); // Infused Pure Fire Crystal
+#additem(552,BUY,60,1); // Infused Pure ice Crystal
+#endshop;
+
+// ******
+
+#shop(981,694,986,699); //  Mirith Potion
+#additem(257,BUYANDSELL,100,1); //EmptyBottle
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); //DragonTooth
+#additem(282,BUYANDSELL,60,1); //LesserHealPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(295,BUYANDSELL,90,1); //LotusFlower
+#additem(296,BUYANDSELL,90,1); //Mandrake
+#additem(297,BUYANDSELL,90,1); //Amber
+#additem(298,BUYANDSELL,90,1); //Garlic
+#additem(301,BUYANDSELL,90,1); //Coal
+#additem(302,BUYANDSELL,75,1); //Eels
+//#additem(299,BUY,60,1); //Ash
+//#additem(300,BUY,60,1); //PoisonGland
+#additem(342,BUYANDSELL,60,1); //LesserDetox
+#additem(343,BUYANDSELL,75,1); //StrengthPotion
+#additem(344,BUYANDSELL,75,1); //AgilityPotion
+#additem(345,BUYANDSELL,75,1); //ElevateMindPotion
+#additem(346,BUYANDSELL,75,1); //NightVisionPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+#additem(361,BUYANDSELL,50,1); //GreaterHealPotion
+#additem(363,BUYANDSELL,50,1); //GreaterDetoxPotion
+//#additem(362,BUY,60,1); //FullHealPotion
+//#additem(364,BUY,60,1); //FullDetoxPotion
+#additem(365,BUY,60,1); //InvisibilityPotion
+#additem(366,BUYANDSELL,75,1); //NourishPotion
+#additem(380,BUY,60,1); //GaperStalk
+#additem(303,BUYANDSELL,50,1); //LtBlueDye
+#additem(304,BUY,50,1); //RedDye
+#additem(671,BUYANDSELL,50,1); //GrayDye
+#additem(305,BUYANDSELL,50,1); //BlueDye
+#additem(306,BUY,50,1); //BrownDye
+#additem(307,BUY,50,1); //BlackDye
+#additem(308,BUY,50,1); //GreenDye
+#additem(309,BUY,50,1); //PurpleDye
+#additem(310,BUY,50,1); //YellowDye
+#additem(524,BUY,75,1); //Opportunity potion
+#endshop;
+
+//************
+
+#shop(980,703,986,707); // Mirith LeafShop
+#additem(274,BUYANDSELL,75,1); // BottleofPoison
+//#additem(275,BUY,60,1); // DragonTooth
+#additem(294,BUYANDSELL,50,1); // Ginsing
+#additem(295,BUYANDSELL,50,1); // LotusFlower
+#additem(296,BUYANDSELL,50,1); // MandrakeRoot
+#additem(297,BUYANDSELL,50,1); // Amber
+#additem(298,BUYANDSELL,50,1); // Garlic
+#additem(299,BUY,60,1); // Ash
+#additem(300,BUY,60,1); // PoisonGland
+#additem(301,BUYANDSELL,50,1); // Coal
+#additem(302,BUYANDSELL,50,1); // Eels
+#additem(348,BUY,60,1); // TurtleShell
+//#additem(358,BUY,60,1); // RedRose
+//#additem(359,BUY,60,1); // YellowRose
+//#additem(360,BUY,60,1); // BlackRose
+#additem(376,BUY,60,1); // ScorpionStinger
+#additem(378,BUY,60,1); // Skull
+//#additem(379,BUY,60,1); // DragonScale
+#additem(380,BUY,60,1); // GaperStalk
+#endshop;
+
+#shop(957,715,968,725); // Mirith Blacksmith
+#additem(29,BUYANDSELL,90,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(39,BUYANDSELL,90,1); //HandAxe
+#additem(44,BUYANDSELL,90,1); //MiningAxe
+#additem(45,BUYANDSELL,90,1); //WoodworkTools
+#additem(46,BUYANDSELL,90,1); //TinkeringTools
+#additem(76,BUYANDSELL,90,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,90,1); //Shears
+//#additem(258,BUY,60,1); //Log
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUY,60,1); //Nails
+//#additem(278,BUY,0,1); //Board
+#additem(284,BUY,60,1); //Diamond
+#additem(285,BUY,60,1); //Ruby
+#additem(297,BUYANDSELL,60,1); //Amber
+#additem(301,BUYANDSELL,60,1); //Coal
+#additem(311,BUY,60,1); //Fur
+//#additem(372,BUY,60,1); //Ingot
+#additem(373,BUY,60,1); //Kindling
+//#additem(379,BUY,60,1); //DragonScale
+#endshop;
+
+#shop(943,702,950,713); // Mirith Restaurant
+//#additem(651,BUYANDSELL,80,1);//Andris Champagne
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(261,BUYANDSELL,60,1); //Steak
+#additem(262,BUYANDSELL,60,1); //RoastedStalk
+#additem(264,BUYANDSELL,50,1); //FishSteak
+#additem(267,BUYANDSELL,50,1); //DriedTrout
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,75,1); //MugofAle
+#additem(352,BUY,60,1); //RawSteak
+#additem(355,BUYANDSELL,60,1); //Apple
+#additem(356,BUYANDSELL,60,1); //Banana
+#additem(366,SELL,10,1); //NourishPotion
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#additem(260,BUY,60,1); //Trout
+#additem(261,BUY,60,1); //Steak
+#additem(265,BUYANDSELL,75,1); //EelPie
+#additem(266,BUYANDSELL,75,1); //LobsterPie
+#additem(268,BUYANDSELL,75,1); //ApplePie
+#additem(269,BUYANDSELL,75,1); //GingerBread
+#additem(270,BUYANDSELL,75,1); //OatMealCake
+#additem(271,BUYANDSELL,50,1); //LobsterSoup
+#additem(272,BUY,60,1); //Lobster
+#additem(348,BUY,60,1); //TurtleShell
+#additem(352,BUY,60,1); //RawSteak
+#additem(380,BUY,60,1); //GaperStalk
+#additem(382,SELL,25,1); //BoiledLobster
+#additem(384,BUYANDSELL,50,1); //BananaPie
+#endshop;
+
+#shop(941,722,948,726); // Mirith Provision
+#additem(510,BUYANDSELL,100,1); //Store Tokens
+#additem(764,BUYANDSELL,50,1); //candles
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(35,BUYANDSELL,60,1); //Club
+#additem(39,BUYANDSELL,60,1); //Handaxe
+#additem(44,SELL,60,1); //MiningAxe
+#additem(45,SELL,60,1); //WoodworkingTools
+#additem(70,BUYANDSELL,60,1); //BlackBoots
+#additem(76,BUYANDSELL,60,1); //BlackSmithHammer
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUY,60,1); //Sextant
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+//#additem(258,BUY,60,1); //Log
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(260,BUYANDSELL,60,1); //Trout
+//#additem(263,BUY,60,1); //Ferrite
+#additem(264,BUY,60,1); //FishSteak
+#additem(273,BUYANDSELL,75,1); //Nails
+//#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrow
+#additem(282,BUYANDSELL,75,1); //LesserHealPotion
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+#additem(292,BUYANDSELL,60,1); //RollofCloth
+#additem(293,BUY,60,1); //LeatherHide
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(311,BUYANDSELL,75,1); //Fur
+#additem(342,BUYANDSELL,75,1); //LesserDetoxPotion
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#additem(355,BUYANDSELL,50,1); //Apple
+#additem(356,BUYANDSELL,50,1); //Banana
+#additem(371,BUY,40,1); //RatTail
+//#additem(372,BUY,60,1); //Ingot
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#endshop;
+
+//********
+
+#shop(927,723,931,727); // Mirith Magic
+#additem(2,BUY,50,1); //GrayHat
+#additem(32,BUY,50,1); //RedHat
+#additem(49,BUYANDSELL,50,1); //BlueHat
+#additem(50,BUY,50,1); //BrownHat
+#additem(51,BUY,50,1); //PurpleHat
+#additem(55,BUY,50,1); //GreenHat
+#additem(56,BUYANDSELL,50,1); //LtBlueHat
+#additem(65,BUY,50,1); //BlackHat
+#additem(93,BUY,50,1); //YellowHat
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); //DragonTooth
+#additem(294,BUYANDSELL,75,1); //Ginsing
+#additem(295,BUYANDSELL,75,1); //Lotus
+#additem(296,BUYANDSELL,75,1); //Mandrake
+#additem(297,BUYANDSELL,75,1); //Amber
+#additem(298,BUYANDSELL,75,1); //Garlic
+#additem(301,BUYANDSELL,75,1); //Coal
+#additem(302,BUYANDSELL,50,1); //Eels
+#additem(357,BUYANDSELL,75,1); //Orb
+//#additem(376,BUY,60,1); //Stingers
+//#additem(378,BUY,60,1); //Skull
+//#additem(380,BUY,60,1); //GaperStalk
+//#additem(283,BUY,60,1); //ManaPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+//#additem(299,BUY,60,1); //ash
+#additem(536,BUY,80,1); //Etherite
+#endshop;
+
+// SHOPS for Andris: black&red | lotus&garlic
+
+//*******
+
+#shop(160,1076,163,1081); // Andris PotionShop
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); //DragonTooth
+#additem(282,BUYANDSELL,60,1); //LesserHealPotion
+#additem(294,BUYANDSELL,75,1); //Ginsing
+#additem(295,BUYANDSELL,75,1); //LotusFlower
+#additem(296,BUYANDSELL,75,1); //Mandrake
+#additem(297,BUYANDSELL,75,1); //Amber
+#additem(298,BUYANDSELL,75,1); //Garlic
+#additem(301,BUYANDSELL,75,1); //Coal
+#additem(302,BUYANDSELL,75,1); //Eels
+//#additem(299,BUY,60,1); //Ash
+//#additem(300,BUY,60,1); //PoisonGland
+#additem(342,BUYANDSELL,60,1); //LesserDetox
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(343,BUYANDSELL,75,1); //StrengthPotion
+#additem(344,BUYANDSELL,75,1); //AgilityPotion
+#additem(345,BUYANDSELL,75,1); //ElevateMindPotion
+#additem(346,BUYANDSELL,75,1); //NightVisionPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+#additem(361,BUYANDSELL,50,1); //GreaterHealPotion
+#additem(363,BUYANDSELL,50,1); //GreaterDetoxPotion
+#additem(365,BUYANDSELL,50,1); //InvisibilityPotion
+#additem(366,BUYANDSELL,50,1); //NourishPotion
+//#additem(380,BUY,60,1); //GaperStalk
+#additem(303,BUY,50,1); //LtBlueDye
+#additem(304,BUYANDSELL,50,1); //RedDye
+#additem(671,BUYANDSELL,50,1); //GrayDye
+#additem(305,BUY,50,1); //BlueDye
+#additem(306,BUY,50,1); //BrownDye
+#additem(307,BUYANDSELL,50,1); //BlackDye
+#additem(308,BUY,50,1); //GreenDye
+#additem(309,BUY,50,1); //PurpleDye
+#additem(310,BUY,50,1); //YellowDye
+#additem(524,BUY,75,1); //Opportunity potion
+#endshop;
+
+#shop(159,1090,163,1096); // Andris Tailor
+#additem(5,BUY,50,1); //LtBlueShirt
+#additem(6,BUYANDSELL,50,1); //RedShirt
+#additem(7,BUY,50,1); //BlueShirt
+#additem(10,BUY,50,1); //GreenShirt
+#additem(11,BUY,50,1); //PurpleShirt
+#additem(12,BUY,50,1); //GreyPants
+#additem(13,BUY,50,1); //LtBluePants
+#additem(14,BUYANDSELL,50,1); //RedPants
+#additem(15,BUY,50,1); //BluePants
+#additem(18,BUY,50,1); //GreenPants
+#additem(19,BUY,50,1); //PurplePants
+#additem(21,BUY,50,1); //LtBlueRobe
+#additem(22,BUYANDSELL,50,1); //RedRobe
+#additem(23,BUY,50,1); //BlueRobe
+#additem(26,BUY,50,1); //GreenRobe
+#additem(27,BUY,50,1); //PurpleRobe
+#additem(59,BUY,50,1); //YellowShirt
+#additem(60,BUY,50,1); //YellowRobe
+#additem(61,BUY,50,1); //YellowPants
+#additem(66,BUY,50,1); //LtBlueBoots
+#additem(67,BUYANDSELL,50,1); //RedBoots
+#additem(68,BUY,50,1); //BlueBoots
+#additem(71,BUY,50,1); //GreenBoots
+#additem(72,BUY,50,1); //PurpleBoots
+#additem(73,BUY,50,1); //YellowBoots
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(198,BUY,50,1); //GreyJhat
+#additem(199,BUY,50,1); //LtBlueJhat
+#additem(200,BUYANDSELL,50,1); //RedJhat
+#additem(201,BUY,50,1); //BlueJhat
+#additem(204,BUY,50,1); //GreenJhat
+#additem(205,BUY,50,1); //PurpleJhat
+#additem(203,BUYANDSELL,10,1); //BlackJhat
+#additem(206,BUY,50,1); //YellowJhat
+#additem(292,BUYANDSELL,60,1); //RollofCloth
+#additem(293,BUYANDSELL,50,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#endshop;
+
+#shop(170,1076,175,1081); // Andris Provision
+#additem(510,BUYANDSELL,100,1); //Store Tokens
+#additem(764,BUYANDSELL,50,1); //candles
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(35,BUYANDSELL,60,1); //Club
+#additem(39,BUYANDSELL,60,1); //Handaxe
+#additem(44,SELL,60,1); //MiningAxe
+#additem(45,SELL,60,1); //WoodworkingTools
+#additem(70,BUYANDSELL,60,1); //BlackBoots
+#additem(76,BUYANDSELL,60,1); //BlackSmithHammer
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUY,60,1); //Sextant
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+//#additem(258,BUY,60,1); //Log
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(260,BUY,60,1); //Trout
+//#additem(263,BUY,60,1); //Ferrite
+#additem(264,BUY,60,1); //FishSteak
+#additem(273,BUYANDSELL,75,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrow
+#additem(282,BUYANDSELL,75,1); //LesserHealPotion
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+#additem(292,BUYANDSELL,60,1); //RollofCloth
+#additem(293,BUY,60,1); //LeatherHide
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(311,BUYANDSELL,75,1); //Fur
+#additem(342,BUYANDSELL,75,1); //LesserDetoxPotion
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#additem(355,BUYANDSELL,50,1); //Apple
+#additem(356,BUYANDSELL,50,1); //Banana
+#additem(371,BUY,25,1); //RatTail
+//#additem(372,BUY,60,1); //Ingot
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#endshop;
+
+#shop(185,1077,190,1081); // Andris Archery
+#additem(37,BUY,60,1); //ShortBow
+#additem(37,SELL,50,1); //ShortBow
+#additem(47,BUY,60,1); //LongBow
+#additem(47,SELL,50,1); //LongBow
+//#additem(258,BUY,60,1); //Log
+#additem(273,BUY,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrows
+#additem(279,SELL,75,1); //Arrows
+#additem(280,BUY,60,1); //Bolt
+// #additem(280,SELL,100,1); //Bolt
+#additem(290,BUYANDSELL,75,1); //Shaft
+#additem(291,BUY,60,1); //Feather
+#additem(291,SELL,75,1); //Feather
+#endshop;
+
+#shop(190,1089,196,1092); // Andris Blacksmith
+#additem(29,BUYANDSELL,90,1); //BroadSword
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(39,BUYANDSELL,90,1); //HandAxe
+#additem(44,SELL,90,1); //MiningAxe
+#additem(45,SELL,90,1); //WoodworkTools
+#additem(46,SELL,90,1); //TinkeringTools
+#additem(76,BUYANDSELL,90,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,90,1); //Shears
+//#additem(258,BUY,60,1); //Log
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUY,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(284,BUY,60,1); //Diamond
+#additem(285,BUY,60,1); //Ruby
+#additem(297,BUYANDSELL,60,1); //Amber
+#additem(301,BUYANDSELL,60,1); //Coal
+#additem(311,BUY,60,1); //Fur
+//#additem(372,BUY,60,1); //Ingot
+//#additem(379,BUY,60,1); //DragonScale
+#endshop;
+
+#shop(200,1077,204,1082); // Andris MagicShop
+#additem(2,BUY,50,1); //GrayHat
+#additem(32,BUYANDSELL,50,1); //RedHat Linux
+#additem(49,BUY,50,1); //BlueHat
+#additem(50,BUY,50,1); //BrownHat
+#additem(51,BUY,50,1); //PurpleHat
+#additem(55,BUY,50,1); //GreenHat
+#additem(56,BUY,50,1); //LtBlueHat
+#additem(65,BUYANDSELL,50,1); //BlackHat
+#additem(93,BUY,50,1); //YellowHat
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); //DragonTooth
+#additem(294,BUYANDSELL,75,1); //Ginsing
+#additem(295,BUYANDSELL,75,1); //Lotus
+#additem(296,BUYANDSELL,75,1); //Mandrake
+#additem(297,BUYANDSELL,75,1); //Amber
+#additem(298,BUYANDSELL,75,1); //Garlic
+#additem(301,BUYANDSELL,75,1); //Coal
+#additem(302,BUYANDSELL,50,1); //Eels
+#additem(357,BUYANDSELL,25,1); //Orb
+//#additem(376,BUY,60,1); //Stingers
+//#additem(378,BUY,60,1); //Skull
+#additem(380,BUY,60,1); //GaperStalk
+//#additem(283,BUY,60,1); //ManaPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+//#additem(299,BUY,60,1); //ash
+#additem(536,BUY,80,1); //Etherite
+#endshop;
+
+#shop(204,1089,216,1092); // Andris Armory
+#additem(48,BUYANDSELL,50,1); //PlateBreast
+#additem(249,BUYANDSELL,80,1); //LeatherBreast
+#additem(250,BUYANDSELL,80,1); //LeatherLegs
+#additem(251,BUYANDSELL,80,1); //LeatherArms
+#additem(58,BUYANDSELL,75,1); //Chain Breast
+#additem(62,BUYANDSELL,50,1); //PlateLegs
+#additem(64,BUYANDSELL,75,1); //MetalShield
+#additem(74,BUYANDSELL,75,1); //OpenPlateHelm
+#additem(75,BUYANDSELL,50,1); //PlateGuantlets
+#additem(78,BUYANDSELL,50,1); //SlottedPlateHelm
+#additem(79,BUYANDSELL,50,1); //ClosedPlateHelm
+#additem(80,BUYANDSELL,75,1); //VikingHelm
+#additem(81,BUYANDSELL,75,1); //ChainMailCoif
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(83,BUYANDSELL,75,1); //ChainLegs
+#additem(84,BUYANDSELL,75,1); //ChainArms
+#additem(85,BUYANDSELL,50,1); //PlateArms
+#additem(87,BUYANDSELL,75,1); //ChainGloves
+#additem(293,BUY,60,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#endshop;
+
+#shop(211,1076,216,1082); // Andris SwordShop
+#additem(1,BUYANDSELL,75,1); //Katana
+#additem(28,BUYANDSELL,75,1); //LongSword
+#additem(29,BUYANDSELL,75,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(33,BUYANDSELL,90,1); //Stave
+#additem(34,BUYANDSELL,75,1); //Sickle
+#additem(35,BUYANDSELL,75,1); //Club
+#additem(36,BUYANDSELL,75,1); //Flail
+#additem(38,BUYANDSELL,50,1); //BattleAxe
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(40,BUYANDSELL,50,1); //Glaive
+#additem(41,BUYANDSELL,75,1); //Spear
+#additem(42,BUYANDSELL,75,1); //Warhammer
+#additem(43,BUYANDSELL,75,1); //Mace
+//#additem(166,BUY,25,1); //HolyDagger
+//#additem(169,BUY,25,1); //BloodDagger
+#endshop;
+
+#shop(152,1108,156,1130); // Andris Restaurant
+#additem(651,BUYANDSELL,80,1);//Andris Champagne
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(261,BUYANDSELL,60,1); //Steak
+#additem(262,BUYANDSELL,50,1); //RoastedStalk
+#additem(264,BUYANDSELL,50,1); //FishSteak
+#additem(267,BUYANDSELL,50,1); //DriedTrout
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,75,1); //MugofAle
+#additem(352,BUY,60,1); //RawSteak
+#additem(355,BUYANDSELL,60,1); //Apple
+#additem(356,BUYANDSELL,60,1); //Banana
+#additem(366,SELL,10,1); //NourishPotion
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#additem(260,BUY,60,1); //Trout
+#additem(261,BUY,60,1); //Steak
+#additem(265,BUYANDSELL,75,1); //EelPie
+#additem(266,BUYANDSELL,75,1); //LobsterPie
+#additem(268,BUYANDSELL,75,1); //ApplePie
+#additem(269,BUYANDSELL,75,1); //GingerBread
+#additem(270,BUYANDSELL,75,1); //OatMealCake
+#additem(271,BUYANDSELL,50,1); //LobsterSoup
+#additem(272,BUY,60,1); //Lobster
+#additem(348,BUY,60,1); //TurtleShell
+#additem(352,BUY,60,1); //RawSteak
+#additem(380,BUY,60,1); //GaperStalk
+#additem(382,SELL,25,1); //BoiledLobster
+#additem(384,BUYANDSELL,50,1); //BananaPie
+#endshop;
+
+#shop(153,1140,157,1143); // Andris Tinker
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(44,SELL,60,1); //MiningAxe
+#additem(45,SELL,60,1); //WoodworkingTools
+#additem(46,SELL,60,1); //TinkeringTools
+#additem(76,BUYANDSELL,60,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUYANDSELL,60,1); //Sextant
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUYANDSELL,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+//#additem(347,BUY,60,1); //Lock
+//#additem(354,BUY,60,1); //Trap
+//#additem(372,BUY,60,1); //Ingot
+#endshop;
+
+#shop(153,1148,157,1152); // Andris Gem
+#additem(44,SELL,100,1); //MiningAxe
+#additem(284,BUYANDSELL,60,1); //Diamond
+#additem(285,BUYANDSELL,60,1); //Ruby
+//#additem(286,BUY,60,1); //CrystalRing
+//#additem(286,BUY,50,1); //CrystalRing
+//#additem(287,BUY,60,1); //PlatinumRing
+//#additem(287,BUY,50,1); //PlatinumRing
+//#additem(288,BUY,60,1); //GoldRing
+//#additem(288,BUY,50,1); //GoldRing
+//#additem(289,BUY,60,1); //SilverRing
+#additem(349,BUYANDSELL,60,1); //SilverNecklace
+//#additem(386,BUY,60,1); //IceCrystal
+#additem(387,BUYANDSELL,60,1); //GreenCrystal
+#additem(388,BUYANDSELL,60,1); //RedCrystal
+#additem(389,BUYANDSELL,60,1); //BlueCrystal
+#additem(390,BUYANDSELL,60,1); //PurpleCrystal
+#additem(391,BUYANDSELL,60,1); //OrangeCrystal
+#additem(392,BUY,60,1); //YellowCrystal
+//#additem(409,BUY,60,1); //FireCrystal
+//#additem(416,BUY,60,1); //BlackCrystal
+#additem(537,BUY,60,1); // Infused Green Crystal
+#additem(538,BUY,60,1); // Infused Red Crystal
+#additem(539,BUY,60,1); // Infused Blue Crystal
+#additem(540,BUY,60,1); // Infused Yellow Crystal
+#additem(541,BUY,60,1); // Infused Orange Crystal
+#additem(542,BUY,60,1); // Infused Purple Crystal
+#additem(543,BUY,60,1); // Infused Black Crystal
+#additem(544,BUY,60,1); // Infused Pure Green Crystal
+#additem(545,BUY,60,1); // Infused Pure Red Crystal
+#additem(546,BUY,60,1); // Infused Pure Blue Crystal
+#additem(547,BUY,60,1); // Infused Pure Yellow Crystal
+#additem(548,BUY,60,1); // Infused Pure Orange Crystal
+#additem(549,BUY,60,1); // Infused Pure Purple Crystal
+#additem(550,BUY,60,1); // Infused Pure Black Crystal
+#additem(551,BUY,60,1); // Infused Pure Fire Crystal
+#additem(552,BUY,60,1); // Infused Pure ice Crystal
+#endshop;
+
+// SHOPS for Welif:
+*****************************************
+
+#shop(629,386,635,397); // Pub
+#additem(654,SELL,20,1);//red nates rum
+#additem(646,SELL,50,1);//red wine
+#additem(720,SELL,50,1);//white wine
+#additem(685,SELL,80,1);//mug of mead
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(260,BUY,60,1); //Trout
+#additem(261,BUYANDSELL,60,1); //Steak
+#additem(262,BUYANDSELL,60,1); //RoastedStalk
+#additem(264,BUYANDSELL,60,1); //FishSteak
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,100,1); //MugofAle
+#additem(352,BUY,60,1); //RawSteak
+#additem(355,BUYANDSELL,60,1); //Apple
+#additem(356,BUYANDSELL,60,1); //Banana
+#endshop;
+
+#shop(647,386,651,392); // Provision
+#additem(510,BUYANDSELL,100,1); //Store Tokens
+#additem(764,BUYANDSELL,50,1); //candles
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(35,BUYANDSELL,60,1); //Club
+#additem(39,BUYANDSELL,60,1); //Handaxe
+#additem(44,BUYANDSELL,60,1); //MiningAxe
+#additem(45,BUYANDSELL,60,1); //WoodworkingTools
+#additem(70,BUYANDSELL,60,1); //BlackBoots
+#additem(76,BUYANDSELL,60,1); //BlackSmithHammer
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUY,60,1); //Sextant
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(260,BUYANDSELL,60,1); //Trout
+#additem(264,BUY,60,1); //FishSteak
+#additem(273,BUYANDSELL,75,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrow
+#additem(282,BUYANDSELL,75,1); //LesserHealPotion
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+#additem(292,BUYANDSELL,60,1); //RollofCloth
+#additem(293,BUY,60,1); //LeatherHide
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(311,BUYANDSELL,75,1); //Fur
+#additem(342,BUYANDSELL,75,1); //LesserDetoxPotion
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#additem(355,BUYANDSELL,50,1); //Apple
+#additem(356,BUYANDSELL,50,1); //Banana
+#additem(371,BUY,25,1); //RatTail
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+//#additem(615,BUYANDSELL,90,1); //north stone
+//#additem(616,BUYANDSELL,90,1); //south stone
+//#additem(617,BUYANDSELL,90,1); //east stone
+//#additem(618,BUYANDSELL,90,1); //west stone
+#endshop;
+
+// SHOPS for Lerilin  gray&brown | amber&eels
+*************************************
+
+#shop(793,1629,797,1632); // Lerilin Tinker
+#additem(3,BUYANDSELL,60,1); //FishingPole
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(44,BUYANDSELL,60,1); //MiningAxe
+#additem(45,BUYANDSELL,60,1); //WoodworkingTools
+#additem(46,BUYANDSELL,60,1); //TinkeringTools
+#additem(76,BUYANDSELL,60,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(168,BUYANDSELL,60,1); //Sextant
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUYANDSELL,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+//#additem(347,BUY,60,1); //Lock
+//#additem(354,BUY,60,1); //Trap
+//#additem(372,BUY,60,1); //Ingot
+#endshop;
+
+#shop(788,1635,791,1643); // Lerilin Blacksmith
+#additem(29,BUYANDSELL,90,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(39,BUYANDSELL,90,1); //HandAxe
+#additem(44,SELL,90,1); //MiningAxe
+#additem(45,SELL,90,1); //WoodworkTools
+#additem(46,SELL,90,1); //TinkeringTools
+#additem(76,BUYANDSELL,90,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,90,1); //Shears
+//#additem(258,BUY,60,1); //Log
+//#additem(263,BUY,60,1); //Ferrite
+#additem(273,BUY,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(284,BUY,60,1); //Diamond
+#additem(285,BUY,60,1); //Ruby
+#additem(297,BUYANDSELL,60,1); //Amber
+#additem(301,BUYANDSELL,60,1); //Coal
+#additem(311,BUY,60,1); //Fur
+//#additem(372,BUY,60,1); //Ingot
+#additem(373,BUY,60,1); //Kindling
+//#additem(379,BUY,60,1); //DragonScale
+#endshop;
+
+#shop(771,1629,777,1636); // Lerilin Provision
+#additem(510,BUYANDSELL,100,1); //Store Tokens
+#additem(764,BUYANDSELL,50,1); //candles
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(3,BUYANDSELL,90,1); //FishingPole
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(35,BUYANDSELL,90,1); //Club
+#additem(39,BUYANDSELL,90,1); //Handaxe
+#additem(44,SELL,90,1); //MiningAxe
+#additem(45,SELL,90,1); //WoodworkingTools
+#additem(70,BUYANDSELL,60,1); //BlackBoots
+#additem(76,BUYANDSELL,90,1); //BlackSmithHammer
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(145,BUYANDSELL,90,1); //Shears
+#additem(168,BUY,60,1); //Sextant
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+//#additem(258,BUY,60,1); //Log
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(260,BUYANDSELL,60,1); //Trout
+//#additem(263,BUY,60,1); //Ferrite
+#additem(264,BUY,60,1); //FishSteak
+#additem(273,BUYANDSELL,75,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrow
+#additem(282,BUYANDSELL,75,1); //LesserHealPotion
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+#additem(292,BUYANDSELL,90,1); //RollofCloth
+#additem(293,BUY,60,1); //LeatherHide
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(311,BUYANDSELL,75,1); //Fur
+#additem(342,BUYANDSELL,75,1); //LesserDetoxPotion
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#additem(355,BUYANDSELL,50,1); //Apple
+#additem(356,BUYANDSELL,50,1); //Banana
+#additem(371,BUY,25,1); //RatTail
+//#additem(372,BUY,60,1); //Ingot
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#endshop;
+
+#shop(759,1626,763,1633); // Lerilin Magic
+#additem(2,BUYANDSELL,50,1); //GrayHat
+#additem(32,BUY,50,1); //RedHat
+#additem(49,BUY,50,1); //BlueHat
+#additem(50,BUYANDSELL,50,1); //BrownHat
+#additem(51,BUY,50,1); //PurpleHat
+#additem(55,BUY,50,1); //GreenHat
+#additem(56,BUY,50,1); //LtBlueHat
+#additem(65,BUY,50,1); //BlackHat
+#additem(93,BUY,50,1); //YellowHat
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); // DragonTooth
+#additem(294,BUYANDSELL,75,1); //Ginsing
+#additem(295,BUYANDSELL,75,1); //Lotus
+#additem(296,BUYANDSELL,75,1); //Mandrake
+#additem(297,BUYANDSELL,75,1); //Amber
+#additem(298,BUYANDSELL,75,1); //Garlic
+#additem(301,BUYANDSELL,75,1); //Coal
+#additem(302,BUYANDSELL,50,1); //Eels
+#additem(357,BUYANDSELL,75,1); //Orb
+#additem(376,BUY,60,1); //Stingers
+#additem(378,BUY,60,1); //Skull
+#additem(380,BUY,60,1); //GaperStalk
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+#additem(299,BUY,60,1); //ash
+#additem(536,BUY,80,1); //Etherite
+#endshop;
+
+#shop(757,1639,764,1643); // Lerilin Armory
+#additem(48,BUYANDSELL,50,1); //PlateBreast
+#additem(249,BUYANDSELL,80,1); //LeatherBreast
+#additem(250,BUYANDSELL,80,1); //LeatherLegs
+#additem(251,BUYANDSELL,80,1); //LeatherArms
+#additem(58,BUYANDSELL,75,1); //Chain Breast
+#additem(62,BUYANDSELL,50,1); //PlateLegs
+#additem(64,BUYANDSELL,75,1); //MetalShield
+#additem(74,BUYANDSELL,75,1); //OpenPlateHelm
+#additem(75,BUYANDSELL,50,1); //PlateGuantlets
+#additem(78,BUYANDSELL,50,1); //SlottedPlateHelm
+#additem(79,BUYANDSELL,50,1); //ClosedPlateHelm
+#additem(80,BUYANDSELL,75,1); //VikingHelm
+#additem(81,BUYANDSELL,75,1); //ChainMailCoif
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(83,BUYANDSELL,75,1); //ChainLegs
+#additem(84,BUYANDSELL,75,1); //ChainArms
+#additem(85,BUYANDSELL,50,1); //PlateArms
+#additem(87,BUYANDSELL,75,1); //ChainGloves
+#additem(293,BUY,60,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#endshop;
+
+#shop(745,1636,749,1643); // Lerilin Archery
+#additem(37,BUY,60,1); //ShortBow
+#additem(37,SELL,50,1); //ShortBow
+#additem(47,BUY,60,1); //LongBow
+#additem(47,SELL,50,1); //LongBow
+//#additem(258,BUY,60,1); //Log
+#additem(273,BUY,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrows
+#additem(279,SELL,75,1); //Arrows
+#additem(280,BUY,60,1); //Bolt
+// #additem(280,SELL,100,1); //Bolt
+#additem(290,BUYANDSELL,75,1); //Shaft
+#additem(291,BUY,60,1); //Feather
+#additem(291,SELL,75,1); //Feather
+#endshop;
+
+#shop(743,1650,748,1654); // Lerilin Sword
+#additem(1,BUYANDSELL,75,1); //Katana
+#additem(28,BUYANDSELL,75,1); //LongSword
+#additem(29,BUYANDSELL,75,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,60,1); //Dagger
+#additem(33,BUYANDSELL,90,1); //Stave
+#additem(34,BUYANDSELL,75,1); //Sickle
+#additem(35,BUYANDSELL,75,1); //Club
+#additem(36,BUYANDSELL,75,1); //Flail
+#additem(38,BUYANDSELL,50,1); //BattleAxe
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(40,BUYANDSELL,50,1); //Glaive
+#additem(41,BUYANDSELL,75,1); //Spear
+#additem(42,BUYANDSELL,75,1); //Warhammer
+#additem(43,BUYANDSELL,75,1); //Mace
+//#additem(166,BUY,25,1); //HolyDagger
+//#additem(169,BUY,25,1); //BloodDagger
+#endshop;
+
+#shop(757,1649,761,1654); // Lerilin Gem
+#additem(44,SELL,100,1); //MiningAxe
+#additem(284,BUYANDSELL,60,1); //Diamond
+#additem(285,BUYANDSELL,60,1); //Ruby
+//#additem(286,BUY,60,1); //CrystalRing
+//#additem(286,BUY,50,1); //CrystalRing
+//#additem(287,BUY,60,1); //PlatinumRing
+//#additem(287,BUY,50,1); //PlatinumRing
+//#additem(288,BUY,60,1); //GoldRing
+//#additem(288,BUY,50,1); //GoldRing
+//#additem(289,BUY,60,1); //SilverRing
+#additem(349,BUYANDSELL,60,1); //SilverNecklace
+//#additem(386,BUY,60,1); //IceCrystal
+#additem(387,BUYANDSELL,60,1); //GreenCrystal
+#additem(388,BUYANDSELL,60,1); //RedCrystal
+#additem(389,BUYANDSELL,60,1); //BlueCrystal
+#additem(390,BUYANDSELL,60,1); //PurpleCrystal
+#additem(391,BUYANDSELL,60,1); //OrangeCrystal
+#additem(392,BUY,60,1); //YellowCrystal
+//#additem(409,BUY,60,1); //FireCrystal
+//#additem(416,BUY,60,1); //BlackCrystal
+#additem(537,BUY,60,1); // Infused Green Crystal
+#additem(538,BUY,60,1); // Infused Red Crystal
+#additem(539,BUY,60,1); // Infused Blue Crystal
+#additem(540,BUY,60,1); // Infused Yellow Crystal
+#additem(541,BUY,60,1); // Infused Orange Crystal
+#additem(542,BUY,60,1); // Infused Purple Crystal
+#additem(543,BUY,60,1); // Infused Black Crystal
+#additem(544,BUY,60,1); // Infused Pure Green Crystal
+#additem(545,BUY,60,1); // Infused Pure Red Crystal
+#additem(546,BUY,60,1); // Infused Pure Blue Crystal
+#additem(547,BUY,60,1); // Infused Pure Yellow Crystal
+#additem(548,BUY,60,1); // Infused Pure Orange Crystal
+#additem(549,BUY,60,1); // Infused Pure Purple Crystal
+#additem(550,BUY,60,1); // Infused Pure Black Crystal
+#additem(551,BUY,60,1); // Infused Pure Fire Crystal
+#additem(552,BUY,60,1); // Infused Pure ice Crystal
+#endshop;
+
+
+#shop(770,1643,774,1648); // Lerilin Leaf
+#additem(274,BUYANDSELL,75,1); // BottleofPoison
+//#additem(275,BUY,60,1); // DragonTooth
+#additem(294,BUYANDSELL,50,1); // Ginsing
+#additem(295,BUYANDSELL,50,1); // LotusFlower
+#additem(296,BUYANDSELL,50,1); // MandrakeRoot
+#additem(297,BUYANDSELL,50,1); // Amber
+#additem(298,BUYANDSELL,50,1); // Garlic
+//#additem(299,BUY,60,1); // Ash
+//#additem(300,BUY,60,1); // PoisonGland
+#additem(301,BUYANDSELL,50,1); // Coal
+#additem(302,BUYANDSELL,50,1); // Eels
+//#additem(348,BUY,60,1); // TurtleShell
+//#additem(358,BUY,60,1); // RedRose
+//#additem(359,BUY,60,1); // YellowRose
+//#additem(360,BUY,60,1); // BlackRose
+//#additem(376,BUY,60,1); // ScorpionStinger
+//#additem(378,BUY,60,1); // Skull
+//#additem(379,BUY,60,1); // DragonScale
+//#additem(380,BUY,60,1); // GaperStalk
+#endshop;
+
+#shop(729,1653,735,1657); //Lerilin  Speciality Food
+// #additem(683,SELL,60,1);//mushroom pizza
+#additem(708,BUYANDSELL,80,1);//Zombie brain stew
+#additem(673,BUYANDSELL,60,1);//sheeps milk
+#additem(714,BUY,80,1);//tuna
+#additem(715,BUY,80,1);//sea bass
+#additem(646,BUYANDSELL,60,1);//red wine
+#additem(672,BUYANDSELL,60,1);//garlic bread
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(260,BUY,60,1); //Trout
+#additem(261,BUY,60,1); //Steak
+#additem(262,BUY,60,1); //RoastedStalk
+#additem(265,BUYANDSELL,75,1); //EelPie
+#additem(266,BUYANDSELL,75,1); //LobsterPie
+#additem(268,BUYANDSELL,75,1); //ApplePie
+#additem(269,BUYANDSELL,75,1); //GingerBread
+#additem(270,BUYANDSELL,75,1); //OatMealCake
+#additem(271,BUYANDSELL,50,1); //LobsterSoup
+#additem(272,BUY,60,1); //Lobster
+//#additem(348,BUY,60,1); //TurtleShell
+#additem(352,BUY,60,1); //RawSteak
+#additem(355,BUY,60,1); //Apple
+#additem(356,BUY,60,1); //Banana
+#additem(380,BUY,60,1); //GaperStalk
+#additem(382,SELL,25,1); //BoiledLobster
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#additem(384,BUYANDSELL,50,1); //BananaPie
+#endshop;
+
+#shop(781,1645,784,1652); // Lerilin tavern
+#additem(646,SELL,80,1);//red wine
+#additem(720,SELL,80,1);//white wine
+#additem(685,SELL,80,1);//mug of mead
+#additem(653,SELL,80,1);//Lerilin Creme Ale
+//#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(261,BUYANDSELL,60,1); //Steak
+#additem(262,BUYANDSELL,50,1); //RoastedStalk
+#additem(264,BUYANDSELL,50,1); //FishSteak
+#additem(267,BUYANDSELL,50,1); //DriedTrout
+#additem(272,BUY,60,1); //Lobster
+//#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,100,1); //MugofAle
+#additem(352,BUY,60,1); //RawSteak
+//#additem(355,BUYANDSELL,60,1); //Apple
+//#additem(356,BUYANDSELL,60,1); //Banana
+#additem(366,SELL,10,1); //NourishPotion
+//#additem(383,BUYANDSELL,60,1); //BagofFlour
+#endshop;
+
+
+#shop(723,1637,727,1643); // Lerilin Potion
+#additem(257,BUYANDSELL,90,1); //EmptyBottle
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); //DragonTooth
+#additem(282,BUYANDSELL,60,1); //LesserHealPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(295,BUYANDSELL,90,1); //LotusFlower
+#additem(296,BUYANDSELL,90,1); //Mandrake
+#additem(297,BUYANDSELL,90,1); //Amber
+#additem(298,BUYANDSELL,90,1); //Garlic
+#additem(301,BUYANDSELL,90,1); //Coal
+#additem(302,BUYANDSELL,75,1); //Eels
+//#additem(299,BUY,60,1); //Ash
+//#additem(300,BUY,60,1); //PoisonGland
+#additem(342,BUYANDSELL,60,1); //LesserDetox
+#additem(343,BUYANDSELL,75,1); //StrengthPotion
+#additem(344,BUYANDSELL,75,1); //AgilityPotion
+#additem(345,BUYANDSELL,75,1); //ElevateMindPotion
+#additem(346,BUYANDSELL,75,1); //NightVisionPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+#additem(361,BUYANDSELL,50,1); //GreaterHealPotion
+#additem(363,BUYANDSELL,50,1); //GreaterDetoxPotion
+//#additem(362,BUY,60,1); //FullHealPotion
+//#additem(364,BUY,60,1); //FullDetoxPotion
+#additem(365,BUY,60,1); //InvisibilityPotion
+#additem(366,BUYANDSELL,75,1); //NourishPotion
+//#additem(380,BUY,60,1); //GaperStalk
+//#additem(303,BUY,50,1); //LtBlueDye
+//#additem(304,BUY,50,1); //RedDye
+#additem(671,BUYANDSELL,50,1); //GrayDye
+//#additem(305,BUY,50,1); //BlueDye
+#additem(306,BUYANDSELL,50,1); //BrownDye
+//#additem(307,BUY,50,1); //BlackDye
+//#additem(308,BUY,50,1); //GreenDye
+//#additem(309,BUY,50,1); //PurpleDye
+//#additem(310,BUY,50,1); //YellowDye
+#additem(524,BUY,75,1); //Opportunity potion
+#endshop;
+
+#shop(792,1621,797,1625); // Lerilin Tailor
+#additem(4,BUYANDSELL,50,1); //GreyShirt
+#additem(6,BUY,50,1); //RedShirt
+#additem(7,BUY,50,1); //BlueShirt
+#additem(8,BUYANDSELL,50,1); //BrownShirt
+#additem(9,BUY,50,1); //BlackShirt
+#additem(11,BUY,50,1); //PurpleShirt
+#additem(12,BUYANDSELL,50,1); //GreyPants
+#additem(14,BUY,50,1); //RedPants
+#additem(15,BUY,50,1); //BluePants
+#additem(16,BUYANDSELL,50,1); //BrownPants
+#additem(17,BUY,50,1); //BlackPants
+#additem(19,BUY,50,1); //PurplePants
+#additem(22,BUY,50,1); //RedRobe
+#additem(23,BUY,50,1); //BlueRobe
+#additem(24,BUYANDSELL,50,1); //BrownRobe
+#additem(25,BUY,50,1); //BlackRobe
+#additem(27,BUY,50,1); //PurpleRobe
+#additem(59,BUY,50,1); //YellowShirt
+#additem(60,BUY,50,1); //YellowRobe
+#additem(61,BUY,50,1); //YellowPants
+#additem(67,BUY,50,1); //RedBoots
+#additem(68,BUY,50,1); //BlueBoots
+#additem(69,BUYANDSELL,95,1); //BrownBoots
+#additem(70,BUY,95,1); //BlackBoots
+#additem(72,BUY,50,1); //PurpleBoots
+#additem(73,BUY,50,1); //YellowBoots
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(198,BUYANDSELL,50,1); //GreyJhat
+#additem(200,BUY,50,1); //RedJhat
+#additem(201,BUY,50,1); //BlueJhat
+#additem(202,BUYANDSELL,50,1); //BrownJhat
+#additem(203,BUY,50,1); //BlackJhat
+#additem(205,BUY,50,1); //PurpleJhat
+#additem(206,BUY,50,1); //YellowJhat
+#additem(292,BUYANDSELL,60,1); //RollofCloth
+#additem(293,BUYANDSELL,50,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#endshop;
+
+#shop(793,1610,799,1616); // Lerilin Eel Shop
+#additem(264,BUYANDSELL,75,1); //FishSteak
+#additem(267,BUYANDSELL,75,1); //DriedTrout
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,75,1); //MugofAle
+#additem(260,BUY,60,1); //Trout
+#additem(265,BUYANDSELL,75,1); //EelPie
+#additem(266,BUYANDSELL,75,1); //LobsterPie
+#additem(271,BUYANDSELL,50,1); //LobsterSoup
+#additem(348,BUYANDSELL,60,1); //TurtleShell
+#additem(382,SELL,25,1); //BoiledLobster
+#additem(384,BUYANDSELL,75,1); //BananaPie
+#endshop;
+
+// SHOPS for Marali green&purple | ginseng
+
+#shop(1611,1564,1614,1570); // Marali Magic
+#additem(2,BUY,50,1); //GrayHat
+#additem(32,BUY,50,1); //RedHat
+#additem(49,BUY,50,1); //BlueHat
+#additem(50,BUY,50,1); //BrownHat
+#additem(51,BUYANDSELL,50,1); //PurpleHat
+#additem(55,BUYANDSELL,50,1); //GreenHat
+#additem(56,BUY,50,1); //LtBlueHat
+#additem(65,BUY,50,1); //BlackHat
+#additem(93,BUYANDSELL,50,1); //YellowHat
+#additem(274,BUYANDSELL,100,1); //BottlePoison
+//#additem(275,BUY,100,1); //DragonTooth
+#additem(294,BUYANDSELL,75,1); //Ginsing
+#additem(295,BUYANDSELL,75,1); //Lotus
+#additem(296,BUYANDSELL,75,1); //Mandrake
+#additem(297,BUYANDSELL,75,1); //Amber
+#additem(298,BUYANDSELL,75,1); //Garlic
+#additem(301,BUYANDSELL,75,1); //Coal
+#additem(302,BUYANDSELL,50,1); //Eels
+#additem(357,BUYANDSELL,50,1); //Orb
+//#additem(376,BUY,100,1); //Stingers
+//#additem(378,BUY,100,1); //Skull
+#additem(380,BUY,100,1); //GaperStalk
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+//#additem(358,BUY,100,1); //RedRose
+//#additem(359,BUY,100,1); //YellowRose
+//#additem(360,BUY,100,1); //BlackRose
+//#additem(299,BUY,100,1); //ash
+#additem(536,BUY,80,1); //Etherite
+#endshop;
+
+#shop(1620,1564,1623,1568); // Marali Archery
+#additem(37,BUY,100,1); //ShortBow
+#additem(37,SELL,90,1); //ShortBow
+#additem(47,BUY,100,1); //LongBow
+#additem(47,SELL,90,1); //LongBow
+//#additem(258,BUY,100,1); //Log
+#additem(273,BUY,100,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,100,1); //Arrows
+#additem(279,SELL,75,1); //Arrows
+#additem(280,BUY,100,1); //Bolt
+// #additem(280,SELL,100,1); //Bolt
+#additem(290,BUYANDSELL,75,1); //Shaft
+#additem(291,BUY,100,1); //Feather
+#additem(291,SELL,75,1); //Feather
+#endshop;
+
+
+#shop(1636,1564,1639,1570); //Marali Potion
+#additem(257,BUYANDSELL,100,1); //EmptyBottle
+#additem(274,BUYANDSELL,80,1); //BottlePoison
+//#additem(275,BUY,100,1); //DragonTooth
+#additem(282,BUYANDSELL,95,1); //LesserHealPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(295,BUYANDSELL,90,1); //LotusFlower
+#additem(296,BUYANDSELL,90,1); //Mandrake
+#additem(297,BUYANDSELL,90,1); //Amber
+#additem(298,BUYANDSELL,90,1); //Garlic
+#additem(301,BUYANDSELL,90,1); //Coal
+#additem(302,BUYANDSELL,75,1); //Eels
+//#additem(299,BUY,100,1); //Ash
+//#additem(300,BUY,100,1); //PoisonGland
+#additem(342,BUYANDSELL,95,1); //LesserDetox
+#additem(343,BUYANDSELL,75,1); //StrengthPotion
+#additem(344,BUYANDSELL,75,1); //AgilityPotion
+#additem(345,BUYANDSELL,75,1); //ElevateMindPotion
+#additem(346,BUYANDSELL,75,1); //NightVisionPotion
+//#additem(358,BUY,100,1); //RedRose
+//#additem(359,BUY,100,1); //YellowRose
+//#additem(360,BUY,100,1); //BlackRose
+#additem(361,BUYANDSELL,75,1); //GreaterHealPotion
+#additem(363,BUYANDSELL,75,1); //GreaterDetoxPotion
+//#additem(362,BUY,100,1); //FullHealPotion
+//#additem(364,BUY,100,1); //FullDetoxPotion
+#additem(365,BUY,100,1); //InvisibilityPotion
+#additem(366,BUYANDSELL,75,1); //NourishPotion
+#additem(380,BUY,100,1); //GaperStalk
+#additem(303,BUY,50,1); //LtBlueDye
+#additem(304,BUY,50,1); //RedDye
+#additem(305,BUY,50,1); //BlueDye
+#additem(306,BUY,50,1); //BrownDye
+#additem(307,BUY,50,1); //BlackDye
+#additem(308,BUYANDSELL,80,1); //GreenDye
+#additem(309,BUYANDSELL,80,1); //PurpleDye
+#additem(310,BUYANDSELL,80,1); //YellowDye
+#additem(524,BUY,75,1); //Opportunity potion
+#endshop;
+
+#shop(1644,1562,1646,1567); //Marali Leaf
+#additem(274,BUYANDSELL,75,1); // BottleofPoison
+//#additem(275,BUY,100,1); // DragonTooth
+#additem(294,BUYANDSELL,50,1); // Ginsing
+#additem(295,BUYANDSELL,50,1); // LotusFlower
+#additem(296,BUYANDSELL,50,1); // MandrakeRoot
+#additem(297,BUYANDSELL,50,1); // Amber
+#additem(298,BUYANDSELL,50,1); // Garlic
+//#additem(299,BUY,100,1); // Ash
+//#additem(300,BUY,100,1); // PoisonGland
+#additem(301,BUYANDSELL,50,1); // Coal
+#additem(302,BUYANDSELL,50,1); // Eels
+//#additem(348,BUY,100,1); // TurtleShell
+//#additem(358,BUY,100,1); // RedRose
+//#additem(359,BUY,100,1); // YellowRose
+//#additem(360,BUY,100,1); // BlackRose
+//#additem(376,BUY,100,1); // ScorpionStinger
+//#additem(378,BUY,100,1); // Skull
+//#additem(379,BUY,100,1); // DragonScale
+#additem(380,BUY,100,1); // GaperStalk
+#endshop;
+
+#shop(1644,1572,1646,1578); // Marali Tailor GreenPurpleYellow
+#additem(10,BUYANDSELL,50,1); //GreenShirt
+#additem(11,BUYANDSELL,50,1); //PurpleShirt
+#additem(18,BUYANDSELL,50,1); //GreenPants
+#additem(19,BUYANDSELL,50,1); //PurplePants
+#additem(26,BUYANDSELL,50,1); //GreenRobe
+#additem(27,BUYANDSELL,50,1); //PurpleRobe
+#additem(59,BUYANDSELL,50,1); //YellowShirt
+#additem(60,BUYANDSELL,50,1); //YellowRobe
+#additem(61,BUYANDSELL,50,1); //YellowPants
+#additem(71,BUYANDSELL,50,1); //GreenBoots
+#additem(72,BUYANDSELL,50,1); //PurpleBoots
+#additem(73,BUYANDSELL,50,1); //YellowBoots
+#additem(145,BUYANDSELL,100,1); //Shears
+#additem(259,BUYANDSELL,100,1); //Bandage
+#additem(204,BUYANDSELL,50,1); //GreenJhat
+#additem(205,BUYANDSELL,50,1); //PurpleJhat
+#additem(206,BUYANDSELL,50,1); //YellowJhat
+#additem(292,BUYANDSELL,100,1); //RollofCloth
+#additem(293,BUYANDSELL,50,1); //LeatherHide
+//#additem(309,BUYANDSELL,50,1); //PurpleDye
+//#additem(310,BUYANDSELL,50,1); //YellowDye
+#additem(311,BUY,100,1); //Fur
+#endshop;
+
+#shop(1644,1583,1646,1590); //Marali Sword
+#additem(1,BUYANDSELL,75,1); //Katana
+#additem(28,BUYANDSELL,75,1); //LongSword
+#additem(29,BUYANDSELL,75,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,100,1); //Dagger
+#additem(33,BUYANDSELL,90,1); //Stave
+#additem(34,BUYANDSELL,75,1); //Sickle
+#additem(35,BUYANDSELL,75,1); //Club
+#additem(36,BUYANDSELL,75,1); //Flail
+#additem(38,BUYANDSELL,50,1); //BattleAxe
+#additem(39,BUYANDSELL,100,1); //HandAxe
+#additem(40,BUYANDSELL,50,1); //Glaive
+#additem(41,BUYANDSELL,75,1); //Spear
+#additem(42,BUYANDSELL,75,1); //Warhammer
+#additem(43,BUYANDSELL,75,1); //Mace
+#additem(98,BUY,75,1); //PoisonKatana
+#additem(103,BUY,75,1); //PoisonLongSword
+#additem(108,BUY,66,1); //PoisonBroadSword
+#additem(113,BUY,66,1); //PoisonScimitar
+#additem(118,BUY,66,1); //PoisonDagger
+#additem(126,BUY,66,1); //PoisonSickel
+#additem(140,BUY,66,1); //PoisonBattleAxe
+#additem(146,BUY,66,1); //PoisonHandAxe
+#additem(151,BUY,66,1); //PoisonGlaive
+#additem(156,BUY,66,1); //PoisonSpeark
+//#additem(166,BUY,25,1); //HolyDagger
+//#additem(169,BUY,25,1); //BloodDagger
+#endshop;
+
+#shop(1620,1579,1623,1584); // Pub
+#additem(650,SELL,80,1);//marali whiskey
+#additem(646,SELL,80,1);//red wine
+#additem(720,SELL,80,1);//white wine
+#additem(685,SELL,80,1);//mug of mead
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(260,BUY,60,1); //Trout
+#additem(261,BUYANDSELL,60,1); //Steak
+#additem(262,BUYANDSELL,60,1); //RoastedStalk
+#additem(264,BUYANDSELL,60,1); //FishSteak
+#additem(272,BUY,60,1); //Lobster
+#additem(302,BUYANDSELL,60,1); //Eels
+#additem(351,BUYANDSELL,100,1); //MugofAle
+#additem(352,BUY,60,1); //RawSteak
+#additem(355,BUYANDSELL,60,1); //Apple
+#additem(356,BUYANDSELL,60,1); //Banana
+#endshop;
+
+
+#shop(1633,1575,1638,1579); //Marali Tinker
+#additem(3,BUYANDSELL,100,1); //FishingPole
+#additem(31,BUYANDSELL,100,1); //Dagger
+#additem(39,BUYANDSELL,100,1); //HandAxe
+#additem(44,SELL,100,1); //MiningAxe
+#additem(45,SELL,100,1); //WoodworkingTools
+#additem(46,SELL,100,1); //TinkeringTools
+#additem(76,BUYANDSELL,100,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,100,1); //Shears
+#additem(168,BUYANDSELL,90,1); //Sextant
+//#additem(263,BUY,100,1); //Ferrite
+#additem(273,BUYANDSELL,100,1); //Nails
+#additem(278,BUY,0,1); //Board
+//#additem(341,BUY,100,1); //Raft
+//#additem(347,BUY,100,1); //Lock
+//#additem(354,BUY,100,1); //Trap
+//#additem(372,BUY,100,1); //Ingot
+#endshop;
+
+#shop(1635,1596,1638,1600); // Marali Gem
+#additem(44,SELL,100,1); //MiningAxe
+#additem(284,BUYANDSELL,100,1); //Diamond
+#additem(285,BUYANDSELL,100,1); //Ruby
+//#additem(286,BUY,100,1); //CrystalRing
+//#additem(287,BUY,50,1); //PlatinumRing
+//#additem(288,BUY,50,1); //GoldRing
+//#additem(289,BUY,100,1); //SilverRing
+#additem(349,BUYANDSELL,100,1); //SilverNecklace
+//#additem(386,BUY,100,1); //IceCrystal
+#additem(387,BUYANDSELL,100,1); //GreenCrystal
+#additem(388,BUYANDSELL,100,1); //RedCrystal
+#additem(389,BUYANDSELL,100,1); //BlueCrystal
+#additem(390,BUYANDSELL,100,1); //PurpleCrystal
+#additem(391,BUYANDSELL,100,1); //OrangeCrystal
+#additem(392,BUY,100,1); //YellowCrystal
+//#additem(409,BUY,100,1); //FireCrystal
+//#additem(416,BUY,100,1); //BlackCrystal
+#additem(537,BUY,60,1); // Infused Green Crystal
+#additem(538,BUY,60,1); // Infused Red Crystal
+#additem(539,BUY,60,1); // Infused Blue Crystal
+#additem(540,BUY,60,1); // Infused Yellow Crystal
+#additem(541,BUY,60,1); // Infused Orange Crystal
+#additem(542,BUY,60,1); // Infused Purple Crystal
+#additem(543,BUY,60,1); // Infused Black Crystal
+#additem(544,BUY,60,1); // Infused Pure Green Crystal
+#additem(545,BUY,60,1); // Infused Pure Red Crystal
+#additem(546,BUY,60,1); // Infused Pure Blue Crystal
+#additem(547,BUY,60,1); // Infused Pure Yellow Crystal
+#additem(548,BUY,60,1); // Infused Pure Orange Crystal
+#additem(549,BUY,60,1); // Infused Pure Purple Crystal
+#additem(550,BUY,60,1); // Infused Pure Black Crystal
+#additem(551,BUY,60,1); // Infused Pure Fire Crystal
+#additem(552,BUY,60,1); // Infused Pure ice Crystal
+#endshop;
+
+
+#shop(1620,1592,1625,1599); // Marali Restaurant
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(650,SELL,20,1);//marali whiskey
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(256,BUYANDSELL,100,1); //LoafofBread
+#additem(261,BUYANDSELL,100,1); //Steak
+#additem(262,BUYANDSELL,50,1); //RoastedStalk
+#additem(264,BUYANDSELL,50,1); //FishSteak
+#additem(267,BUYANDSELL,50,1); //DriedTrout
+#additem(272,BUY,100,1); //Lobster
+#additem(302,BUYANDSELL,100,1); //Eels
+#additem(351,BUYANDSELL,75,1); //MugofAle
+#additem(352,BUY,100,1); //RawSteak
+#additem(355,BUYANDSELL,100,1); //Apple
+#additem(356,BUYANDSELL,100,1); //Banana
+#additem(366,SELL,10,1); //NourishPotion
+#additem(383,BUYANDSELL,100,1); //BagofFlour
+#endshop;
+
+#shop(1611,1575,1614,1579); // Marali Restaurant 2
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(268,BUYANDSELL,80,1); // apple pie
+#additem(384,BUYANDSELL,80,1); // banana pie
+#additem(262,BUYANDSELL,80,1); // RoastedStalk
+#additem(270,BUYANDSELL,80,1); // oatmeal cake
+#additem(355,BUYANDSELL,100,1); //Apple
+#additem(356,BUYANDSELL,100,1); //Banana
+#endshop;
+
+#shop(1610,1595,1615,1601); // Provision
+#additem(510,BUYANDSELL,100,1); //Store Tokens
+#additem(764,BUYANDSELL,50,1); //candles
+#additem(678,BUYANDSELL,80,1); //bottle of water
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,1);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(3,BUYANDSELL,90,1); //FishingPole
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(35,BUYANDSELL,90,1); //Club
+#additem(39,BUYANDSELL,90,1); //Handaxe
+#additem(44,SELL,90,1); //MiningAxe
+#additem(45,SELL,90,1); //WoodworkingTools
+#additem(70,BUYANDSELL,60,1); //BlackBoots
+#additem(76,BUYANDSELL,90,1); //BlackSmithHammer
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(145,BUYANDSELL,90,1); //Shears
+#additem(168,BUY,60,1); //Sextant
+#additem(256,BUYANDSELL,60,1); //LoafofBread
+#additem(257,BUYANDSELL,60,1); //EmptyBottle
+//#additem(258,BUY,60,1); //Log
+#additem(259,BUYANDSELL,60,1); //Bandage
+#additem(260,BUYANDSELL,60,1); //Trout
+//#additem(263,BUY,60,1); //Ferrite
+#additem(264,BUY,60,1); //FishSteak
+#additem(273,BUYANDSELL,75,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrow
+#additem(282,BUYANDSELL,75,1); //LesserHealPotion
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUYANDSELL,60,1); //Feather
+#additem(292,BUYANDSELL,90,1); //RollofCloth
+#additem(293,BUY,60,1); //LeatherHide
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(311,BUYANDSELL,75,1); //Fur
+#additem(342,BUYANDSELL,75,1); //LesserDetoxPotion
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#additem(355,BUYANDSELL,50,1); //Apple
+#additem(356,BUYANDSELL,50,1); //Banana
+#additem(371,BUY,25,1); //RatTail
+//#additem(372,BUY,60,1); //Ingot
+#additem(383,BUYANDSELL,60,1); //BagofFlour
+#endshop;
+
+#shop(1611,1586,1614,1590); // Marali Blacksmith
+#additem(29,BUYANDSELL,90,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(39,BUYANDSELL,90,1); //HandAxe
+#additem(44,SELL,90,1); //MiningAxe
+#additem(45,SELL,90,1); //WoodworkTools
+#additem(46,SELL,90,1); //TinkeringTools
+#additem(76,BUYANDSELL,90,1); //BlacksmithHammer
+#additem(145,BUYANDSELL,90,1); //Shears
+//#additem(258,BUY,100,1); //Log
+//#additem(263,BUY,100,1); //Ferrite
+#additem(273,BUY,100,1); //Nails
+//#additem(278,BUY,0,1); //Board
+#additem(284,BUY,100,1); //Diamond
+#additem(285,BUY,100,1); //Ruby
+#additem(297,BUYANDSELL,100,1); //Amber
+#additem(301,BUYANDSELL,100,1); //Coal
+//#additem(311,BUY,100,1); //Fur
+//#additem(372,BUY,100,1); //Ingot
+#additem(373,BUY,100,1); //Kindling
+//#additem(379,BUY,100,1); //DragonScale
+#endshop;
+
+
+#shop(1627,1563,1632,1570); // Armory
+#additem(48,BUYANDSELL,50,1); //PlateBreast
+#additem(249,BUYANDSELL,80,1); //LeatherBreast
+#additem(250,BUYANDSELL,80,1); //LeatherLegs
+#additem(251,BUYANDSELL,80,1); //LeatherArms
+#additem(58,BUYANDSELL,75,1); //Chain Breast
+#additem(62,BUYANDSELL,50,1); //PlateLegs
+#additem(64,BUYANDSELL,75,1); //MetalShield
+#additem(74,BUYANDSELL,75,1); //OpenPlateHelm
+#additem(75,BUYANDSELL,50,1); //PlateGuantlets
+#additem(78,BUYANDSELL,50,1); //SlottedPlateHelm
+#additem(79,BUYANDSELL,50,1); //ClosedPlateHelm
+#additem(80,BUYANDSELL,75,1); //VikingHelm
+#additem(81,BUYANDSELL,75,1); //ChainMailCoif
+#additem(82,BUYANDSELL,60,1); //WoodenShield
+#additem(83,BUYANDSELL,75,1); //ChainLegs
+#additem(84,BUYANDSELL,75,1); //ChainArms
+#additem(85,BUYANDSELL,50,1); //PlateArms
+#additem(87,BUYANDSELL,75,1); //ChainGloves
+#additem(293,BUY,60,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#additem(348,BUY,60,1); //TurtleShell
+#additem(350,BUYANDSELL,60,1); //LeatherBelt
+#endshop;
+
+// Duldrus North
+
+#shop(1651,410,1657,412); // DN ArcheryShop
+#additem(37,BUY,60,1); //ShortBow
+#additem(37,SELL,50,1); //ShortBow
+#additem(47,BUY,60,1); //LongBow
+#additem(47,SELL,50,1); //LongBow
+//#additem(258,BUY,60,1); //Log
+#additem(273,BUY,60,1); //Nails
+#additem(278,BUY,0,1); //Board
+#additem(279,BUY,60,1); //Arrows
+#additem(279,SELL,100,1); //Arrows
+#additem(280,BUY,60,1); //Bolt
+// #additem(280,SELL,100,1); //Bolt
+#additem(290,BUYANDSELL,60,1); //Shaft
+#additem(291,BUY,60,1); //Feather
+#additem(291,SELL,100,1); //Feather
+#endshop;
+
+#shop(1663,421,1670,423); //  DN Tailor
+#additem(4,BUYANDSELL,50,1); //GreyShirt
+#additem(5,BUY,50,1); //LtBlueShirt
+#additem(8,BUY,50,1); //BrownShirt
+#additem(7,BUY,50,1); //BlueShirt
+#additem(10,BUY,50,1); //GreenShirt
+#additem(11,BUY,50,1); //PurpleShirt
+#additem(12,BUY,50,1); //GreyPants
+#additem(13,BUY,50,1); //LtBluePants
+#additem(16,BUY,50,1); //BrownPants
+#additem(17,BUYANDSELL,5,1); //BlackPants
+#additem(18,BUY,50,1); //GreenPants
+#additem(19,BUY,50,1); //PurplePants
+#additem(21,BUY,50,1); //LtBlueRobe
+#additem(23,BUY,50,1); //BlueRobe
+#additem(25,BUY,2,1); //BlackRobe
+#additem(26,BUY,50,1); //GreenRobe
+#additem(27,BUY,50,1); //PurpleRobe
+#additem(59,BUY,50,1); //YellowShirt
+#additem(60,BUY,50,1); //YellowRobe
+#additem(61,BUY,50,1); //YellowPants
+#additem(66,BUY,50,1); //LtBlueBoots
+#additem(68,BUY,50,1); //BlueBoots
+#additem(70,BUY,50,1); //BlackBoots
+#additem(71,BUY,50,1); //GreenBoots
+#additem(72,BUY,50,1); //PurpleBoots
+#additem(73,BUY,50,1); //YellowBoots
+#additem(145,BUYANDSELL,90,1); //Shears
+#additem(259,BUYANDSELL,80,1); //Bandage
+#additem(198,BUY,50,1); //GreyJhat
+#additem(199,BUY,50,1); //LtBlueJhat
+#additem(201,BUY,50,1); //BlueJhat
+#additem(203,BUYANDSELL,10,1); //BlackJhat
+#additem(204,BUY,50,1); //GreenJhat
+#additem(205,BUY,50,1); //PurpleJhat
+#additem(206,BUY,50,1); //YellowJhat
+#additem(292,BUYANDSELL,70,1); //RollofCloth
+#additem(293,BUYANDSELL,50,1); //LeatherHide
+#additem(311,BUY,60,1); //Fur
+#endshop;
+
+
+#shop(1651,406,1657,408); //  DN Potion
+#additem(257,BUYANDSELL,90,1); //EmptyBottle
+#additem(274,BUYANDSELL,60,1); //BottlePoison
+//#additem(275,BUY,60,1); //DragonTooth
+#additem(282,BUYANDSELL,60,1); //LesserHealPotion
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(294,BUYANDSELL,90,1); //Ginsing
+#additem(295,BUYANDSELL,30,1); //LotusFlower
+#additem(296,BUYANDSELL,40,1); //Mandrake
+#additem(297,BUYANDSELL,80,1); //Amber
+#additem(298,BUYANDSELL,30,1); //Garlic
+#additem(301,BUYANDSELL,90,1); //Coal
+#additem(302,BUYANDSELL,75,1); //Eels
+//#additem(299,BUY,60,1); //Ash
+//#additem(300,BUY,60,1); //PoisonGland
+#additem(342,BUYANDSELL,60,1); //LesserDetox
+#additem(343,BUYANDSELL,75,1); //StrengthPotion
+#additem(344,BUYANDSELL,75,1); //AgilityPotion
+#additem(345,BUYANDSELL,75,1); //ElevateMindPotion
+#additem(346,BUYANDSELL,75,1); //NightVisionPotion
+//#additem(358,BUY,60,1); //RedRose
+//#additem(359,BUY,60,1); //YellowRose
+//#additem(360,BUY,60,1); //BlackRose
+#additem(361,BUYANDSELL,50,1); //GreaterHealPotion
+#additem(363,BUYANDSELL,50,1); //GreaterDetoxPotion
+//#additem(362,BUY,60,1); //FullHealPotion
+//#additem(364,BUY,60,1); //FullDetoxPotion
+#additem(365,BUY,60,1); //InvisibilityPotion
+#additem(366,BUYANDSELL,75,1); //NourishPotion
+#additem(380,BUY,60,1); //GaperStalk
+#additem(303,BUY,50,1); //LtBlueDye
+#additem(304,BUY,50,1); //RedDye
+#additem(671,BUYANDSELL,50,1); //GrayDye
+#additem(305,BUY,50,1); //BlueDye
+#additem(306,BUY,50,1); //BrownDye
+#additem(307,BUY,50,1); //BlackDye
+#additem(308,BUY,50,1); //GreenDye
+#additem(309,BUY,50,1); //PurpleDye
+#additem(310,BUY,50,1); //YellowDye
+#additem(524,BUY,75,1); //Opportunity potion
+#endshop;
+
+#shop(1663,408,1669,413); // DN SwordShop
+#additem(1,BUYANDSELL,85,1); //Katana
+#additem(28,BUYANDSELL,85,1); //LongSword
+#additem(29,BUYANDSELL,85,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(33,BUYANDSELL,90,1); //Stave
+#additem(34,BUYANDSELL,75,1); //Sickle
+#additem(35,BUYANDSELL,75,1); //Club
+#additem(36,BUYANDSELL,75,1); //Flail
+#additem(38,BUYANDSELL,80,1); //BattleAxe
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(40,BUYANDSELL,80,1); //Glaive
+#additem(41,BUYANDSELL,75,1); //Spear
+#additem(42,BUYANDSELL,75,1); //Warhammer
+#additem(43,BUYANDSELL,75,1); //Mace
+//#additem(166,BUY,25,1); //HolyDagger
+//#additem(169,BUY,25,1); //BloodDagger
+#endshop;
+
+//Port Gast
+
+//  #additem(item number, buy and/or sell, percentage appears in rotation,multiplication);
+//  #shop (coords);
+
+#shop(1663,408,1669,413); // DN SwordShop
+#additem(1,BUYANDSELL,85,1); //Katana
+#additem(28,BUYANDSELL,85,1); //LongSword
+#additem(29,BUYANDSELL,85,1); //BroadSword
+#additem(30,BUYANDSELL,90,1); //Scimitar
+#additem(31,BUYANDSELL,90,1); //Dagger
+#additem(33,BUYANDSELL,90,1); //Stave
+#additem(34,BUYANDSELL,75,1); //Sickle
+#additem(35,BUYANDSELL,75,1); //Club
+#additem(36,BUYANDSELL,75,1); //Flail
+#additem(38,BUYANDSELL,80,1); //BattleAxe
+#additem(39,BUYANDSELL,60,1); //HandAxe
+#additem(40,BUYANDSELL,80,1); //Glaive
+#additem(41,BUYANDSELL,75,1); //Spear
+#additem(42,BUYANDSELL,75,1); //Warhammer
+#additem(43,SELL,75,1); //Mace *I made sell only for an example
+//#additem(166,BUY,25,1); //HolyDagger
+//#additem(169,BUY,25,1); //BloodDagger
+#endshop;
+
+#shop(575,1032,580,1039); // Gast Blacksmith
+#additem(39,BUYANDSELL,50,1); //Hand Axe
+#additem(44,BUYANDSELL,75,1); //Mining Axe
+#additem(45,BUYANDSELL,50,1); //Woodworking Tools
+#additem(46,BUYANDSELL,50,1); //Tinkering Tools
+#additem(76,BUYANDSELL,75,1); //Blacksmith Hammer
+#additem(145,BUYANDSELL,50,1); //Shears
+//#additem(263,BUY,90,1); //Ferrite
+//#additem(372,BUY,90,1); //Ingot
+//#additem(258,BUY,90,1); //Log
+//#additem(278,BUY,90,1); //Board
+//#additem(341,BUY,)20; //Raft
+#additem(301,BUY,75,1); //Coal
+#endshop;
+
+#shop(569,1033,571,1036); // Gast Alchemist
+#additem(282,BUYANDSELL,80,1); //LHP
+#additem(283,BUYANDSELL,50,1); //LesserManaPotion
+#additem(806,BUYANDSELL,50,1); //GreaterManaPotion
+#additem(342,BUYANDSELL,80,1); //LDP
+#additem(343,BUYANDSELL,70,1); //Strength
+#additem(344,BUYANDSELL,70,1); //Agility
+#additem(345,BUYANDSELL,70,1); //Elevate Mind
+#additem(346,BUYANDSELL,65,1); //NVP
+#additem(361,BUYANDSELL,60,1); //GHP
+//#additem(362,BUY,30,1); //FHP
+#additem(363,BUYANDSELL,60,1); //GDP
+//#additem(364,BUY,30,1); //FDP
+#additem(365,BUYANDSELL,60,1); //Invisibility
+#additem(366,BUYANDSELL,65,1); //Nourish
+#additem(294,BUYANDSELL,70,1); //Ginseng
+#additem(295,BUYANDSELL,70,1); //Lotus
+#additem(296,BUYANDSELL,70,1); //Mandrake
+#additem(297,BUYANDSELL,70,1); //Amber
+#additem(298,BUYANDSELL,70,1); //Garlic
+//#additem(299,BUY,50,1); //Ash
+//#additem(300,BUY,50,1); //Gland
+#additem(301,BUYANDSELL,70,1); //Coal
+#additem(302,BUYANDSELL,70,1); //Eel
+//#additem(275,BUY,30,1); //DT
+#additem(274,BUYANDSELL,60,1); //Poison
+#additem(257,BUYANDSELL,70,1); //Bottle
+#endshop;
+
+#shop(563,1028,565,1030); // Gast Food 
+// #additem(708,BUYANDSELL,80,1);//Zombie brain stew
+#additem(689,SELL,20,1);//Port Gast Moonshine
+#additem(673,BUYANDSELL,80,1);//sheeps milk
+#additem(681,BUY,60,2);//mushroom
+#additem(709,BUY,80,1);//mandrake cookies
+#additem(672,BUYANDSELL,66,1);//garlic bread
+#additem(714,BUY,80,1);//tuna
+#additem(715,BUY,80,1);//sea bass
+#additem(256,SELL,80,2); //Bread
+#additem(260,BUY,50,1); //Trout
+#additem(261,SELL,70,2); //Steak
+#additem(262,SELL,60,2); //Roast Gaper Stalk
+#additem(264,SELL,70,2); //Fish Steak
+#additem(265,SELL,60,2); //Eel Pie
+#additem(266,SELL,60,2); //Lobster Pie
+#additem(267,SELL,75,2); //Dried Trout
+#additem(268,SELL,60,2); //Apple Pie
+#additem(270,SELL,50,2); //Oat Meal Cake
+#additem(271,SELL,50,2); //Lobster Soup
+#additem(272,BUY,80,1); //Lobster
+#additem(380,BUY,80,2); //Gaper Stalk
+#additem(355,BUYANDSELL,50,1); //Apple
+#additem(352,BUY,50,1); //Raw Steak
+#additem(351,SELL,70,2); //Ale
+#additem(356,BUYANDSELL,50,1); //Banana
+#additem(382,SELL,45,2); //Boiled Lobster
+#additem(383,BUY,60,1); //Bag of Flour
+#additem(384,SELL,45,2); //Banana Pie
+#additem(302,BUY,60,1); //Eel
+#endshop;
+
+#shop(544,1031,548,1038); // Gast General
+#additem(3,BUYANDSELL,60,1); //Fishing Pole
+#additem(39,BUYANDSELL,60,1); //Hand Axe
+#additem(44,BUYANDSELL,60,1); //Mining Axe
+#additem(45,BUYANDSELL,60,1); //Woodworking Tools
+#additem(46,BUYANDSELL,60,1); //Tinkering Tools
+#additem(76,BUYANDSELL,60,1); //Blacksmith Hammer
+#additem(145,BUYANDSELL,60,1); //Shears
+#additem(282,BUYANDSELL,50,1); //LHP
+#additem(342,BUYANDSELL,50,1); //LDP
+#additem(294,BUYANDSELL,50,1); //Ginseng
+#additem(298,BUYANDSELL,50,1); //Garlic
+#additem(257,BUYANDSELL,55,1); //Bottle
+#additem(383,BUYANDSELL,60,1); //Bag of Flour
+#additem(256,BUYANDSELL,80,1); //Bread
+#additem(31,BUYANDSELL,35,1); //Dagger
+#additem(33,BUYANDSELL,35,1); //Stave
+#additem(35,BUYANDSELL,35,1); //Club
+#additem(29,BUYANDSELL,35,1); //Broad Sword
+#additem(37,BUYANDSELL,35,1); //Short Bow
+#additem(82,BUYANDSELL,35,1); //Wooden Shield
+#additem(168,BUYANDSELL,50,1); //Sextant
+#additem(279,BUYANDSELL,50,1); //Arrow
+#additem(292,BUYANDSELL,55,1); //Cloth
+#additem(350,BUYANDSELL,40,1); //Leather Belt
+#additem(70,BUYANDSELL,40,1); //Black Boots
+#endshop;
+
+// Abuse discovered in early 2021
+// #shop(1644,1531,1645,1531);
+// #additem(43,BUY,220,1);
+// #additem(88,BUY,920,1)
+// endshop;
+
+// SHOPS - UPDATE 2019-05-05
+#shop(87,1314,94,1330); // Waltham's World of Wool - Flagship Shop at Andris Port
+#additem(6,BUYANDSELL,60,1); //RedShirt
+#additem(14,BUYANDSELL,60,1); //RedPants
+#additem(22,BUYANDSELL,60,1); //RedRobe
+#additem(67,BUYANDSELL,60,1); //RedBoots
+#additem(200,BUYANDSELL,60,1); //RedJhat
+#additem(9,SELL,20,1); //BlackShirt
+#additem(17,SELL,20,1); //BlackPants
+#additem(25,SELL,20,1); //BlackRobe
+#additem(70,SELL,95,1); //BlackBoots
+#additem(203,SELL,20,1); //BlackJhat
+#additem(5,SELL,20,1); //LtBlueShirt
+#additem(13,SELL,20,1); //LtBluePants
+#additem(21,SELL,20,1); //LtBlueRobe
+#additem(66,SELL,20,1); //LtBlueBoots
+#additem(199,SELL,20,1); //LtBlueJhat
+#additem(7,SELL,20,1); //BlueShirt
+#additem(15,SELL,20,1); //BluePants
+#additem(23,SELL,20,1); //BlueRobe
+#additem(68,SELL,20,1); //BlueBoots
+#additem(201,SELL,20,1); //BlueJhat
+#additem(10,SELL,20,1); //GreenShirt
+#additem(18,SELL,20,1); //GreenPants
+#additem(26,SELL,20,1); //GreenRobe
+#additem(71,SELL,20,1); //GreenBoots
+#additem(204,SELL,20,1); //GreenJhat
+#additem(8,SELL,20,1); //BrownShirt
+#additem(16,SELL,20,1); //BrownPants
+#additem(24,SELL,20,1); //BrownRobe
+#additem(69,SELL,95,1); //BrownBoots
+#additem(202,SELL,20,1); //BrownJhat
+#additem(59,SELL,20,1); //YellowShirt
+#additem(60,SELL,20,1); //YellowRobe
+#additem(61,SELL,20,1); //YellowPants
+#additem(73,SELL,20,1); //YellowBoots
+#additem(206,SELL,20,1); //YellowJhat
+#endshop;
+
+// Benny Diver - Dynamic NPC, appears at Festival Fish Market for RMF
+// Occasionally, throughout the year, appear at Welif or Gast or Morganstown.
+#shop("Benny Diver");
+#additem(714,SELL,80,2); // Tuna
+#additem(715,SELL,80,2); // Sea Bass
+#additem(260,SELL,100,1); // Trout
+#additem(382,SELL,80,3); // Boiled Lobster
+#additem(267,SELL,80,4); // Dried Trout
+#additem(264,SELL,80,3); // Fish Steak
+#additem(272,SELL,40,1); // Lobster
+#additem(271,SELL,80,3); // Lobster Soup
+#additem(719,SELL,80,1); // Sake Sea Bass
+#additem(675,BUYANDSELL,80,1); // Chirashizushi
+#endshop;
+
+// Jack the Knife - Dynamic NPC, appears at Festival Fish Market for RMF
+// Occasionally, throughout the year, appear at Welif or Gast or Morganstown.
+#shop("Jack the Knife");
+#additem(677,SELL,20,1); // Sea Serpent Omelette
+#additem(770,SELL,80,20); // Shark Fin
+#additem(771,SELL,100,1); // Shark Fin Soup
+#additem(31,SELL,80,1); // Dagger
+#additem(118,SELL,40,1); // Poison Dagger
+#endshop;
+
+// Marali Woods
+#shop("Dahlia");
+#additem(295,BUYANDSELL,100,1); // Lotus Flower
+#additem(360,SELL,40,1); // Black Rose
+#additem(684,SELL,80,1); // Blue Rose
+#additem(796,SELL,80,1); // Purple Rose
+#additem(358,SELL,80,1); // Red Rose
+#additem(359,SELL,80,1); // Yellow Rose
+#endshop;
+
+// New Mirith Tavern
+#shop(830,1805,835,1809);
+// #additem(654,SELL,20,3); // Red Nate's Rotgut Rum
+#additem(673,SELL,80,2); // Sheep's Milk
+#additem(351,SELL,80,2); // Mug of Ale
+#additem(685,SELL,80,2); // Mug of Mead
+#additem(646,SELL,80,4); // Red Wine
+#additem(720,SELL,80,5); // White Wine
+#additem(355,SELL,80,4); // Apple
+#additem(268,SELL,80,6); // Apple Pie
+#additem(356,SELL,80,3); // Banana
+#additem(384,SELL,80,5); // Banana Pie
+#additem(382,SELL,40,5); // Boiled Lobster
+#additem(267,SELL,80,4); // Dried Trout
+#additem(265,SELL,60,4); // Eel Pie
+#additem(264,SELL,80,3); // Fish Steak
+#additem(672,SELL,60,4); // Garlic Bread
+#additem(256,SELL,80,2); // Loaf of Bread
+#additem(266,SELL,40,6); // Lobster Pie
+#additem(271,SELL,)
+#endshop;
+
+// Temp for BMF - Arena Concession Stand
+// #shop(189,1266,191,1268);
+// #additem(686,SELL,100,2); // Blue Moon Gin
+// #additem(654,SELL,80,1); // Red Nate's Rotgut Rum
+// #additem(351,SELL,90,4); // Mug of Ale
+// #additem(685,SELL,90,4); // Mug of Mead
+// #additem(673,SELL,90,4); // Sheep's Milk
+// #additem(683,SELL,90,5); // Mushroom Flatbread
+// #additem(262,SELL,90,2); // Roasted Gaper Stalk
+// #additem(709,SELL,90,3); // Mandrake Cookie
+// #endshop;
+
+// Eudorra of the Miners Nurses - NPC is not active outside of BMF
+#shop("Eudorra");
+#additem(743,SELL,100,1); // Andris Banana Cake
+#additem(268,SELL,90,3); // Apple Pie
+#additem(384,SELL,90,3); // Banana Pie
+#additem(682,SELL,100,1); // Candied Apple
+#additem(651,SELL,100,3); // Andris Champagne
+#additem(686,SELL,90,1); // Blue Moon Gin
+#endshop;
+
+// Willoris of the Miners Nurses - NPC is not active outside of BMF
+#shop("Willoris");
+#additem(344,SELL,70,2); // Agility
+#additem(345,SELL,70,2); // EM
+#additem(363,SELL,70,2); // GDP
+#additem(361,SELL,70,2); // GHP
+#additem(342,SELL,70,2): // LDP
+#additem(282,SELL,70,2); // LHP
+#additem(283,SELL,70,2); // LMP
+#additem(806,SELL,70,2); // GMP
+#additem(343,SELL,70,2); // Strength
+#endshop;
+
+// Temp for Welif Christmas – Caroline of the Foehan Underground
+// #shop(619,402,620,404);
+// #additem(742,SELL,100,1); // Egg Nog
+// #additem(690,SELL,60,1); // Foehan Vodka
+// #additem(679,SELL,100,1); // Rum Cake
+// #additem(683,SELL,50,1); // Mushroom Flatbread
+// #additem(688,SELL,60,1); // Pumpkin Pie
+// #additem(674,SELL,80,1); // Steak Flambe
+// #additem(741,SELL,80,1); // Stuffed Giant Heart
+// #additem(676,SELL,100,1); // Harpie Egg Omelette
+// #endshop;
+
+//Marali: Purple Green Yellow
+//Mirith: Lt. Blue Blue
+//Andris: Black Red
+//Lerilin: Brown Grey
+
+//PvP Temple/Stable inside
+// #temple(1123,1720,1132,1729);//Chess Board Temple
+// #stable(1080,1727,1088,1735);//PvP Pit Stable
+//  END

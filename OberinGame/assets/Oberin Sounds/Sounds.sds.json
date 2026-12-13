@@ -1,0 +1,1300 @@
+{
+	"_metadata": {
+		"junk1": 877888768,
+		"junk2": 11008,
+		"file_attributes": 0,
+		"adf": {
+			"0": "4D6163204F5320582020202020202020",
+			"9": "52535243446F756704000000000000000000000000000000000000000000000000004154545200000000000000A3000000980000000B00000000000000000000000000000001000000980000000B000015636F6D2E6170706C652E70726F76656E616E636500010200F1EEE860FC2B4C39"
+		}
+	},
+	"snd ": {
+		"120": {
+			"name": "miss1-1SFIL",
+			"flags": 32,
+			"junk": 1209139713,
+			"order": 0,
+			"file": "snd/120.miss1-1SFIL.aiff"
+		},
+		"121": {
+			"name": "miss1-2SFIL",
+			"flags": 32,
+			"junk": 1343357441,
+			"order": 1,
+			"file": "snd/121.miss1-2SFIL.aiff"
+		},
+		"122": {
+			"name": "miss1-3SFIL",
+			"flags": 32,
+			"junk": 1410466305,
+			"order": 2,
+			"file": "snd/122.miss1-3SFIL.aiff"
+		},
+		"123": {
+			"name": "miss1-4SFIL",
+			"flags": 32,
+			"junk": 1477575169,
+			"order": 3,
+			"file": "snd/123.miss1-4SFIL.aiff"
+		},
+		"125": {
+			"name": "cube3SFIL",
+			"flags": 32,
+			"junk": 1544684033,
+			"order": 4,
+			"file": "snd/125.cube3SFIL.aiff"
+		},
+		"126": {
+			"name": "cube2SFIL",
+			"flags": 32,
+			"junk": 1611792897,
+			"order": 5,
+			"file": "snd/126.cube2SFIL.aiff"
+		},
+		"127": {
+			"name": "cube1SFIL",
+			"flags": 32,
+			"junk": 1678901761,
+			"order": 6,
+			"file": "snd/127.cube1SFIL.aiff"
+		},
+		"128": {
+			"name": "wolf howl 1",
+			"flags": 32,
+			"junk": 1746010625,
+			"order": 7,
+			"file": "snd/128.wolfhowl1.aiff"
+		},
+		"129": {
+			"name": "wolf attack 1",
+			"flags": 32,
+			"junk": 2148663809,
+			"order": 8,
+			"file": "snd/129.wolfattack1.aiff"
+		},
+		"130": {
+			"name": "wolf attack 2",
+			"flags": 32,
+			"junk": 2215772673,
+			"order": 9,
+			"file": "snd/130.wolfattack2.aiff"
+		},
+		"131": {
+			"name": "wolf attack 3",
+			"flags": 32,
+			"junk": 2282881537,
+			"order": 10,
+			"file": "snd/131.wolfattack3.aiff"
+		},
+		"132": {
+			"name": "seagull",
+			"flags": 32,
+			"junk": 2349990401,
+			"order": 11,
+			"file": "snd/132.seagull.aiff"
+		},
+		"133": {
+			"name": "wolf howl 2",
+			"flags": 32,
+			"junk": 2417099265,
+			"order": 12,
+			"file": "snd/133.wolfhowl2.aiff"
+		},
+		"134": {
+			"name": "sheep 1",
+			"flags": 32,
+			"junk": 2551316993,
+			"order": 13,
+			"file": "snd/134.sheep1.aiff"
+		},
+		"136": {
+			"name": "harpie attack 1",
+			"flags": 32,
+			"junk": 2618425857,
+			"order": 14,
+			"file": "snd/136.harpieattack1.aiff"
+		},
+		"137": {
+			"name": "harpie attack 2",
+			"flags": 32,
+			"junk": 3826385409,
+			"order": 15,
+			"file": "snd/137.harpieattack2.aiff"
+		},
+		"138": {
+			"name": "dragon 1",
+			"flags": 32,
+			"junk": 3893494273,
+			"order": 16,
+			"file": "snd/138.dragon1.aiff"
+		},
+		"139": {
+			"name": "dragon 2",
+			"flags": 32,
+			"junk": 4027712001,
+			"order": 17,
+			"file": "snd/139.dragon2.aiff"
+		},
+		"140": {
+			"name": "dragon 3",
+			"flags": 32,
+			"junk": 4094820865,
+			"order": 18,
+			"file": "snd/140.dragon3.aiff"
+		},
+		"141": {
+			"name": "door",
+			"flags": 32,
+			"junk": 538116609,
+			"order": 19,
+			"file": "snd/141.door.aiff"
+		},
+		"142": {
+			"name": "chop 1",
+			"flags": 32,
+			"junk": 739443201,
+			"order": 20,
+			"file": "snd/142.chop1.aiff"
+		},
+		"143": {
+			"name": "chop 2",
+			"flags": 32,
+			"junk": 806552065,
+			"order": 21,
+			"file": "snd/143.chop2.aiff"
+		},
+		"144": {
+			"name": "chop 3",
+			"flags": 32,
+			"junk": 3826582017,
+			"order": 22,
+			"file": "snd/144.chop3.aiff"
+		},
+		"145": {
+			"name": "dragon attack 1",
+			"flags": 32,
+			"junk": 4229235201,
+			"order": 23,
+			"file": "snd/145.dragonattack1.aiff"
+		},
+		"146": {
+			"name": "dragon attack 2",
+			"flags": 32,
+			"junk": 68551169,
+			"order": 24,
+			"file": "snd/146.dragonattack2.aiff"
+		},
+		"147": {
+			"name": "dragon attack 3",
+			"flags": 32,
+			"junk": 135660033,
+			"order": 25,
+			"file": "snd/147.dragonattack3.aiff"
+		},
+		"151": {
+			"name": "bird 1",
+			"flags": 32,
+			"junk": 202768897,
+			"order": 26,
+			"file": "snd/151.bird1.aiff"
+		},
+		"152": {
+			"name": "bird 2",
+			"flags": 32,
+			"junk": 269877761,
+			"order": 27,
+			"file": "snd/152.bird2.aiff"
+		},
+		"153": {
+			"name": "bird 3",
+			"flags": 32,
+			"junk": 336986625,
+			"order": 28,
+			"file": "snd/153.bird3.aiff"
+		},
+		"154": {
+			"name": "bird 4",
+			"flags": 32,
+			"junk": 404095489,
+			"order": 29,
+			"file": "snd/154.bird4.aiff"
+		},
+		"155": {
+			"name": "bird 5",
+			"flags": 32,
+			"junk": 471204353,
+			"order": 30,
+			"file": "snd/155.bird5.aiff"
+		},
+		"156": {
+			"name": "bird 6",
+			"flags": 32,
+			"junk": 538313217,
+			"order": 31,
+			"file": "snd/156.bird6.aiff"
+		},
+		"157": {
+			"name": "bird 7",
+			"flags": 32,
+			"junk": 605422081,
+			"order": 32,
+			"file": "snd/157.bird7.aiff"
+		},
+		"158": {
+			"name": "cicada",
+			"flags": 32,
+			"junk": 806748673,
+			"order": 33,
+			"file": "snd/158.cicada.aiff"
+		},
+		"159": {
+			"name": "cricket 1",
+			"flags": 32,
+			"junk": 1209401857,
+			"order": 34,
+			"file": "snd/159.cricket1.aiff"
+		},
+		"160": {
+			"name": "cricket 2",
+			"flags": 32,
+			"junk": 1276510721,
+			"order": 35,
+			"file": "snd/160.cricket2.aiff"
+		},
+		"161": {
+			"name": "frog 1",
+			"flags": 32,
+			"junk": 1343619585,
+			"order": 36,
+			"file": "snd/161.frog1.aiff"
+		},
+		"162": {
+			"name": "frog 2",
+			"flags": 32,
+			"junk": 1410728449,
+			"order": 37,
+			"file": "snd/162.frog2.aiff"
+		},
+		"163": {
+			"name": "frog 3",
+			"flags": 32,
+			"junk": 1880490497,
+			"order": 38,
+			"file": "snd/163.frog3.aiff"
+		},
+		"164": {
+			"name": "frog 4",
+			"flags": 32,
+			"junk": 2014708225,
+			"order": 39,
+			"file": "snd/164.frog4.aiff"
+		},
+		"165": {
+			"name": "owl",
+			"flags": 32,
+			"junk": 2081817089,
+			"order": 40,
+			"file": "snd/165.owl.aiff"
+		},
+		"166": {
+			"name": "arrow 1",
+			"flags": 32,
+			"junk": 2350252545,
+			"order": 41,
+			"file": "snd/166.arrow1.aiff"
+		},
+		"167": {
+			"name": "arrow 2",
+			"flags": 32,
+			"junk": 2484470273,
+			"order": 42,
+			"file": "snd/167.arrow2.aiff"
+		},
+		"168": {
+			"name": "arrow 3",
+			"flags": 32,
+			"junk": 2551579137,
+			"order": 43,
+			"file": "snd/168.arrow3.aiff"
+		},
+		"169": {
+			"name": "metal metal 1",
+			"flags": 32,
+			"junk": 2820014593,
+			"order": 44,
+			"file": "snd/169.metalmetal1.aiff"
+		},
+		"170": {
+			"name": "metal metal 2",
+			"flags": 32,
+			"junk": 3222667777,
+			"order": 45,
+			"file": "snd/170.metalmetal2.aiff"
+		},
+		"171": {
+			"name": "metal metal 3",
+			"flags": 32,
+			"junk": 3289776641,
+			"order": 46,
+			"file": "snd/171.metalmetal3.aiff"
+		},
+		"172": {
+			"name": "metal metal 4",
+			"flags": 32,
+			"junk": 3356885505,
+			"order": 47,
+			"file": "snd/172.metalmetal4.aiff"
+		},
+		"173": {
+			"name": "metal to nonmetal 1",
+			"flags": 32,
+			"junk": 3491103233,
+			"order": 48,
+			"file": "snd/173.metaltononmetal1.aiff"
+		},
+		"174": {
+			"name": "metal to nonmetal 2",
+			"flags": 32,
+			"junk": 3625320961,
+			"order": 49,
+			"file": "snd/174.metaltononmetal2.aiff"
+		},
+		"175": {
+			"name": "metal to nonmetal 3",
+			"flags": 32,
+			"junk": 3759538689,
+			"order": 50,
+			"file": "snd/175.metaltononmetal3.aiff"
+		},
+		"176": {
+			"name": "metal to nonmetal 4",
+			"flags": 32,
+			"junk": 3893756417,
+			"order": 51,
+			"file": "snd/176.metaltononmetal4.aiff"
+		},
+		"177": {
+			"name": "nonmetal 1",
+			"flags": 32,
+			"junk": 3960865281,
+			"order": 52,
+			"file": "snd/177.nonmetal1.aiff"
+		},
+		"178": {
+			"name": "nonmetal 2",
+			"flags": 32,
+			"junk": 4229300737,
+			"order": 53,
+			"file": "snd/178.nonmetal2.aiff"
+		},
+		"179": {
+			"name": "nonmetal 3",
+			"flags": 32,
+			"junk": 68616705,
+			"order": 54,
+			"file": "snd/179.nonmetal3.aiff"
+		},
+		"180": {
+			"name": "nonmetal 4",
+			"flags": 32,
+			"junk": 135725569,
+			"order": 55,
+			"file": "snd/180.nonmetal4.aiff"
+		},
+		"181": {
+			"name": "bolt",
+			"flags": 32,
+			"junk": 404161025,
+			"order": 56,
+			"file": "snd/181.bolt.aiff"
+		},
+		"182": {
+			"name": "explosion",
+			"flags": 32,
+			"junk": 538378753,
+			"order": 57,
+			"file": "snd/182.explosion.aiff"
+		},
+		"183": {
+			"name": "gasp",
+			"flags": 32,
+			"junk": 605487617,
+			"order": 58,
+			"file": "snd/183.gasp.aiff"
+		},
+		"184": {
+			"name": "mine 1",
+			"flags": 32,
+			"junk": 806814209,
+			"order": 59,
+			"file": "snd/184.mine1.aiff"
+		},
+		"185": {
+			"name": "mine 2",
+			"flags": 32,
+			"junk": 873923073,
+			"order": 60,
+			"file": "snd/185.mine2.aiff"
+		},
+		"186": {
+			"name": "mine 3",
+			"flags": 32,
+			"junk": 941031937,
+			"order": 61,
+			"file": "snd/186.mine3.aiff"
+		},
+		"187": {
+			"name": "woodworking",
+			"flags": 32,
+			"junk": 1008140801,
+			"order": 62,
+			"file": "snd/187.woodworking.aiff"
+		},
+		"188": {
+			"name": "blacksmithy 1",
+			"flags": 32,
+			"junk": 1075249665,
+			"order": 63,
+			"file": "snd/188.blacksmithy1.aiff"
+		},
+		"189": {
+			"name": "blacksmithy 2",
+			"flags": 32,
+			"junk": 1142358529,
+			"order": 64,
+			"file": "snd/189.blacksmithy2.aiff"
+		},
+		"190": {
+			"name": "blacksmithy 3",
+			"flags": 32,
+			"junk": 1276576257,
+			"order": 65,
+			"file": "snd/190.blacksmithy3.aiff"
+		},
+		"191": {
+			"name": "Rat 1",
+			"flags": 32,
+			"junk": 1343685121,
+			"order": 66,
+			"file": "snd/191.Rat1.aiff"
+		},
+		"192": {
+			"name": "Rat 2",
+			"flags": 32,
+			"junk": 1410793985,
+			"order": 67,
+			"file": "snd/192.Rat2.aiff"
+		},
+		"193": {
+			"name": "Rat 3",
+			"flags": 32,
+			"junk": 1477902849,
+			"order": 68,
+			"file": "snd/193.Rat3.aiff"
+		},
+		"194": {
+			"name": "Rat Attack 1",
+			"flags": 32,
+			"junk": 1545011713,
+			"order": 69,
+			"file": "snd/194.RatAttack1.aiff"
+		},
+		"195": {
+			"name": "Rat Attack 2",
+			"flags": 32,
+			"junk": 1679229441,
+			"order": 70,
+			"file": "snd/195.RatAttack2.aiff"
+		},
+		"196": {
+			"name": "Rat Attack 3",
+			"flags": 32,
+			"junk": 1746338305,
+			"order": 71,
+			"file": "snd/196.RatAttack3.aiff"
+		},
+		"197": {
+			"name": "Lizard 1",
+			"flags": 32,
+			"junk": 1813447169,
+			"order": 72,
+			"file": "snd/197.Lizard1.aiff"
+		},
+		"198": {
+			"name": "Lizard 2",
+			"flags": 32,
+			"junk": 1880556033,
+			"order": 73,
+			"file": "snd/198.Lizard2.aiff"
+		},
+		"199": {
+			"name": "Lizard 3",
+			"flags": 32,
+			"junk": 2014773761,
+			"order": 74,
+			"file": "snd/199.Lizard3.aiff"
+		},
+		"200": {
+			"name": "Chime",
+			"flags": 32,
+			"junk": 2148991489,
+			"order": 75,
+			"file": "snd/200.Chime.aiff"
+		},
+		"201": {
+			"name": "Fanfare",
+			"flags": 32,
+			"junk": 3356951041,
+			"order": 76,
+			"file": "snd/201.Fanfare.aiff"
+		},
+		"202": {
+			"name": "Spider Attack 1",
+			"flags": 32,
+			"junk": 3625386497,
+			"order": 77,
+			"file": "snd/202.SpiderAttack1.aiff"
+		},
+		"203": {
+			"name": "Spider Attack 2",
+			"flags": 32,
+			"junk": 3759604225,
+			"order": 78,
+			"file": "snd/203.SpiderAttack2.aiff"
+		},
+		"204": {
+			"name": "Spider Attack 3",
+			"flags": 32,
+			"junk": 3893821953,
+			"order": 79,
+			"file": "snd/204.SpiderAttack3.aiff"
+		},
+		"205": {
+			"name": "Snail Attack 1",
+			"flags": 32,
+			"junk": 4028039681,
+			"order": 80,
+			"file": "snd/205.SnailAttack1.aiff"
+		},
+		"206": {
+			"name": "Snail Attack 2",
+			"flags": 32,
+			"junk": 4095148545,
+			"order": 81,
+			"file": "snd/206.SnailAttack2.aiff"
+		},
+		"207": {
+			"name": "Snail Attack 3",
+			"flags": 32,
+			"junk": 68682241,
+			"order": 82,
+			"file": "snd/207.SnailAttack3.aiff"
+		},
+		"208": {
+			"name": "Troll 1",
+			"flags": 32,
+			"junk": 202899969,
+			"order": 83,
+			"file": "snd/208.Troll1.aiff"
+		},
+		"209": {
+			"name": "Troll 2",
+			"flags": 32,
+			"junk": 270008833,
+			"order": 84,
+			"file": "snd/209.Troll2.aiff"
+		},
+		"210": {
+			"name": "Troll 3",
+			"flags": 32,
+			"junk": 538444289,
+			"order": 85,
+			"file": "snd/210.Troll3.aiff"
+		},
+		"211": {
+			"name": "Giant 1",
+			"flags": 32,
+			"junk": 672662017,
+			"order": 86,
+			"file": "snd/211.Giant1.aiff"
+		},
+		"212": {
+			"name": "Giant 2",
+			"flags": 32,
+			"junk": 739770881,
+			"order": 87,
+			"file": "snd/212.Giant2.aiff"
+		},
+		"213": {
+			"name": "Giant 3",
+			"flags": 32,
+			"junk": 941097473,
+			"order": 88,
+			"file": "snd/213.Giant3.aiff"
+		},
+		"214": {
+			"name": "Zombie 1",
+			"flags": 32,
+			"junk": 1008206337,
+			"order": 89,
+			"file": "snd/214.Zombie1.aiff"
+		},
+		"215": {
+			"name": "Zombie 2",
+			"flags": 32,
+			"junk": 1075315201,
+			"order": 90,
+			"file": "snd/215.Zombie2.aiff"
+		},
+		"216": {
+			"name": "Attack 1",
+			"flags": 32,
+			"junk": 1142424065,
+			"order": 91,
+			"file": "snd/216.Attack1.aiff"
+		},
+		"217": {
+			"name": "Attack 2",
+			"flags": 32,
+			"junk": 1209532929,
+			"order": 92,
+			"file": "snd/217.Attack2.aiff"
+		},
+		"218": {
+			"name": "Attack 3",
+			"flags": 32,
+			"junk": 1276641793,
+			"order": 93,
+			"file": "snd/218.Attack3.aiff"
+		},
+		"219": {
+			"name": "Ant Attack 1",
+			"flags": 32,
+			"junk": 1343750657,
+			"order": 94,
+			"file": "snd/219.AntAttack1.aiff"
+		},
+		"220": {
+			"name": "Ant Attack 2",
+			"flags": 32,
+			"junk": 1410859521,
+			"order": 95,
+			"file": "snd/220.AntAttack2.aiff"
+		},
+		"221": {
+			"name": "Ant Attack 3",
+			"flags": 32,
+			"junk": 1477968385,
+			"order": 96,
+			"file": "snd/221.AntAttack3.aiff"
+		},
+		"222": {
+			"name": "Serpent Attack 1",
+			"flags": 32,
+			"junk": 1545077249,
+			"order": 97,
+			"file": "snd/222.SerpentAttack1.aiff"
+		},
+		"223": {
+			"name": "Serpent Attack 2",
+			"flags": 32,
+			"junk": 1612186113,
+			"order": 98,
+			"file": "snd/223.SerpentAttack2.aiff"
+		},
+		"224": {
+			"name": "Serpent Attack 3",
+			"flags": 32,
+			"junk": 1679294977,
+			"order": 99,
+			"file": "snd/224.SerpentAttack3.aiff"
+		},
+		"225": {
+			"name": "moan",
+			"flags": 32,
+			"junk": 1746403841,
+			"order": 100,
+			"file": "snd/225.moan.aiff"
+		},
+		"226": {
+			"name": "scream",
+			"flags": 32,
+			"junk": 1813512705,
+			"order": 101,
+			"file": "snd/226.scream.aiff"
+		},
+		"227": {
+			"name": "Bat Attack 1",
+			"flags": 32,
+			"junk": 1880621569,
+			"order": 102,
+			"file": "snd/227.BatAttack1.aiff"
+		},
+		"228": {
+			"name": "Bat Attack 2",
+			"flags": 32,
+			"junk": 1947730433,
+			"order": 103,
+			"file": "snd/228.BatAttack2.aiff"
+		},
+		"229": {
+			"name": "Bat Attack 3",
+			"flags": 32,
+			"junk": 2014839297,
+			"order": 104,
+			"file": "snd/229.BatAttack3.aiff"
+		},
+		"231": {
+			"name": "QueenAnt2SFIL",
+			"flags": 32,
+			"junk": 2081948161,
+			"order": 105,
+			"file": "snd/231.QueenAnt2SFIL.aiff"
+		},
+		"232": {
+			"name": "QueenAnt1SFIL",
+			"flags": 32,
+			"junk": 2149057025,
+			"order": 106,
+			"file": "snd/232.QueenAnt1SFIL.aiff"
+		},
+		"233": {
+			"name": "snakehissSFIL",
+			"flags": 32,
+			"junk": 2216165889,
+			"order": 107,
+			"file": "snd/233.snakehissSFIL.aiff"
+		},
+		"234": {
+			"name": "snakeattack2SFIL",
+			"flags": 32,
+			"junk": 2283274753,
+			"order": 108,
+			"file": "snd/234.snakeattack2SFIL.aiff"
+		},
+		"235": {
+			"name": "snakeattack3SFIL",
+			"flags": 32,
+			"junk": 2350383617,
+			"order": 109,
+			"file": "snd/235.snakeattack3SFIL.aiff"
+		},
+		"237": {
+			"name": "hound_bark2SFIL",
+			"flags": 32,
+			"junk": 2417492481,
+			"order": 110,
+			"file": "snd/237.hound_bark2SFIL.aiff"
+		},
+		"238": {
+			"name": "hound_barkSFIL",
+			"flags": 32,
+			"junk": 2484601345,
+			"order": 111,
+			"file": "snd/238.hound_barkSFIL.aiff"
+		},
+		"239": {
+			"name": "hound_bark3SFIL",
+			"flags": 32,
+			"junk": 2551710209,
+			"order": 112,
+			"file": "snd/239.hound_bark3SFIL.aiff"
+		},
+		"241": {
+			"name": "Metalnonmetal1-1aifSFIL",
+			"flags": 32,
+			"junk": 2618819073,
+			"order": 113,
+			"file": "snd/241.Metalnonmetal1-1aifSFIL.aiff"
+		},
+		"242": {
+			"name": "Metalnonmetal2-1aifSFIL",
+			"flags": 32,
+			"junk": 2685927937,
+			"order": 114,
+			"file": "snd/242.Metalnonmetal2-1aifSFIL.aiff"
+		},
+		"243": {
+			"name": "Metalnonmetal3-1aifSFIL",
+			"flags": 32,
+			"junk": 2753036801,
+			"order": 115,
+			"file": "snd/243.Metalnonmetal3-1aifSFIL.aiff"
+		},
+		"244": {
+			"name": "Metalnonmetal4-1aifSFIL",
+			"flags": 32,
+			"junk": 2820145665,
+			"order": 116,
+			"file": "snd/244.Metalnonmetal4-1aifSFIL.aiff"
+		},
+		"251": {
+			"name": "Metalmetal1-1aifSFIL",
+			"flags": 32,
+			"junk": 2887254529,
+			"order": 117,
+			"file": "snd/251.Metalmetal1-1aifSFIL.aiff"
+		},
+		"252": {
+			"name": "Metalmetal2-1aifSFIL",
+			"flags": 32,
+			"junk": 2954363393,
+			"order": 118,
+			"file": "snd/252.Metalmetal2-1aifSFIL.aiff"
+		},
+		"253": {
+			"name": "Metalmetal3-1aifSFIL",
+			"flags": 32,
+			"junk": 3021472257,
+			"order": 119,
+			"file": "snd/253.Metalmetal3-1aifSFIL.aiff"
+		},
+		"254": {
+			"name": "Metalmetal4-1aifSFIL",
+			"flags": 32,
+			"junk": 3088581121,
+			"order": 120,
+			"file": "snd/254.Metalmetal4-1aifSFIL.aiff"
+		},
+		"300": {
+			"name": "dragontakeflightSFIL",
+			"flags": 32,
+			"junk": 3155689985,
+			"order": 121,
+			"file": "snd/300.dragontakeflightSFIL.aiff"
+		},
+		"301": {
+			"name": "guillotineaifSFIL",
+			"flags": 32,
+			"junk": 3222798849,
+			"order": 122,
+			"file": "snd/301.guillotineaifSFIL.aiff"
+		},
+		"302": {
+			"name": "draco_1aifSFIL",
+			"flags": 32,
+			"junk": 3289907713,
+			"order": 123,
+			"file": "snd/302.draco_1aifSFIL.aiff"
+		},
+		"303": {
+			"name": "draco_2aifSFIL",
+			"flags": 32,
+			"junk": 3357016577,
+			"order": 124,
+			"file": "snd/303.draco_2aifSFIL.aiff"
+		},
+		"304": {
+			"name": "draco_3aifSFIL",
+			"flags": 32,
+			"junk": 3424125441,
+			"order": 125,
+			"file": "snd/304.draco_3aifSFIL.aiff"
+		},
+		"305": {
+			"name": "draco_4aifSFIL",
+			"flags": 32,
+			"junk": 3491234305,
+			"order": 126,
+			"file": "snd/305.draco_4aifSFIL.aiff"
+		},
+		"306": {
+			"name": "tusker3SFIL",
+			"flags": 32,
+			"junk": 3558343169,
+			"order": 128,
+			"file": "snd/306.tusker3SFIL.aiff"
+		},
+		"307": {
+			"name": "tusker2SFIL",
+			"flags": 32,
+			"junk": 3625452033,
+			"order": 129,
+			"file": "snd/307.tusker2SFIL.aiff"
+		},
+		"308": {
+			"name": "tusker1SFIL",
+			"flags": 32,
+			"junk": 3692560897,
+			"order": 130,
+			"file": "snd/308.tusker1SFIL.aiff"
+		},
+		"309": {
+			"name": "woman_gasp",
+			"flags": 32,
+			"junk": 3759669761,
+			"order": 131,
+			"file": "snd/309.woman_gasp.aiff"
+		},
+		"310": {
+			"name": "FireBallSFIL",
+			"flags": 32,
+			"junk": 3826778625,
+			"order": 132,
+			"file": "snd/310.FireBallSFIL.aiff"
+		},
+		"311": {
+			"name": "woodnonmetcr4SFIL",
+			"flags": 32,
+			"junk": 3893887489,
+			"order": 133,
+			"file": "snd/311.woodnonmetcr4SFIL.aiff"
+		},
+		"312": {
+			"name": "woodnonmetcr1SFIL",
+			"flags": 32,
+			"junk": 3960996353,
+			"order": 134,
+			"file": "snd/312.woodnonmetcr1SFIL.aiff"
+		},
+		"313": {
+			"name": "woodnonmetcr3SFIL",
+			"flags": 32,
+			"junk": 4028105217,
+			"order": 135,
+			"file": "snd/313.woodnonmetcr3SFIL.aiff"
+		},
+		"314": {
+			"name": "woodnonmetcr2SFIL",
+			"flags": 32,
+			"junk": 4095214081,
+			"order": 136,
+			"file": "snd/314.woodnonmetcr2SFIL.aiff"
+		},
+		"236": {
+			"name": "LevelUp",
+			"flags": 32,
+			"junk": 4162322945,
+			"order": 137,
+			"file": "snd/236.LevelUp.aiff"
+		},
+		"315": {
+			"name": "LevelUpClass",
+			"flags": 32,
+			"junk": 4229431809,
+			"order": 138,
+			"file": "snd/315.LevelUpClass.aiff"
+		},
+		"316": {
+			"name": "dragontakeflight",
+			"flags": 32,
+			"junk": 1638913,
+			"order": 139,
+			"file": "snd/316.dragontakeflight.aiff"
+		},
+		"135": {
+			"name": "sheep 2",
+			"flags": 32,
+			"junk": 68747777,
+			"order": 140,
+			"file": "snd/135.sheep2.aiff"
+		},
+		"317": {
+			"name": "flute4aifSFIL",
+			"flags": 32,
+			"junk": 135856641,
+			"order": 141,
+			"file": "snd/317.flute4aifSFIL.aiff"
+		},
+		"318": {
+			"name": "flute1aifSFIL",
+			"flags": 32,
+			"junk": 202965505,
+			"order": 142,
+			"file": "snd/318.flute1aifSFIL.aiff"
+		},
+		"321": {
+			"name": "ll1SFIL",
+			"flags": 32,
+			"junk": 270074369,
+			"order": 143,
+			"file": "snd/321.ll1SFIL.aiff"
+		},
+		"322": {
+			"name": "ll2SFIL",
+			"flags": 32,
+			"junk": 337183233,
+			"order": 144,
+			"file": "snd/322.ll2SFIL.aiff"
+		},
+		"323": {
+			"name": "ll3SFIL",
+			"flags": 32,
+			"junk": 404292097,
+			"order": 145,
+			"file": "snd/323.ll3SFIL.aiff"
+		},
+		"324": {
+			"name": "LockpickSFIL",
+			"flags": 32,
+			"junk": 471400961,
+			"order": 146,
+			"file": "snd/324.LockpickSFIL.aiff"
+		},
+		"319": {
+			"name": "flute3",
+			"flags": 32,
+			"junk": 538509825,
+			"order": 147,
+			"file": "snd/319.flute3.aiff"
+		},
+		"320": {
+			"name": "flute2",
+			"flags": 32,
+			"junk": 605618689,
+			"order": 148,
+			"file": "snd/320.flute2.aiff"
+		},
+		"230": {
+			"name": "gold",
+			"flags": 32,
+			"junk": 672727553,
+			"order": 149,
+			"file": "snd/230.gold.aiff"
+		},
+		"148": {
+			"name": "SludgeBest3aifSFIL",
+			"flags": 32,
+			"junk": 739836417,
+			"order": 150,
+			"file": "snd/148.SludgeBest3aifSFIL.aiff"
+		},
+		"149": {
+			"name": "SludgeBest2aifSFIL",
+			"flags": 32,
+			"junk": 806945281,
+			"order": 151,
+			"file": "snd/149.SludgeBest2aifSFIL.aiff"
+		},
+		"150": {
+			"name": "SludgeBest1aifSFIL",
+			"flags": 32,
+			"junk": 874054145,
+			"order": 152,
+			"file": "snd/150.SludgeBest1aifSFIL.aiff"
+		},
+		"326": {
+			"name": "lion5aiffSFIL",
+			"flags": 32,
+			"junk": 941163009,
+			"order": 153,
+			"file": "snd/326.lion5aiffSFIL.aiff"
+		},
+		"328": {
+			"name": "lion4SFIL",
+			"flags": 32,
+			"junk": 1008271873,
+			"order": 154,
+			"file": "snd/328.lion4SFIL.aiff"
+		},
+		"327": {
+			"name": "lion2aaifSFIL",
+			"flags": 32,
+			"junk": 1075380737,
+			"order": 155,
+			"file": "snd/327.lion2aaifSFIL.aiff"
+		},
+		"329": {
+			"name": "golem1aaifSFIL",
+			"flags": 32,
+			"junk": 1142489601,
+			"order": 156,
+			"file": "snd/329.golem1aaifSFIL.aiff"
+		},
+		"330": {
+			"name": "golem2aaifSFIL",
+			"flags": 32,
+			"junk": 1209598465,
+			"order": 157,
+			"file": "snd/330.golem2aaifSFIL.aiff"
+		},
+		"331": {
+			"name": "golem3aaifSFIL",
+			"flags": 32,
+			"junk": 1276707329,
+			"order": 158,
+			"file": "snd/331.golem3aaifSFIL.aiff"
+		},
+		"325": {
+			"name": "mirith_horn2aifSFIL",
+			"flags": 32,
+			"junk": 1343816193,
+			"order": 159,
+			"file": "snd/325.mirith_horn2aifSFIL.aiff"
+		},
+		"255": {
+			"name": "arrow1saifSFIL",
+			"flags": 32,
+			"junk": 1410925057,
+			"order": 160,
+			"file": "snd/255.arrow1saifSFIL.aiff"
+		},
+		"256": {
+			"name": "arrow2saifSFIL",
+			"flags": 32,
+			"junk": 1478033921,
+			"order": 161,
+			"file": "snd/256.arrow2saifSFIL.aiff"
+		},
+		"332": {
+			"name": "rolldiceSFIL",
+			"flags": 32,
+			"junk": 1545142785,
+			"order": 162,
+			"file": "snd/332.rolldiceSFIL.aiff"
+		},
+		"333": {
+			"name": "pixie 1",
+			"flags": 32,
+			"junk": 1612251649,
+			"order": 163,
+			"file": "snd/333.pixie1.aiff"
+		},
+		"334": {
+			"name": "pixie 2",
+			"flags": 32,
+			"junk": 1679360513,
+			"order": 164,
+			"file": "snd/334.pixie2.aiff"
+		},
+		"335": {
+			"name": "pixie 3",
+			"flags": 32,
+			"junk": 1746469377,
+			"order": 165,
+			"file": "snd/335.pixie3.aiff"
+		},
+		"336": {
+			"name": "waterdrip1",
+			"flags": 32,
+			"junk": 1813578241,
+			"order": 166,
+			"file": "snd/336.waterdrip1.aiff"
+		},
+		"337": {
+			"name": "waterdrip2",
+			"flags": 32,
+			"junk": 1880687105,
+			"order": 167,
+			"file": "snd/337.waterdrip2.aiff"
+		},
+		"338": {
+			"name": "waterdrip3",
+			"flags": 32,
+			"junk": 1947795969,
+			"order": 168,
+			"file": "snd/338.waterdrip3.aiff"
+		},
+		"339": {
+			"name": "bear1SFIL",
+			"flags": 32,
+			"junk": 2149122561,
+			"order": 169,
+			"file": "snd/339.bear1SFIL.aiff"
+		},
+		"340": {
+			"name": "bear2SFIL",
+			"flags": 32,
+			"junk": 2283340289,
+			"order": 170,
+			"file": "snd/340.bear2SFIL.aiff"
+		},
+		"341": {
+			"name": "bear3SFIL",
+			"flags": 32,
+			"junk": 2350449153,
+			"order": 171,
+			"file": "snd/341.bear3SFIL.aiff"
+		},
+		"342": {
+			"name": "critarrow1aifSFIL",
+			"flags": 32,
+			"junk": 2417558017,
+			"order": 172,
+			"file": "snd/342.critarrow1aifSFIL.aiff"
+		},
+		"343": {
+			"name": "critarrow2aifSFIL",
+			"flags": 32,
+			"junk": 2484666881,
+			"order": 173,
+			"file": "snd/343.critarrow2aifSFIL.aiff"
+		},
+		"344": {
+			"name": "critarrow3aifSFIL",
+			"flags": 32,
+			"junk": 2551775745,
+			"order": 174,
+			"file": "snd/344.critarrow3aifSFIL.aiff"
+		},
+		"345": {
+			"name": "shark1SFIL",
+			"flags": 32,
+			"junk": 2618884609,
+			"order": 175,
+			"file": "snd/345.shark1SFIL.aiff"
+		},
+		"346": {
+			"name": "shark2SFIL",
+			"flags": 32,
+			"junk": 2685993473,
+			"order": 176,
+			"file": "snd/346.shark2SFIL.aiff"
+		},
+		"347": {
+			"name": "shark3SFIL",
+			"flags": 32,
+			"junk": 2753102337,
+			"order": 177,
+			"file": "snd/347.shark3SFIL.aiff"
+		},
+		"348": {
+			"name": "jaws",
+			"flags": 32,
+			"junk": 2820211201,
+			"order": 178,
+			"file": "snd/348.jaws.aiff"
+		},
+		"349": {
+			"name": "cat attack",
+			"flags": 32,
+			"junk": 2887320065,
+			"order": 179,
+			"file": "snd/349.catattack.aiff"
+		},
+		"350": {
+			"name": "cat sound 1",
+			"flags": 32,
+			"junk": 2954428929,
+			"order": 180,
+			"file": "snd/350.catsound1.aiff"
+		},
+		"351": {
+			"name": "cat sound 2",
+			"flags": 32,
+			"junk": 3021537793,
+			"order": 181,
+			"file": "snd/351.catsound2.aiff"
+		},
+		"352": {
+			"name": "wraith punch",
+			"flags": 32,
+			"junk": 3222864385,
+			"order": 182,
+			"file": "snd/352.wraithpunch.aiff"
+		},
+		"353": {
+			"name": "Attack Disorienting Blast",
+			"flags": 32,
+			"junk": 3289973249,
+			"order": 183,
+			"file": "snd/353.AttackDisorientingBlast.aiff"
+		}
+	},
+	"icns": {
+		"-16455": {
+			"order": 127,
+			"file": "icns/-16455.icns"
+		}
+	}
+}

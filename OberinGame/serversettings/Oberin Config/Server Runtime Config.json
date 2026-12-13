@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "server": {
+    "id": "baseline",
+    "featureFlags": {},
+    "runtimeConfig": {},
+    "presentation": {
+      "loginMessageLines": []
+    },
+    "notifications": {
+      "events": {},
+      "secretValues": {}
+    }
+  }
+}

@@ -1,0 +1,82 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Brown Cat
+//*************************************************************************//
+SPEED=65;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=10;
+STRENGTH=10;
+INTELLIGENCE=25;
+DEXTERITY=65;
+ALIGNMENT=2;
+MIN_GOLD=0;
+MAX_GOLD=0;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=TRUE;
+CORPSE_ID=233;
+LOCK=0;
+MIN_DAMAGE=4;
+MAX_DAMAGE=8;
+ATTACK_RANGE=1;
+ARMOR_RATING=5;
+MAGIC_RESIST=100;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=FALSE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=1;
+TRACKING_LEVEL=1;
+TAMING_LEVEL=1;
+SIZE=0;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(352,1,2); // 1 to 3 raw steaks
+#inventory(311,1,1); // 2 to 3 furs

@@ -1,0 +1,4 @@
+Runtime effects requiring canvas expansion
+kLightExplosion final_canvas=768x448 expansions=1 cycle_frames=24 duration_ms=1600
+kFireblast3X final_canvas=768x448 expansions=1 cycle_frames=11 duration_ms=730
+kLightningField final_canvas=768x448 expansions=1 cycle_frames=24 duration_ms=1600

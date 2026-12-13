@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "server": {
+    "id": "example-server",
+    "featureFlags": {
+      "exampleFlag": true
+    },
+    "runtimeConfig": {
+      "regionVariant": "example-region"
+    },
+    "presentation": {
+      "loginMessageLines": [
+        "Welcome to Oberin.",
+        "Behave."
+      ]
+    },
+    "notifications": {
+      "events": {
+        "targets": {
+          "default": {
+            "ntfy": {},
+            "discord": {
+              "username": "Oberin Bot"
+            }
+          },
+          "helpRequests": {
+            "discord": {
+              "username": "Oberin Help"
+            }
+          }
+        },
+        "routes": {
+          "helpRequest": "helpRequests"
+        },
+        "queueCapacity": 256,
+        "suppressLifecycleEvents": false,
+        "jsonlPath": "Oberin Logs/Oberin Notification Events.jsonl"
+      },
+      "secretValues": {
+        "default": {
+          "ntfy": {
+            "topicUrl": "https://ntfy.sh/your-topic",
+            "authToken": "your-ntfy-token"
+          },
+          "discord": {
+            "webhookUrl": "https://discord.com/api/webhooks/your/default/webhook"
+          }
+        },
+        "helpRequests": {
+          "discord": {
+            "webhookUrl": "https://discord.com/api/webhooks/your/help/webhook"
+          }
+        }
+      },
+      "auditPaths": {
+        "gameMasterTextLogPath": "GM Logs/Oberin GM Command Audit Log",
+        "playerLoginTextLogPath": "Oberin Logs/Oberin Player Login Audit Log",
+        "characterCreationTextLogPath": "CC Logs/Oberin Character Creation Audit Log"
+      }
+    }
+  }
+}

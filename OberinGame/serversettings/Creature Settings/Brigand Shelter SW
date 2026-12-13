@@ -1,0 +1,84 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Brigand Shelter facing South West
+//*************************************************************************//
+SPEED=1000;
+DOMAIN=3;
+MOBILE=FALSE;
+HIT_POINTS=100;
+STRENGTH=100;
+INTELLIGENCE=125;
+DEXTERITY=20;
+ALIGNMENT=2;
+MIN_GOLD=0;
+MAX_GOLD=12;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=FALSE;
+CORPSE_ID=45;
+LOCK=0;
+MIN_DAMAGE=0;
+MAX_DAMAGE=0;
+ATTACK_RANGE=0;
+ARMOR_RATING=25;
+MAGIC_RESIST=50;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=1;
+TRACKING_LEVEL=1;
+TAMING_LEVEL=101;
+SIZE=1;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(256,0,3); // 0-3 loafs of bread
+#inventory(261,0,3); // 0-3 cooked steak
+#inventory(266,0,3); // 0-3 lobster pie
+#inventory(767,0,2); // 0-2 gohoran chocolate

@@ -1,0 +1,4 @@
+Attribution extracted verbatim from name-table record 0 in NotoSansJP-Regular.otf.
+Font SHA-256: dff723ba59d57d136764a04b9b2d03205544f7cd785a711442d6d2d085ac5073
+
+© 2014-2021 Adobe (http://www.adobe.com/).

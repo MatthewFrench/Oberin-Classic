@@ -1,0 +1,5 @@
+Game-path fire PNG hashes
+kFireField_gamepath: 0xe91d4de9fd879988
+kSmallFire_gamepath: 0xe86a007c8e32638c
+kTempleFire_gamepath: 0xaf5e23c366e9286b
+kSteamFX_gamepath: 0xcc26998f895d2358

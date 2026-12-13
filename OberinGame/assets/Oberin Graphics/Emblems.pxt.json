@@ -1,0 +1,353 @@
+{
+	"_metadata": {
+		"junk1": 1820033024,
+		"junk2": 11520,
+		"file_attributes": 0,
+		"adf": {
+			"0": "4D6163204F5320582020202020202020",
+			"9": "52535243446F75670400000000000000000000000000000000000000000000000000415454520000000000000078000000780000000000000000000000000000000000000000"
+		}
+	},
+	"PICT": {
+		"3001": {
+			"name": "Mirith Vanguard",
+			"flags": 32,
+			"junk": 1752827649,
+			"order": 0,
+			"file": "PICT/3001.MirithVanguard.png"
+		},
+		"3003": {
+			"name": "Oberin Vanguard",
+			"flags": 32,
+			"junk": 1887045377,
+			"order": 1,
+			"file": "PICT/3003.OberinVanguard.png"
+		},
+		"3007": {
+			"name": "Lerilin Vanguard",
+			"flags": 32,
+			"junk": 1954154241,
+			"order": 3,
+			"file": "PICT/3007.LerilinVanguard.png"
+		},
+		"3008": {
+			"name": "Andris Vanguard",
+			"flags": 32,
+			"junk": 2021263105,
+			"order": 4,
+			"file": "PICT/3008.AndrisVanguard.png"
+		},
+		"3009": {
+			"name": "Gypsy",
+			"flags": 32,
+			"junk": 2088371969,
+			"order": 5,
+			"file": "PICT/3009.Gypsy.png"
+		},
+		"3010": {
+			"flags": 32,
+			"junk": 2155480833,
+			"order": 6,
+			"file": "PICT/3010.png"
+		},
+		"3011": {
+			"name": "Sect of the Crystal",
+			"flags": 32,
+			"junk": 2222589697,
+			"order": 7,
+			"file": "PICT/3011.SectoftheCrystal.png"
+		},
+		"3012": {
+			"name": "Rhovanian Rebels",
+			"flags": 32,
+			"junk": 2289698561,
+			"order": 8,
+			"file": "PICT/3012.RhovanianRebels.png"
+		},
+		"3013": {
+			"name": "Looting Jesters",
+			"flags": 32,
+			"junk": 2356807425,
+			"order": 9,
+			"file": "PICT/3013.LootingJesters.png"
+		},
+		"3015": {
+			"name": "Dragon Riders",
+			"flags": 32,
+			"junk": 2423916289,
+			"order": 10,
+			"file": "PICT/3015.DragonRiders.png"
+		},
+		"3016": {
+			"name": "SF",
+			"flags": 32,
+			"junk": 2491025153,
+			"order": 11,
+			"file": "PICT/3016.SF.png"
+		},
+		"3020": {
+			"name": "Black Roses",
+			"flags": 32,
+			"junk": 2558134017,
+			"order": 12,
+			"file": "PICT/3020.BlackRoses.png"
+		},
+		"3022": {
+			"name": "Abashiri",
+			"flags": 32,
+			"junk": 2625242881,
+			"order": 13,
+			"file": "PICT/3022.Abashiri.png"
+		},
+		"3025": {
+			"name": "Red Battalion",
+			"flags": 32,
+			"junk": 2692351745,
+			"order": 14,
+			"file": "PICT/3025.RedBattalion.png"
+		},
+		"3028": {
+			"name": "Guardians",
+			"flags": 32,
+			"junk": 2759460609,
+			"order": 15,
+			"file": "PICT/3028.Guardians.png"
+		},
+		"3029": {
+			"name": "Shadow Clan",
+			"flags": 32,
+			"junk": 2826569473,
+			"order": 16,
+			"file": "PICT/3029.ShadowClan.png"
+		},
+		"3030": {
+			"name": "Cavalier Knights",
+			"flags": 32,
+			"junk": 2893678337,
+			"order": 48,
+			"file": "PICT/3030.CavalierKnights.png"
+		},
+		"3031": {
+			"name": "Marali Vanguard",
+			"flags": 32,
+			"junk": 2960787201,
+			"order": 17,
+			"file": "PICT/3031.MaraliVanguard.png"
+		},
+		"3033": {
+			"name": "Wardens of Faith",
+			"flags": 32,
+			"junk": 3027896065,
+			"order": 18,
+			"file": "PICT/3033.WardensofFaith.png"
+		},
+		"3034": {
+			"name": "The Peace Givers",
+			"flags": 32,
+			"junk": 3095004929,
+			"order": 19,
+			"file": "PICT/3034.ThePeaceGivers.png"
+		},
+		"3035": {
+			"name": "Phoenix Dawn",
+			"flags": 32,
+			"junk": 3162113793,
+			"order": 20,
+			"file": "PICT/3035.PhoenixDawn.png"
+		},
+		"3036": {
+			"name": "Suzugane",
+			"flags": 32,
+			"junk": 3229222657,
+			"order": 21,
+			"file": "PICT/3036.Suzugane.png"
+		},
+		"3038": {
+			"name": "Crystal Raiders",
+			"flags": 32,
+			"junk": 3296331521,
+			"order": 22,
+			"file": "PICT/3038.CrystalRaiders.png"
+		},
+		"3019": {
+			"name": "Ordo Illuminatis",
+			"flags": 32,
+			"junk": 3363440385,
+			"order": 23,
+			"file": "PICT/3019.OrdoIlluminatis.png"
+		},
+		"3039": {
+			"name": "Citrinitas Aegis",
+			"flags": 32,
+			"junk": 3430549249,
+			"order": 24,
+			"file": "PICT/3039.CitrinitasAegis.png"
+		},
+		"3040": {
+			"name": "The Pillars",
+			"flags": 32,
+			"junk": 3497658113,
+			"order": 25,
+			"file": "PICT/3040.ThePillars.png"
+		},
+		"3041": {
+			"name": "The Lost Souls",
+			"flags": 32,
+			"junk": 3564766977,
+			"order": 26,
+			"file": "PICT/3041.TheLostSouls.png"
+		},
+		"3027": {
+			"flags": 32,
+			"junk": 3631875841,
+			"order": 27,
+			"file": "PICT/3027.png"
+		},
+		"3023": {
+			"name": "Circle of Friends",
+			"flags": 32,
+			"junk": 3698984705,
+			"order": 28,
+			"file": "PICT/3023.CircleofFriends.png"
+		},
+		"3026": {
+			"name": "EC",
+			"flags": 32,
+			"junk": 3766093569,
+			"order": 29,
+			"file": "PICT/3026.EC.png"
+		},
+		"3017": {
+			"name": "Gestalts",
+			"flags": 32,
+			"junk": 3833202433,
+			"order": 30,
+			"file": "PICT/3017.Gestalts.png"
+		},
+		"3018": {
+			"name": "Children of the Sun",
+			"flags": 32,
+			"junk": 3900311297,
+			"order": 31,
+			"file": "PICT/3018.ChildrenoftheSun.png"
+		},
+		"3014": {
+			"flags": 32,
+			"junk": 4235855617,
+			"order": 32,
+			"file": "PICT/3014.png"
+		},
+		"3000": {
+			"flags": 32,
+			"junk": 75171585,
+			"order": 33,
+			"file": "PICT/3000.png"
+		},
+		"3024": {
+			"flags": 32,
+			"junk": 209389313,
+			"order": 34,
+			"file": "PICT/3024.png"
+		},
+		"3021": {
+			"name": "DG",
+			"flags": 32,
+			"junk": 343607041,
+			"order": 35,
+			"file": "PICT/3021.DG.png"
+		},
+		"3042": {
+			"name": "Gold of the Gods",
+			"flags": 32,
+			"junk": 410715905,
+			"order": 36,
+			"file": "PICT/3042.GoldoftheGods.png"
+		},
+		"3043": {
+			"flags": 32,
+			"junk": 544933633,
+			"order": 37,
+			"file": "PICT/3043.png"
+		},
+		"3044": {
+			"flags": 32,
+			"junk": 679151361,
+			"order": 38,
+			"file": "PICT/3044.png"
+		},
+		"3045": {
+			"flags": 32,
+			"junk": 746260225,
+			"order": 39,
+			"file": "PICT/3045.png"
+		},
+		"3046": {
+			"flags": 32,
+			"junk": 880477953,
+			"order": 40,
+			"file": "PICT/3046.png"
+		},
+		"3047": {
+			"name": "Dragon\u2019s Gate",
+			"flags": 32,
+			"junk": 1014695681,
+			"order": 41,
+			"file": "PICT/3047.DragonsGate.png"
+		},
+		"3048": {
+			"name": "Raven Shield",
+			"flags": 32,
+			"junk": 1081804545,
+			"order": 42,
+			"file": "PICT/3048.RavenShield.png"
+		},
+		"3050": {
+			"name": "Ebony Empire",
+			"flags": 32,
+			"junk": 1148913409,
+			"order": 43,
+			"file": "PICT/3050.EbonyEmpire.png"
+		},
+		"3049": {
+			"name": "Arctic Legion",
+			"flags": 32,
+			"junk": 1216022273,
+			"order": 44,
+			"file": "PICT/3049.ArcticLegion.png"
+		},
+		"3051": {
+			"name": "scamp",
+			"flags": 32,
+			"junk": 1283131137,
+			"order": 45,
+			"file": "PICT/3051.scamp.png"
+		},
+		"3052": {
+			"name": "ordo chao",
+			"flags": 32,
+			"junk": 1417348865,
+			"order": 46,
+			"file": "PICT/3052.ordochao.png"
+		},
+		"3053": {
+			"name": "The Hidden Vale",
+			"flags": 32,
+			"junk": 1551566593,
+			"order": 47,
+			"file": "PICT/3053.TheHiddenVale.png"
+		},
+		"3054": {
+			"name": "F I V E",
+			"flags": 32,
+			"junk": 1685784321,
+			"order": 49,
+			"file": "PICT/3054.FIVE.png"
+		}
+	},
+	"icns": {
+		"-16455": {
+			"order": 2,
+			"file": "icns/-16455.icns"
+		}
+	}
+}

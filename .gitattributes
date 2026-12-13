@@ -1,0 +1,23 @@
+# Release checks compare installed bytes across Windows, macOS and Linux.
+# Preserve original binary and text inputs, including mixed license file endings.
+/OberinGame/assets/** -text
+/OberinGame/serversettings/** -text
+/OberinGame/rsrc/** -text
+
+# Keep the canonical historical world normalized when editing its text files.
+"/OberinGame/serversettings/Oberin Halls/**" text eol=lf
+"/OberinGame/serversettings/Oberin Containers/**" text eol=lf
+
+# Keep Mac resource forks and archival input bytes unchanged on every host.
+*.rsrc -text
+/legacy/** -text
+
+# Source contracts and graphics summaries compare bytes across platforms.
+# Keep Windows checkouts identical to the baselines written by the tests.
+/OberinGame/src/** text=auto eol=lf
+/OberinGame/CMakeLists.txt text eol=lf
+/OberinGame/cmake/**/CMakeLists.txt text eol=lf
+/OberinGame/cmake/**/*.cmake text eol=lf
+/OberinGame/tests/oberin/snapshots/**/*.txt text eol=lf
+/OberinGame/tests/oberin/snapshots/**/*.tsv text eol=lf
+*.sh text eol=lf

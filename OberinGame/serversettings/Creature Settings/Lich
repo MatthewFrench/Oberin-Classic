@@ -1,0 +1,130 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Lich
+//*************************************************************************//
+SPEED=48;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=600;
+STRENGTH=100;
+INTELLIGENCE=250;
+DEXTERITY=100;
+ALIGNMENT=0;
+MIN_GOLD=850;
+MAX_GOLD=2200;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=TRUE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=FALSE;
+CORPSE_ID=137;
+LOCK=10;
+MIN_DAMAGE=50;
+MAX_DAMAGE=70;
+ATTACK_RANGE=1;
+ARMOR_RATING=80;
+MAGIC_RESIST=10;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=FALSE;
+UNDEAD=TRUE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=16;
+TRACKING_LEVEL=16;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=18;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=75;
+SELFHEAL_TRIGGER=200;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=3;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=420;
+
+// Spell cast chance used to be 60%!
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(1000,600,35);//FB
+#spell(1501,0,25);// chaos field
+#spell(331,450,10);// LB
+#spell(1010,0,20);//summon skells
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+#if (ENGLISH,CHASING,HUMAN) say(I will catch you!);
+#if (ENGLISH,CHASING,WIZARD) say(I will catch you!);
+#if (ENGLISH,CHASING,CLERIC) say(I will catch you!);
+#if (ENGLISH,CHASING,DRUID) say(I will catch you!);
+#if (ENGLISH,CHASING,FIGHTER) say(I will catch you!);
+#if (ENGLISH,CHASING,RANGER) say(I will catch you!);
+#if (ENGLISH,CHASING,ROGUE) say(I will catch you!);
+#if (ENGLISH,CHASING,PET) say(I will catch you!);
+
+#if (ENGLISH,RETREATING) say(Damn it all!);
+
+#if (ENGLISH,ATTACKING,HUMAN) say(You will bow before me!);
+#if (ENGLISH,ATTACKING,CLERIC) say(You will bow before me!);
+#if (ENGLISH,ATTACKING,WIZARD) say(You will bow before me!);
+#if (ENGLISH,ATTACKING,WIZARD) say(You will bow before me!);
+#if (ENGLISH,ATTACKING,FIGHTER) say(You will bow before me!);
+#if (ENGLISH,ATTACKING,PET) say(You will bow before me!);
+#if (ENGLISH,ATTACKING,PET) say(You will bow before me!);
+
+#if (ENGLISH,KILLING,HUMAN) say(Now you know real power!);
+#if (ENGLISH,KILLING,HUMAN) say(Now you know real power!);
+#if (ENGLISH,KILLING,HUMAN) say(Now you know real power!);
+#if (ENGLISH,KILLING,HUMAN) say(Now you know real power!);
+#if (ENGLISH,KILLING,HUMAN) say(Now you know real power!);
+#if (ENGLISH,KILLING,PET) say(Die!);
+
+#if (ENGLISH,HIDING,HUMAN) say(Hide? From me? You are dumber than you look.);
+
+#if (ENGLISH,JUST_HID,HUMAN) say(Ha ha ha!);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+//#inventory(352,2,5); // 2 to 5 raw steaks
+#inventory(431,0,1); // crystal skull
+//#inventory(288,1,50); // 1 in 10 gold ring
+//#inventory(34,3,4); // 3 in 4 sickle
+//#inventory(280,0,1); // 1 in 10 bolt
+#inventory(294,0,10); // 0 to 10 ginseng
+#inventory(295,0,10); // 0 to 10 lotus flowers
+#inventory(296,0,10); // 0 to 10 mandrake roots
+#inventory(297,0,10); // 0 to 10 amber
+#inventory(298,0,10); // 0 to 10 garlic
+#inventory(299,0,10); // 0 to 10 volcanic ash
+#inventory(300,0,10); // 0 to 10 poison glands
+#inventory(301,0,10); // 0 to 10 coal
+#inventory(302,0,10); // 0 to 10 electric eels
+#inventory(275,0,5); // 0 to 5 dragon teeth

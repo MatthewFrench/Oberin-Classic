@@ -1,0 +1,34 @@
+name: Bug report
+description: Report a reproducible gameplay, build or installation problem.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For vulnerabilities, use the repository's SECURITY.md reporting instructions.
+        Remove passwords, account files, email addresses, private addresses and player chat from attachments.
+  - type: textarea
+    id: environment
+    attributes:
+      label: Build and environment
+      description: Package name or commit, OS and architecture. Include Wine, Rosetta, Docker or a VM if used. For build failures, add compiler and tool versions.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Start with the smallest local setup. Mention whether a new character or world reproduces it.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: Include how often it happens and whether reconnecting changes the result.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Relevant logs or screenshots
+      description: Attach only the relevant redacted section. Do not upload a populated server directory.

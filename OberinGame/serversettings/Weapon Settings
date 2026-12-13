@@ -1,0 +1,36 @@
+//#weapon(speed,damage,durability);
+//
+// speed:  lower is faster
+// damage: higher is greater damage
+// durability: lower is less durable ... must be >0
+
+#dagger(140,15,6); // 3
+#holydagger(140,15,1);
+#blooddagger(140,100,1);
+#broadsword(180,19,6);
+#scimitar(170,17,6);
+#katana(150,18,4);
+#longsword(190,25,9);
+#club(160,18,6);
+#mace(180,22,7);
+#flail(180,25,8);
+#warhammer(190,28,9);
+#battleaxe(195,27,9);
+#stave(160,22,10);
+#spear(165,28,8);
+#sickle(170,30,7);
+#glaive(180,35,7);
+
+#shortbow(145,19,9);
+#longbow(175,22,9);
+
+#flamingsword(185,28,6);
+#frostaxe(195,28,6);
+#neptunestrident(280,50,6);
+#amberaxe(200,10,10);
+#dwarvenhandaxe(200,20,10);
+#handaxe(200,10,15);
+#pokingstick(180,75,500);// 180,100,500
+#jackskatana(120,19,10);
+#bigjackkatana(120,19,10);
+#runesword(100,50,1);

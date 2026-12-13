@@ -1,0 +1,43 @@
+// This file contains all the lighting areas
+// #lightingArea(left,top,right,bottom,type)
+// Possible type values:
+// 1: Day and night cycle  -— Gets overriden by Night Vision
+// 2: Dungeon light        -- Ignores Night Vision
+// 3: Daylight             -- Ignores Night Vision
+// 4: Night time           -- Ignores Night Vision
+// 5: Dusk                 -- Ignores Night Vision
+// 6: Dawn                 -- Ignores Night Vision
+//
+// Note!
+// Left must be smaller then Right
+// Top must be larger then Bottom
+// Boundaries ARE inclusive
+
+// MAIN MAP AREA
+#lightingArea(13,1846,1846,13,1)
+
+// Hidden peak - Path
+#lightingArea(402,1985,511,1960,1)
+// Hidden peak - Summit
+#lightingArea(600,1948,637,1921,1)
+
+// The realm between
+#lightingArea(512,1998,598,1920,1)
+
+// Neiv
+#lightingArea(1856,1145,1998,1016,1)
+
+// Hidden path
+#lightingArea(968,1980,996,1948,1)
+
+// Neiv - Wellpsring
+#lightingArea(1867,899,1947,861,1)
+
+// GM HOME
+#lightingArea(13,1986,39,1958,3)
+
+// DEMO AREA
+#lightingArea(1705,1937,1745,1923,3)
+
+// PvP
+#lightingArea(1856,1545,1986,1427,3)

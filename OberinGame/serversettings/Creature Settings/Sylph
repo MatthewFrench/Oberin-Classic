@@ -1,0 +1,122 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Sylph
+//*************************************************************************//
+SPEED=31;
+DOMAIN=3;
+MOBILE=TRUE;
+HIT_POINTS=80;
+STRENGTH=40;
+INTELLIGENCE=90;
+DEXTERITY=90;
+ALIGNMENT=0;
+MIN_GOLD=1;
+MAX_GOLD=3;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=TRUE;
+CORPSE_ID=238;
+LOCK=0;
+MIN_DAMAGE=1;
+MAX_DAMAGE=5;
+ATTACK_RANGE=3;
+ARMOR_RATING=20;
+MAGIC_RESIST=45;
+POISONOUS=1;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=FALSE;
+VEG_EATER=TRUE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=7;
+TRACKING_LEVEL=5;
+TAMING_LEVEL=10;
+SIZE=0;
+MAGERY_LEVEL=7;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=100;
+SELFHEAL_TRIGGER=20;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=2;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=560;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(3007,0,15); // Creature Teleport
+#spell(339,125,25);  // Explosion
+#spell(330,125,20);  // Poison
+#spell(337,125,10);  // Disorient
+#spell(338,125,10);  // Paralyze
+#spell(3005,125,20); // Silence
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+#if (ENGLISH,ATTACKING,HUMAN) say(Vile human!);
+#if (ENGLISH,ATTACKING,HUMAN) say(Leave now or suffer the consequences!);
+#if (ENGLISH,ATTACKING,HUMAN) say(The forest will feast on your corpse!);
+#if (ENGLISH,ATTACKING,HUMAN) say(Get back, foul beast!);
+#if (ENGLISH,ATTACKING,HUMAN) say(DIE!);
+#if (ENGLISH,ATTACKING,CLERIC) say(Your time has come!);
+#if (ENGLISH,ATTACKING,CLERIC) say(Die, weakling!);
+#if (ENGLISH,ATTACKING,ROGUE) say(Devious coward! I shall end you.);
+#if (ENGLISH,ATTACKING,ROGUE) say(Conniving beast!);
+#if (ENGLISH,ATTACKING,WIZARD) say(I shall silence you for good!);
+#if (ENGLISH,ATTACKING,WIZARD) say(Hideous mage!);
+#if (ENGLISH,ATTACKING,FIGHTER) say(Your murderous days are over!);
+#if (ENGLISH,ATTACKING,FIGHTER) say(Brigand!);
+#if (ENGLISH,ATTACKING,RANGER) say(Run while you can, wretch!);
+#if (ENGLISH,ATTACKING,RANGER) say(Insolent cur!);
+#if (ENGLISH,ATTACKING,PET) say(Foolish beast!);
+#if (ENGLISH,ATTACKING,PET) say(Let us end your suffering.);
+#if (ENGLISH,ATTACKING,DRUID) say(Traitor!);
+#if (ENGLISH,ATTACKING,DRUID) say(Prepare to die, fiend!);
+#if (ENGLISH,RETREATING) say(You won't get away with this!);
+#if (ENGLISH,RETREATING) say(I'll be back!);
+#if (ENGLISH,RETREATING) say(Insufferable lout!);
+#if (ENGLISH,RETREATING) say(Curses!);
+
+#if (ENGLISH,CHASING,HUMAN) say(You will never escape, worm!);
+#if (ENGLISH,CHASING,HUMAN) say(We will devour you!);
+#if (ENGLISH,CHASING,HUMAN) say(Run, you fool!);
+
+#if (ENGLISH,KILLING,HUMAN) say(You were foolish to come here.);
+#if (ENGLISH,KILLING,HUMAN) say(Sleep now, wretched beast.);
+#if (ENGLISH,KILLING,HUMAN) say(You will oppress these woods no more!);
+
+#if (ENGLISH,HIDING,HUMAN) say(You only prolong your suffering, scum!);
+
+#if (ENGLISH,JUST_HID,HUMAN) say(Hahahaha!);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(880,0,1); // Sylph Dust

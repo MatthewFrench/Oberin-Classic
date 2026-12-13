@@ -1,0 +1,131 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Ancient Ice Dragon
+//*************************************************************************//
+SPEED=57;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=1200;
+STRENGTH=210;
+INTELLIGENCE=200;
+DEXTERITY=50;
+ALIGNMENT=0;
+MIN_GOLD=10000;
+MAX_GOLD=30000;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=TRUE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=TRUE;
+CORPSE_ID=135;
+LOCK=11;
+MIN_DAMAGE=195;
+MAX_DAMAGE=510;
+ATTACK_RANGE=3;
+ARMOR_RATING=82;
+MAGIC_RESIST=20;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=18;
+TRACKING_LEVEL=18;
+TAMING_LEVEL=101;
+SIZE=3;
+MAGERY_LEVEL=6;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=3;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=540;
+
+// Spell cast chance used to be 40%
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(1503,1000,30); // ice filed spell
+#spell(1013,1000,20); // summon ice draco 
+#spell(1016,1000,50); // ice splash
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+#if (ENGLISH,CHASING,HUMAN) say(You cannot run long human, I shall make sure of that.);
+#if (ENGLISH,CHASING,HUMAN) say(That deathly shiver running through your spine is not just fear, human.);
+#if (ENGLISH,CHASING,HUMAN) say(Return and fight before I freeze you to the spot!);
+#if (ENGLISH,CHASING,HUMAN) say(Your decision to flee is both wise and foolish.);
+#if (ENGLISH,CHASING,WIZARD) say(You like paralysis wizard? Let me teach you what I know of it!);
+#if (ENGLISH,CHASING,CLERIC) say(Your puny legs will soon succumb to the cold.);
+#if (ENGLISH,CHASING,DRUID) say(Perhaps you should calm yourself, druid, you seem scared.);
+#if (ENGLISH,CHASING,FIGHTER) say(Has my breath quenched the fire in your heart, fighter?);
+#if (ENGLISH,CHASING,RANGER) say(A pity for you that you did not see me before it was too late.);
+#if (ENGLISH,CHASING,ROGUE) say(Your fear of me overcomes your lust for gold then?);
+#if (ENGLISH,CHASING,PET) say(This creature's blood shall be as ice!);
+
+#if (ENGLISH,RETREATING) say(I'm cold... and there are wolves after me.);
+#if (ENGLISH,RETREATING) say(I'm going to bed with an iced water bottle!)
+
+
+#if (ENGLISH,ATTACKING,HUMAN) say(Watch my children, as I show you how this is done.);
+#if (ENGLISH,ATTACKING,HUMAN) say(Let me put you out of your misery.);
+#if (ENGLISH,ATTACKING,HUMAN) say(It is the end for you now!);
+#if (ENGLISH,ATTACKING,CLERIC) say(When you reach the other side tell them who sent you.);
+#if (ENGLISH,ATTACKING,WIZARD) say(At least the wizards of my youth put up some resistance, you are pathetic.);
+#if (ENGLISH,ATTACKING,DRUID) say(You have only provoked my ire, druid. Now feel it.);
+#if (ENGLISH,ATTACKING,FIGHTER) say(I had not expected a challenge, and yet still you disappoint me.);
+#if (ENGLISH,ATTACKING,RANGER) say(You should have stayed in the woods, this is my domain!);
+#if (ENGLISH,ATTACKING,ROGUE) say(I can tell you are not used to fighting face to face, and now you will never have the chance to learn.);
+#if (ENGLISH,ATTACKING,PET) say(When I am finished with this pathetic thing it will be your turn.);
+
+#if (ENGLISH,KILLING,HUMAN) say(It is done.);
+#if (ENGLISH,KILLING,HUMAN) say(You should be honoured that one such as I took your life.);
+#if (ENGLISH,KILLING,HUMAN) say(Taste the chill of death!);
+#if (ENGLISH,KILLING,HUMAN) say(The Grey world takes you.);
+#if (ENGLISH,KILLING,HUMAN) say(Do not be concerned, you would have died in a few decades anyway.);
+#if (ENGLISH,KILLING,PET) say(One less distraction...);
+#if (ENGLISH,KILLING,PET) say(Feast on this, my children.);
+
+#if (ENGLISH,HIDING,HUMAN) say(I can see your breath on the air, human.);
+#if (ENGLISH,HIDING,HUMAN) say(The sound of your teeth betrays you.);
+#if (ENGLISH,HIDING,HUMAN) say(I can wait you out, trust me on it.);
+
+#if (ENGLISH,JUST_HID,HUMAN) say(A coward's way out.);
+#if (ENGLISH,JUST_HID,HUMAN) say(I will not take long to find you.);
+#if (ENGLISH,JUST_HID,HUMAN) say(At least now I no longer have to look at you.);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(352,24,38); // raw steaks
+#inventory(275,20,28); // dragon teeth
+#inventory(379,28,42); // dragon scales
+#inventory(516,0,1); //dragon egg

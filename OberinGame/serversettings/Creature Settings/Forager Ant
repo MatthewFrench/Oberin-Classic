@@ -1,0 +1,91 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Forager Ant
+//*************************************************************************//
+SPEED=65;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=30;
+STRENGTH=20;
+INTELLIGENCE=30;
+DEXTERITY=50;
+ALIGNMENT=0;
+MIN_GOLD=8;
+MAX_GOLD=19;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=TRUE;
+CORPSE_ID=38;
+LOCK=0;
+MIN_DAMAGE=3;
+MAX_DAMAGE=6;
+ATTACK_RANGE=1;
+ARMOR_RATING=15;
+MAGIC_RESIST=100;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=FALSE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=2;
+TRACKING_LEVEL=2;
+TAMING_LEVEL=2;
+SIZE=0;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(352,1,1); // 1 raw steak
+#inventory(387,0,2);
+#inventory(294,0,2);
+#inventory(295,0,2);
+#inventory(291,0,2);
+#inventory(387,0,2);
+#inventory(388,0,2);
+#inventory(389,0,2);
+#inventory(390,0,2);
+#inventory(391,0,2);
+#inventory(681,0,1);

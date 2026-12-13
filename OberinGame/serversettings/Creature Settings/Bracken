@@ -1,0 +1,97 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Bracken
+//*************************************************************************//
+SPEED=320;
+DOMAIN=1;
+MOBILE=FALSE;
+HIT_POINTS=150;
+STRENGTH=100;
+INTELLIGENCE=150;
+DEXTERITY=20;
+ALIGNMENT=0;
+MIN_GOLD=22;
+MAX_GOLD=75;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=FALSE;
+CORPSE_ID=13;
+LOCK=0;
+MIN_DAMAGE=8;
+MAX_DAMAGE=22;
+ATTACK_RANGE=5;
+ARMOR_RATING=30;
+MAGIC_RESIST=20;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=8;
+TRACKING_LEVEL=8;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=8;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=65; // was 98, code said default was 33 (Bobley)
+SELFHEAL_TRIGGER=26;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=2;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=520;
+
+//********************//
+// SPELL LIST (Updated 29/05/2020 on test server)
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(331,220,40); // lightning bolt
+#spell(339,180,30); // explosion
+#spell(330,150,10); // poison
+#spell(338,180,10); // paralyze
+#spell(1018,150,10); // Entangle
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(258,2,6); // 12 to 18 logs
+#inventory(275,0,1); // 0 to 1 dragon teeth
+#inventory(294,0,5); // 0 to 5 ginseng
+#inventory(295,0,5); // 0 to 5 lotus flowers
+#inventory(296,0,5); // 0 to 5 mandrake roots
+#inventory(297,0,10); // 0 to 20 amber
+#inventory(298,0,5); // 0 to 5 garlic
+#inventory(299,0,5); // 0 to 5 volcanic ash
+#inventory(300,0,5); // 0 to 5 poison glands
+#inventory(301,0,5); // 0 to 5 coal
+#inventory(302,0,5); // 0 to 5 electric eels
+#inventory(557,0,3); //bracken roots

@@ -1,0 +1,6756 @@
+//#chest(row, col, goldmin, goldmax);
+
+//#lock(levelmin, levelmax, % chance to be locked);
+//#trap(levelmin, levelmax, % chance to be trapped);
+//#item(ID, countmin, countmax, % chance to be spawned, gm(254) or not(127));
+
+//#endchest;
+
+//#chest(,,,);
+//#lock(,,;
+//#trap(,,);
+//#item(,,,,);
+//#endchest;
+
+//************************************************************************
+
+//START Crausaar's Descent @Cave Black Dragon Oberin City
+
+//Charnath
+
+//Dragon Chest - low chance GM Black Plate
+#chest(779,1972,1000,5000);
+#lock(8,13,100);
+#trap(5,15,80);
+#item(57,1,1,3,254); //GM Black Plate Breast
+#item(63,1,1,3,254); //GM Black Plate Legs
+#item(86,1,1,3,254); //GM Black Plate Arms
+#item(88,1,1,3,254); //GM Black Plate Gauntlets
+#item(91,1,1,3,254); //GM Black Closed Plate Helmet
+#item(214,1,1,3,254); //GM Black Metal Shield
+#item(698,25,50,75,127); //Black Ferrite
+#endchest;
+
+//Side One KoS SBoP Fighter Ranger
+#chest(796,1957,100,2500);
+#lock(5,12,100);
+#trap(5,12,90);
+#item(96,1,1,20,127); //Katana of Speed KoS 
+#item(96,1,1,5,254); //GM Katana of Seed GMKoS
+#item(134,1,1,20,127); //Short Bow of Power GBoP
+#item(134,1,1,5,254); //GM Short Bow of Power GMSBoP
+#endchest;
+
+//Side Two RoLH DoP Druid Rogue
+#chest(796,1964,100,2500);
+#lock(5,12,100);
+#trap(5,12,90);
+#item(436,1,1,20,127); //Ring of Lesser Heal RoLH
+#item(436,1,1,5,254); //GM Ring of Lesser Heal GMRoLH
+#item(115,1,1,20,127); //Dagger of Power DoP
+#item(115,1,1,5,254); //GM Dagger of Power GMDoP
+#endchest;
+
+//Side Three
+//LMR Silver Dagger Wiz Cle
+#chest(796,1972,100,2500);
+#lock(5,12,100);
+#trap(5,12,90);
+#item(597,1,1,20,127); //Lesser Mana Ring LMR
+#item(597,1,1,5,254); //GM Lesser Mana Ring GMLMR
+#item(117,1,1,20,127); //Silver Dagger
+#item(117,1,1,5,254); //GM Silver Dagger
+#endchest;
+
+//Lich Chest
+#chest(760,1924,100,2500);
+#lock(8,12,100);
+#trap(8,14,100);
+#item(275,5,25,35,127); //Dragon Tooth DT
+#item(299,15,50,75,127); //Volcanic Ash VA
+#item(300,15,50,75,127); //Poison GlandPG
+#item(301,20,75,75,127); //Piece of Coal
+#item(302,20,75,75,127); //Electric Eel
+#item(576,1,1,15,127); //Pure Crystal Ring PCR
+#item(385,1,1,10,127); //Ancient Tome
+#endchest;
+
+//bank chests 4
+//grey
+#chest(784,1906,500,2500);
+#lock(7,12,100);
+#trap(9,15,100);
+#item(170,1,1,10,127); //Grey Robe of Protection Grey RoP Gray Robe of Protection Gray RoP
+#item(179,1,1,10,127); //Grey Robe of Resistance Grey RoP Gray Robe of Protection Gray RoR
+#item(286,1,1,10,127); //Crystal Ring
+#endchest;
+
+//black
+#chest(774,1906,500,2500);
+#lock(7,12,100);
+#trap(9,15,100);
+#item(175,1,1,10,127); //Black Robe of Protection Black RoP
+#item(184,1,1,10,127); //Black Robe of Resistance Black RoR
+#item(288,1,1,10,127); //Gold Ring
+#endchest;
+
+//red
+#chest(784,1892,500,2500);
+#lock(7,12,100);
+#trap(9,15,100);
+#item(172,1,1,10,127); //Red Robe of Protection Red RoP
+#item(181,1,1,10,127); //Red Robe of Resistance Red RoR
+#item(289,1,1,10,127); //Silver Ring
+#endchest;
+
+//purple
+#chest(774,1892,500,2500);
+#lock(7,12,100);
+#trap(9,15,100);
+#item(177,1,1,10,127); //Purple Robe of Protection Purple RoP
+#item(186,1,1,10,127); //Purple Robe of Resistance Purple RoR
+#item(287,1,1,10,127); //Platinum Ring
+#endchest;
+
+//temple 1
+//#chest(719,1869,100,500);
+//#lock(5,10,50);
+//#trap(7,12,50);
+//#item(294,50,100,80,127); Ginseng
+//#item(295,50,100,80,127); Lotus Flower
+//#endchest;
+
+//temple 2
+//#chest(719,1865,100,500);
+//#lock(5,10,50);
+//#trap(7,12,50);
+//#item(294,50,100,80,127); Ginseng
+//#item(295,50,100,80,127); Lotus Flower
+//#endchest;
+
+//Ash Spawn (not in box)
+#chest(718,1933,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(299,1,1,5,127); //Volcanic Ash VA
+#endchest;
+
+//Ash Spawn (not in box)
+#chest(714,1938,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(299,1,1,5,127); //Volcanic Ash VA
+#endchest;
+
+//Ash Spawn (not in box)
+#chest(718,1939,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(299,1,1,5,127); //Volcanic Ash VA
+#endchest;
+
+//Ash Spawn (not in box)
+#chest(715,1941,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(299,1,1,5,127); //Volcanic Ash VA
+#endchest;
+
+//Ash Spawn (not in box)
+#chest(720,1933,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(299,1,1,5,127); //Volcanic Ash VA
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(781,1899,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(782,1899,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(777,1899,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(776,1899,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(779,1896,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(779,1897,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(779,1902,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//Bank Chest - Something for the Rogues
+#chest(779,1901,100,500);
+#lock(5,10,100);
+#trap(7,13,100);
+//#item(,,,,);
+#endchest;
+
+//^add something small to these later - C
+
+//Need to leave dungeon
+
+//Pure Crystal (not in box)
+#chest(779,1898,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(450,5,10,80,127); //Pure Blue Crystal PBC
+#endchest;
+
+//Pure Crystal (not in box)
+#chest(779,1899,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(451,5,10,80,127); //Pure Red Crystal PRC
+#endchest;
+
+//Pure Crystal (not in box)
+#chest(778,1899,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(453,5,10,80,127); //Pure Orange Crystal POC
+#endchest;
+
+//Pure Crystal (not in box)
+#chest(780,1899,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(454,5,10,80,127); //Pure Green Crystal PGC
+#endchest;
+
+//Pure Crystal (not in box)
+#chest(779,1900,0,0);
+#lock(0,0,0);
+#trap(0,0,0);
+#item(455,5,10,80,127); //Pure Purple Crystal PPC
+#endchest;
+
+//Charnath^
+
+//END Crausaar's Descent
+
+//************************************************************************
+
+//START Misc.
+
+// Memorial Island - Dennst Candles
+#chest(459,1786,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(764,1,1,100,127); //Candle
+#endchest;
+
+#chest(470,1772,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(764,1,1,100,127); //Candle
+#endchest;
+
+#chest(459,1774,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(764,1,1,100,127); //Candle
+#endchest;
+
+#chest(469,1793,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(764,1,1,100,127); //Candle
+#endchest;
+
+#chest(476,1779,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(764,1,1,100,127); //Candle
+#endchest;
+
+// CHESTS - TWEAKS 2020-03-10
+// Brigobaen Candle - Theologian and Spiritual Director Johanna
+#chest(1971,365,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(764,1,1,100,127); //Candle
+#endchest;
+
+//Public Chests
+
+//PvP island
+//#chest(1453,1968,0,0);
+//#item(683,30,50,100,127); //Flatbread//
+//#endchest;
+
+
+//GM Home
+//#chest(1983,26,2000,5000);
+//#lock(1,5,50);
+//#trap(1,5,50);
+//#item(362,1,20,100,127); //Full Heal Potions FHP
+//#item(299,5000,5000,100,127); //Volcanic Ash
+//#endchest;
+
+//GM Home
+//#chest(1984,27,1,1000);
+//#lock(0,0,0);
+//#trap(0,0,0);
+//#item(410,10,10,100,127); //Candy
+//#endchest;
+
+//temp Raft next to Foehan
+//#chest(1000,1000,1,2);
+//#lock(1,2,100);
+//#trap(1,2,100);
+//#item(341,0,1,5,127); //Raft
+//#endchest;
+
+// TEMP - "Arena" AKA "GM Jail"
+// #chest(1974,545,1,100);
+// #lock(1,1,100);
+// #trap(1,12,100);
+// #item(361,5,10,100,127); //100% chance of 5-10 Greater Heal Potion GHP
+// #item(363,1,5,50,127); //50% chance of 1-5 Greater Detoxify Potion GDP
+// #item(365,1,5,25,127); //25% chance of 1-5 Invisibility Potion InvP
+// #endchest;
+
+//uwcaves //cannot be accessed, mention if this gets opened
+//Underwater Caves
+//#chest(1883,839,500,2000);
+//#lock(5,9,100);
+//#trap(5,9,100);
+//#item(733,1,2,100,127); //Small Sea Shell
+//#item(575,1,1,10,127); //Tarnished Necklace
+//#item(180,1,1,3,127); //Light Blue Robe of Resistance
+//#item(176,1,1,3,127); //Green Robe of Protection 
+//#item(196,0,1,1,127); //Neptune's Trident .5%
+//#endchest; //
+
+//END Misc.
+
+//************************************************************************
+
+//START Misc. Caves and Small Places
+
+// batcave (Spider Cave)
+#chest(1868,707,500,1200);
+#lock(6,7,100);
+#trap(4,5,100);
+#item(275,1,5,50,127); //Dragon Tooth DT
+#item(139,1,1,10,127); //Silver Battle Axe
+#item(191,1,1,10,127); //Amber Axe AA
+#endchest;
+
+// Crate
+#chest(1867,706,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(35,1,1,10,127); //Club
+#endchest;
+
+// Crate
+#chest(1868,706,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,10,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(1869,706,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(274,2,20,10,127); //Bottle of Poison
+#endchest;
+
+// Crate
+#chest(1867,707,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(1869,707,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+//START Andris Cave (Pixie Cave)
+
+#chest(614,1980,100,300);
+#lock(5,7,100);
+#trap(3,7,100);
+#item(299,10,20,80,127); //Volcanic Ash VA
+#item(124,1,1,10,127); //Sickle of Speed 10%
+#endchest;
+
+//The love you gave me, nothing else can save me…
+#chest(621,1980,200,500);
+#lock(3,6,100);
+#trap(3,6,100);
+#item(283,1,10,50,127); //Lesser Mana Potion LMP
+#item(121,1,1,10,127); //Stave of Speed SoS 10%
+#endchest;
+
+#chest(621,1964,200,500);
+#lock(3,6,100);
+#trap(3,6,100);
+#item(361,1,5,50,127); //Greater Heal Potion GHP
+#item(127,1,1,10,127); //Club of Durability CoD 10%
+#endchest;
+
+#chest(633,1964,200,500);
+#lock(3,6,100);
+#trap(3,6,100);
+#item(363,1,5,50,127); //Greater Detoxify Potion GDP
+#item(194,1,1,10,127); //Centaur Mining Axe CMA 10%
+#endchest;
+
+// Crate
+#chest(621,1981,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(682,1,1,10,127); //Candied Apple
+#endchest;
+
+// Crate
+#chest(621,1979,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(651,2,6,10,127); //Andris Champagne
+#endchest;
+
+// Crate
+#chest(614,1979,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(614,1978,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(621,1963,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(620,1964,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(685,2,6,10,127); //Mug of Mead
+#endchest;
+
+// Crate
+#chest(634,1964,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,2,6,10,127); //Night Vision Potion NV
+#endchest;
+
+// Crate
+#chest(632,1964,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+//END Andris CAve
+
+//Bear chest
+#chest(1946,1450,500,1000);
+#lock(6,6,100);
+#trap(5,6,100);
+#item(698,20,30,100,127); //Black Ferrite
+#item(128,1,1,5,127); //Clup of Power CoP
+#item(193,1,1,5,127); //Flaming Sword FS
+// #item(439,1,1,5,127); //Lesser Protection Ring LPR
+#item(161,1,1,5,127); //War Hammer of Power WHoP
+#item(171,1,1,10,127); //Light Blue Robe of Protection Light Blue RoP
+#endchest;
+
+// Crate
+#chest(1869,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1870,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(311,2,5,10,127); //Fur
+#endchest;
+
+// Crate
+#chest(1871,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,2,5,10,127); //Ferrite
+#endchest;
+
+// Crate
+#chest(1872,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,2,5,10,127); //Log
+#endchest;
+
+// Crate
+#chest(1873,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(373,2,5,10,127); //Bundle of Kindling
+#endchest;
+
+// Crate
+#chest(1874,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1913,1436,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(350,1,1,10,127); //Leather Belt
+#endchest;
+
+// Crate
+#chest(1913,1437,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(41,1,1,10,127); //Spear
+#endchest;
+
+// Crate
+#chest(1913,1438,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(387,2,20,10,127); //Green Crystal
+#endchest;
+
+// Crate
+#chest(1914,1436,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(29,1,1,10,127); //Broad Sword
+#endchest;
+
+// Crate
+#chest(1914,1437,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(279,25,100,10,127); //Arrow
+#endchest;
+
+// Crate
+#chest(1914,1438,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1900,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1900,1436,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GDP
+#endchest;
+
+// Crate
+#chest(1900,1437,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake Root
+#endchest;
+
+// Crate
+#chest(1901,1435,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1901,1436,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1901,1437,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(1945,1450,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(302,25,100,10,127); //Electric Eel
+#endchest;
+
+// Crate
+#chest(1945,1451,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(300,25,100,5,127); //Poison Gland PG
+#endchest;
+
+// Crate
+#chest(1945,1452,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,5,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(1946,1451,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(275,2,5,5,127); //Dragon Tooth DT
+#endchest;
+
+// Crate
+#chest(1946,1452,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1957,1438,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1957,1439,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(689,2,5,10,127); //Port Gast Moonshine
+#endchest;
+
+// Crate
+#chest(1957,1440,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(267,2,5,10,127); //Dried Trout
+#endchest;
+
+// Crate
+#chest(1958,1438,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1958,1439,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,2,20,10,127); //Bandage
+#endchest;
+
+// Crate
+#chest(1958,1440,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(416,2,20,10,127); //Black Crystal
+#endchest;
+
+//END Bear
+
+//Abandoned Black Hand Hideout beneath Bear Den 5 aka Camp 13
+#chest(1948,1398,500,3000);
+#lock(6,6,100);
+#trap(4,6,100);
+#item(76,1,2,100,127); // 100% chance of 1 to 5 Blacksmith Hammers
+#item(45,1,2,100,127); // 100% chance of 1 to 5 Woodworking Tools
+#item(44,1,2,75,127); // 75% chance of 1 to 5 Mining Axes
+#item(39,1,2,75,127); // 75% chance of 1 to 5 Hand Axes
+#item(372,5,20,75,127); // 75% chance of 5 to 20 Ingots
+#item(278,5,20,75,127); // 75% chance of 5 to 20 Boards
+#item(699,5,10,75,127); // 75% chance of 5 to 10 Black Ingots
+#item(141,1,1,1,127); // 1% chance of a Hand Axe of Durability HAoD
+#item(142,1,1,1,127); // 1% chance of a Hand Axe of Power HAoP
+#item(143,1,1,1,127); // 1% chance of a Hand Axe of Speed HAoS
+#item(361,1,10,100,127); // 1 to 10 Greater Heal Potion GHP
+#item(363,1,10,100,127); // 1 to 10 Greater Detoxify Potion GDP
+#item(806,1,10,100,127); // 1 to 10 Greater Mana Potion GMP
+#item(365,1,10,100,127); // 1 to 10 Invisibility Potion InvP
+#endchest;
+
+//End Abandoned House
+
+//Watering Hole //No PG until Charnath noticed
+#chest(1533,1131,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(297,15,100,35,127); //25% chance of Amber
+#item(275,1,2,10,127); //10% chance of 1-2 Dragon Tooth DT
+#item(302,15,50,35,127); //25% chance of Electric Eel
+#item(298,15,100,35,127); //25% chance of Garlic
+#item(294,15,100,35,127); //25% chance of Ginseng
+#item(295,15,100,35,127); //25% chance of Lotus Flower
+#item(296,15,100,35,127); //25% chance of Mandrake Root
+#item(301,15,100,35,127); //25% chance of Piece of Coal
+#item(299,15,100,10,127); //10% chance of Volcanic Ash VA
+#item(300,15,100,10,127); //10% chance of Poison Gland PG
+#item(572,1,1,1,127); //1% chance of 1 Nevia Flower
+#endchest;
+
+//Eucalyptus Grove - Zaedrem Hollow
+#chest(1086,1222,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(361,5,15,90,127); //Greater Heal Potion GHP
+#item(363,5,15,90,127); //Greater Detoxify Potion GDP
+#item(806,5,15,90,127); //Greater Mana Potion GMP
+#item(365,5,15,90,127); //Invisibility Potion InvP
+#item(294,1,100,90,127); //Ginseng
+#item(302,1,50,90,127); //Electric Eel
+#item(275,1,2,10,127); //10% chance of 1-2 Dragon Tooth DT
+#endchest;
+
+//Rellia's Cave (Mercenary's Cave) - Zaedrem Workshop
+#chest(1293,1969,1,100);
+#lock(1,5,100);
+#trap(8,12,100);
+#item(273,1,20,50,127); //50% chance of 1-20 Packs of Nails
+#item(274,1,20,25,127); //25% chance of 1-20 Bottles of Poison BoP
+#item(372,1,20,25,127); //25% chance of 1-20 Ingots
+#item(299,15,50,90,127); //Volcanic Ash VA
+#item(300,15,50,90,127); //Poison Glands PG
+#item(361,5,15,90,127); //Greater Heal Potion GHP
+#item(363,5,15,90,127); //Greater Detoxify Potion GDP
+#item(806,5,15,90,127); //Greater Mana Potion GMP
+#item(365,5,15,90,127); //Invisibility Potion InvP
+#item(275,1,2,50,127); //50% chance of 1-2 Dragon Tooth DT
+#endchest;
+
+//Poked Eye Eye Cult - Chest with Tiny Chances of Neat Things - Near Trince
+#chest(1975,1356,1,4000);
+#lock(1,2,100);
+#trap(1,12,100);
+#item(180,1,1,2,127); //2% chance of 1 Light Blue Robe of Resistance Light Blue RoR
+#item(171,1,1,2,127); //2% chance of 1 Light Blue Robe of Protection Light Blue RoP
+#item(698,20,30,20,127); //Black Ferrite
+#item(263,40,50,15,127); //40-50 Ferrite
+#item(258,40,50,15,127); //Logs
+#item(151,1,1,2,254); //2% chance of 1 GM Poison Glaive GMPG
+#item(361,5,15,50,127); //Greater Heal Potion GHP
+#item(363,5,15,50,127); //Greater Detoxify Potion GDP
+#item(806,5,15,25,127); //Greater Mana Potion GMP
+#item(365,5,15,50,127); //Invisibility Potion InvP
+#endchest;
+
+//Forgetown - Outpost B
+#chest(547,644,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(361,5,10,50,127); //Greater Heal Potion GHP
+#item(363,5,10,50,127); //Greater Detoxify Potion GDP
+#item(806,5,10,25,127); //Greater Mana Potion GMP
+#item(365,5,10,50,127); //Invisibility Potion InvP
+#item(294,1,50,25,127); //25% chance of 1-50 Ginseng
+#item(297,1,50,25,127); //25% chance of 1-50 Amber
+#item(301,1,50,25,127); //25% chance of 1-50 Coal
+#item(302,1,25,25,127); //25% chance of 1-25 Electric Eel
+#item(275,1,2,10,127); //10% chance of 1-2 Dragon Tooth DT
+#endchest;
+
+//Grave in the Hollow - Lotus Flower
+#chest(960,844,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(295,1,12,100,127); //Lotus Flower
+#endchest;
+
+// Wraith Nest
+// Crate
+#chest(1290,1912,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(378,2,20,50,127); //Skulls
+#endchest;
+
+// Crate
+#chest(1291,1912,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(151,1,1,50,254); //GM Poison Glaive
+#endchest;
+
+// Crate
+#chest(1289,1912,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(550,2,5,50,127); //Infused Pure Black Crystal
+#endchest;
+
+//END Misc. Caves and Small Places
+
+//************************************************************************
+
+//START Nystral's Tower
+
+//Nystral's Tower Chests
+
+//Level 7 -
+
+#chest(1977,1315,100,200);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(388,0,5,100,127); //Red Crystal
+#endchest;
+
+//Level6-Library
+
+#chest(1938,1318,500,1000);//stacks
+#lock(12,13,100);
+#trap(10,13,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(362,0,3,50,127); //Full Heal Potion FHP
+#item(591,1,1,20,127); //Ring of Strength RoS
+#endchest;
+
+#chest(1924,1323,500,2000);//square
+#lock(11,11,100);
+#trap(10,14,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(362,0,3,50,127); //Full Heal Potion FHP
+#item(598,1,1,20,127); //Ring of Shadow RoS
+#endchest;
+
+#chest(1924,1324,500,1000);//square
+#lock(11,13,100);
+#trap(10,14,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(362,0,3,50,127); //Full Heal Potion FHP
+#item(596,1,1,20,127); //Ring of Brute Strength RoBS
+#endchest;
+
+#chest(1923,1333,500,1000);//hallofchests
+#lock(14,14,100);
+#trap(14,14,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(362,0,3,50,127); //Full Heal Potion FHP
+#item(698,5,10,80,127); //Black Ferrite
+#item(597,1,1,20,127); //Lesser Mana Ring LMR
+#item(362,1,1,10,127); //Dagger of Speed DoS
+#endchest;
+
+// Crate
+#chest(1945,1334,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(364,5,10,10,127); //Full Detoxify Potion FDP
+#endchest;
+
+// Crate
+#chest(1945,1333,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(362,5,10,10,127); //Full Heal Potion FHP
+#endchest;
+
+// Crate
+#chest(1945,1332,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1945,1331,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1945,1330,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1945,1329,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+//Level5-StarHallways
+
+#chest(1892,1288,350,1200);//edracoroom
+#lock(10,12,100);
+#trap(10,12,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(698,2,10,80,127);//Black Ferrite
+#item(676,1,1,20,127);//Pure Crystal Ring PCR
+#endchest;
+
+#chest(1878,1288,350,1200);//edracoroom
+#lock(8,9,100);
+#trap(8,9,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(134,1,1,20,127); //Short Bow of Power SBoP
+#item(698,2,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1883,1251,350,2200);//wdracoroom
+#lock(8,9,100);
+#trap(8,9,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(590,0,10,20,127);  //Explosive Dust ED
+#item(188,1,1,20,127); //Dwarven Hand Axe DHA
+#item(698,2,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1885,1251,350,1200);//wdracoroom
+#lock(8,9,100);
+#trap(8,9,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(177,1,1,20,127); //Purple Robe of Protection Purple RoP
+#item(576,1,1,20,127); //Pure Crystal Ring PCR
+#item(698,2,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1903,1263,350,1200);//ndragonarea
+#lock(9,10,100);
+#trap(9,10,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(576,0,1,20,127); //Pure Crystal Ring PCR
+#item(698,2,10,80,127); //Black Ferrite
+#item(385,1,1,30,127); //Ancient Tome
+#endchest;
+
+#chest(1902,1263,350,1200);//ndragonarea
+#lock(10,12,100);
+#trap(9,11,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(101,1,1,5,127); //Long Sword of Speed LoS audited from LBoS
+#item(166,1,1,5,127); //Holy Dagger HD
+#item(117,1,1,30,127); //Silver Dagger audited from Silver Spear
+#item(698,2,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1869,1276,350,1200);//sdragonarea
+#lock(9,10,100);
+#trap(9,10,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(172,1,1,30,127); //Red Robe of Protection Red RoP
+#item(698,2,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1868,1278,350,1200);//sdragonarea
+#lock(10,12,100);
+#trap(10,12,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(123,1,1,20,127); //Sickle of Power
+#item(698,2,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1868,1267,350,1200);//sroom
+#lock(7,8,100);
+#trap(7,9,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(362,0,3,80,127); //Full Heal Potion FHP
+#item(698,5,10,80,127); //Black Ferrite
+#endchest;
+
+#chest(1871,1267,350,1200);//sroom
+#lock(7,8,100);
+#trap(7,9,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(698,5,10,80,127); //Black Ferrite
+#item(575,1,1,20,127); //Tarnished Necklace
+#endchest;
+
+#chest(1904,1269,0,0); //temple room
+#lock(1,3,5);
+#trap(1,1,5);
+#item(294,7,12,100,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1904,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(384,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1903,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(384,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1902,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(302,25,100,10,127); //Electric Eel
+#endchest;
+
+// Crate
+#chest(1901,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(1900,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(1899,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(300,25,100,10,127); //Poison Gland
+#endchest;
+
+// Crate
+#chest(1898,1273,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,10,127); //Volcanic Ash
+#endchest;
+
+//Level4-PixieLand
+
+#chest(1882,1346,350,700);
+#lock(6,8,100);
+#trap(6,8,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(361,0,3,100,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1895,1334,350,700);
+#lock(8,8,100);
+#trap(7,8,100);
+#item(388,0,5,80,127); //Red Crystal
+#item(575,1,1,10,127); //Tarnished Necklace
+#endchest;
+
+#chest(1878,1327,350,700);
+#lock(8,9,100);
+#trap(6,9,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(600,1,1,5,127); //Essence of Durability EoD
+#endchest;
+
+#chest(1882,1347,350,700);
+#lock(8,8,100);
+#trap(6,9,100);
+#item(388,0,5,80,127); //Red Crystal
+#item(181,1,1,20,127); //Red Robe of Resistance Red RoR audited from Sack of Spice
+#item(299,10,25,25,127); //Volcanic Ash VA
+#endchest;
+
+#chest(1867,1312,0,0); //
+#lock(1,3,5);
+#trap(1,1,5);
+#item(294,7,12,100,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1866,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(384,2,20,10,127); //Banana Pie
+#endchest;
+
+// Crate
+#chest(1867,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(268,2,20,10,127); //Apple Pie
+#endchest;
+
+// Crate
+#chest(1868,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(1869,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(1870,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(556,2,5,10,127); //Acidic Gland AG
+#endchest;
+
+// Crate
+#chest(1871,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(555,2,5,10,127); //Elemental Dust
+#endchest;
+
+// Crate
+#chest(1872,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(269,2,20,10,127); //Ginger Bread
+#endchest;
+
+// Crate
+#chest(1873,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(743,2,20,10,127); //Andris Banana Cake
+#endchest;
+
+// Crate
+#chest(1874,1347,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(682,2,5,10,127); //Candied Apple
+#endchest;
+
+//Level3-SquareMaze
+
+#chest(1893,1206,350,700);
+#lock(3,3,100);
+#trap(3,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(365,0,3,90,127); //Invisibility Potion InvP
+#item(154,1,1,20,127); //Spear of Speed audited from War Hammer of Speed
+#item(755,1,1,100,127); //Bishop Figurine 
+#endchest;
+
+#chest(1869,1217,350,700);
+#lock(3,3,100);
+#trap(3,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(155,1,1,30,127); //Silver Spear
+#item(756,1,1,100,127); //Knight Figurine
+#endchest;
+
+#chest(1893,1196,350,700);
+#lock(3,3,100);
+#trap(3,6,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(181,1,1,50,127); //Red Robe of Resistance Red RoR
+#item(299,10,25,100,127); //Volcanic Ash VA
+#item(757,1,1,100,127); //Rook Figurine
+#endchest;
+
+#chest(1881,1231,350,700);
+#lock(3,3,100);
+#trap(3,3,100);
+#item(388,0,5,20,127); //Red Crystal
+#item(120,1,1,20,127); //Stave of Power SoP
+#item(758,1,1,100,127); //Pawn Figurine
+#endchest;
+
+#chest(1890,1228,350,700);
+#lock(4,5,100);
+#trap(4,5,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(175,1,1,10,127); //Black Robe of Protection Black RoP
+#endchest;
+
+#chest(1882,1193,0,0); //temple
+#lock(1,3,5);
+#trap(1,1,5);
+#item(294,7,12,100,127); //Ginseng
+#endchest;
+
+#chest(1904,1199,5,10); //exit portal
+#lock(1,1,5);
+#trap(1,1,5);
+#item(388,0,5,50,127); //Red Crystal
+#endchest;
+
+// Crate
+#chest(1868,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(168,1,1,10,127); //Sextant
+#endchest;
+
+// Crate
+#chest(1869,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(357,1,1,5,127); //Orb of Seeing
+#endchest;
+
+// Crate
+#chest(1870,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(593,1,1,5,127); //Charm of Swiftness
+#endchest;
+
+// Crate
+#chest(1871,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1872,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(538,2,20,10,127); //Infused Red Crystal
+#endchest;
+
+// Crate
+#chest(1873,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(451,2,5,10,127); //Pure Red Crystal
+#endchest;
+
+// Crate
+#chest(1874,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(545,2,5,10,127); //Infused Pure Red Crystal
+#endchest;
+
+//Level2-Dorms and Classrooms
+#chest(1886,1170,350,700);
+#lock(1,4,100);
+#trap(1,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(698,1,3,80,127); //Black Ferrite
+#endchest;
+
+#chest(1877,1170,350,700);
+#lock(1,4,100);
+#trap(1,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(286,1,1,40,127); //Crystal Ring
+#endchest;
+
+#chest(1872,1152,350,700);
+#lock(1,4,100);
+#trap(1,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(349,1,1,75,127); //Silver Necklace
+#endchest;
+
+#chest(1901,1136,350,700);
+#lock(1,4,100);
+#trap(1,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(283,0,3,90,127); //Lesser Mana Potion LMP
+#endchest;
+
+#chest(1896,1152,350,700);
+#lock(1,4,100);
+#trap(1,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(299,5,15,80,127); //Volcanic Ash VA
+#endchest;
+
+#chest(1896,1147,350,700);
+#lock(1,4,100);
+#trap(1,3,100);
+#item(388,1,5,25,127); //Red Crystal
+#item(362,1,3,40,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1906,1170,0,0); //temple room
+#lock(1,3,5);
+#trap(1,1,5);
+#item(294,7,12,100,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1887,1153,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(383,2,20,10,127); //Bag of Flour
+#endchest;
+
+// Crate
+#chest(1888,1153,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1889,1153,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(767,1,5,10,127); //Gohoran Chocolate
+#endchest;
+
+// Crate
+#chest(1886,1153,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(298,25,100,10,127); //Garlic
+#endchest;
+
+// Crate
+#chest(1885,1153,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake Root
+#endchest;
+
+//Level1-Entrance
+#chest(1942,1198,350,700);
+#lock(2,4,100);
+#trap(2,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(282,0,3,90,127);// Lesser Heal Potion LHP
+#endchest;
+
+#chest(1969,1209,350,700);
+#lock(2,3,100);
+#trap(2,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(365,0,3,90,127); // Invisibility Potion InvP
+#endchest;
+
+#chest(1949,1240,350,700);
+#lock(2,4,100);
+#trap(2,3,100);
+#item(388,0,1,33,127); //Red Crystal
+#item(283,0,3,90,127); //Lesser Mana Potion LMP
+#endchest;
+
+#chest(1960,1242,350,700);
+#lock(1,2,100);
+#trap(2,4,100);
+#item(388,8,12,100,127); //Red Crystal
+#item(361,0,3,100,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1960,1238,350,700);
+#lock(2,4,100);
+#trap(2,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(287,1,1,2,127); //Platinum Ring
+#item(299,10,25,100,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(1977,1233,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(646,2,6,10,127); //Red Wine
+#endchest;
+
+// Crate
+#chest(1977,1232,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(720,2,6,10,127); //White Wine
+#endchest;
+
+// Crate
+#chest(1977,1231,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(651,2,6,10,127); //Andris Champagne
+#endchest;
+
+// Crate
+#chest(1977,1234,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(685,2,6,10,127); //Mug of Mead
+#endchest;
+
+// Crate
+#chest(1977,1235,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(351,2,6,10,127); //Mug of Ale
+#endchest;
+
+//Basement
+#chest(1942,1152,350,700);
+#lock(2,3,100);
+#trap(2,3,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(283,0,3,90,127); //Lesser Mana Potion LMP
+#endchest;
+
+#chest(1942,1139,350,700);
+#lock(2,3,100);
+#trap(2,3,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(191,1,1,65,127); //Amber Axe AA
+#endchest;
+
+#chest(1962,1134,350,700);
+#lock(2,5,100);
+#trap(2,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(299,10,25,100,127); //Volcanic Ash VA
+#endchest;
+
+#chest(1971,1138,350,700);
+#lock(2,5,100);
+#trap(2,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(141,1,1,50,127); //Hand Axe of Durability HAoD
+#endchest;
+
+#chest(1969,1148,350,700);
+#lock(2,5,100);
+#trap(2,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(282,0,3,90,127); //Lesser Heal Potion LHP
+#endchest;
+
+//LavaMaze
+
+#chest(1965,1158,350,700);
+#lock(3,5,100);
+#trap(3,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(361,0,3,100,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1963,1162,350,700);
+#lock(3,5,100);
+#trap(3,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(299,10,25,100,127); //Volcanic Ash VA
+#endchest;
+
+#chest(1957,1165,350,700);
+#lock(3,5,100);
+#trap(3,4,100);
+#item(388,0,5,75,127); //Red Crystal
+#item(365,0,3,90,127); //Invisibility Potion InvP
+#endchest;
+
+#chest(1955,1170,350,700);
+#lock(3,5,100);
+#trap(3,4,100);
+#item(388,0,5,50,127);
+#item(193,1,1,30,127); //Flaming Sword FS
+#endchest;
+
+#chest(1974,1170,350,700);
+#lock(3,5,100);
+#trap(3,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(288,1,1,5,127); //Gold Ring
+#endchest;
+
+#chest(1969,1160,350,700);
+#lock(3,5,100);
+#trap(3,4,100);
+#item(388,0,5,50,127); //Red Crystal
+#item(698,1,3,80,127); //Black Ferrite
+#endchest;
+
+//END  Nystral's Tower Chests
+
+//************************************************************************
+
+//START Sewers
+
+//START Mirith Sewer
+
+// Sewer
+#chest(1900,1975,45,102);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(366,1,3,100,127); //Nourish Potion
+#endchest;
+
+// sewer
+//#chest(1909,1959,50,105);
+//#lock(1,3,100);
+//#trap(1,3,100);
+//#item(346,1,3,100,127); //Night Vision Potion NVP
+//#endchest;
+
+// sewer
+//#chest(1853,1936,25,78);
+//#lock(1,3,100);
+//#trap(1,3,100);
+//#item(294,3,5,100,127); //Ginseng
+//#endchest;
+
+// sewer
+//#chest(1884,1959,29,120);
+//#lock(2,6,100);
+//#trap(1,3,100);
+//#item(33,1,1,50,127); //Stave
+//#item(38,1,1,20,127); //Battle Axe
+//#endchest;
+
+// sewer
+#chest(1891,1944,28,115);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(283,1,3,10,127); //Lesser Mana Potion LMP
+#item(38,1,1,5,127); //Battle Axe
+#endchest;
+
+// sewer
+#chest(1809,1959,25,90);
+#lock(3,5,100);
+#trap(3,6,100);
+#item(282,5,10,20,127); //Lesser Heal Potion LHP
+#item(37,1,1,5,127); //Short Bow
+#endchest;
+
+// sewer
+#chest(1887,1969,30,95);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(282,1,1,5,127); //Lesser Heal Potion LHP
+#endchest;
+
+// sewer
+#chest(1908,1955,28,115);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(282,1,1,5,127); //Lesser Heal Potion LHP
+#endchest;
+
+// sewer
+#chest(1901,1940,23,125);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(282,1,1,5,127); //Lesser Heal Potion LHP
+#endchest;
+
+// sewer
+#chest(1860,1945,3,150);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(282,1,1,5,127); //Lesser Heal Potion LHP
+#endchest;
+
+// sewer
+#chest(1841,1979,2,105);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(282,1,1,5,127); //Lesser Heal Potion LHP
+#endchest;
+
+// sewer lvl 2
+#chest(1809,1960,20,500);
+#lock(4,6,100);
+#trap(4,6,100);
+#item(282,1,5,30,127); //Lesser Heal Potion LHP
+#endchest;
+
+// Crate
+#chest(1902,1940,1,50);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(687,2,5,10,127); //Hayate's Sake
+#endchest;
+
+//END Mirith Sewer
+
+//START Andris Sewer
+
+// sewer Andris
+#chest(1926,1891,5,120);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(366,1,3,100,127); //Nourish Potion
+#endchest;
+
+// sewer Andris
+#chest(1914,1897,5,120);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(274,1,3,60,127); //Bottle of Poison BoP
+#endchest;
+
+// sewer Andris
+#chest(1940,1898,5,120);
+#lock(3,5,100);
+#trap(3,6,100);
+#item(282,5,10,20,127); //Lesser Heal Potion LHP
+#item(37,1,1,5,127); //Short Bow
+#endchest;
+
+// sewer Andris
+#chest(1864,1913,5,120);
+#lock(3,5,100);
+#trap(3,6,100);
+#item(282,5,10,20,127); //Lesser Heal Potion LHP
+#item(37,1,1,5,127); //Short Bow
+#endchest;
+
+// sewer Andris
+#chest(1851,1891,5,120);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(366,1,3,100,127); //Nourish Potion
+#endchest;
+
+// sewer Andris
+#chest(1930,1918,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(373,1,3,50,127); //Bundle of Kindling
+#item(388,1,5,50,127); //Red Crystal
+#endchest;
+
+// sewer Andris
+#chest(1942,1912,5,50);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(282,1,5,50,127); //Lesser Heal Potion LHP
+#item(388,1,5,50,127); //Red Crystal
+#endchest;
+
+// sewer Andris
+#chest(1957,1919,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(373,1,3,50,127); //Bundle of Kindling
+#item(388,1,5,50,127); //Red Crystal
+#endchest;
+
+// sewer Andris
+#chest(1951,1891,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(274,3,5,50,127); //Bottle of Poison BoP
+#item(388,1,5,50,127); //Red Crystal
+#endchest;
+
+//END Andris Sewer
+
+//START Marali Sewer
+
+// sewer Marali
+#chest(1890,1902,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(282,1,5,50,127); //Lesser Heal Potion LHP
+#item(390,1,5,50,127); //Purple Crystal
+#endchest;
+
+// sewer Marali
+#chest(1884,1897,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(274,3,5,50,127); //Bottle of Poison BoP
+#item(390,1,5,50,127); //Purple Crystal
+#endchest;
+
+// sewer Marali
+#chest(1866,1886,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(274,3,5,50,127); //Bottle of Poison BoP
+#item(390,1,5,50,127); //Purple Crystal
+#endchest;
+
+// sewer Marali
+#chest(1855,1887,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(274,3,5,50,127); //Bottle of Poison BoP
+#item(390,1,5,50,127); //Purple Crystal
+#endchest;
+
+// sewer Marali
+#chest(1844,1918,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(274,3,5,50,127); //Bottle of Poison BoP
+#item(390,1,5,50,127); //Purple Crystal
+#endchest;
+
+// sewer Marali
+#chest(1884,1897,5,120);
+#lock(1,3,100);
+#trap(3,5,100);
+#item(274,3,5,50,127); //Bottle of Poison BoP
+#item(390,1,5,50,127); //Purple Crystal
+#endchest;
+
+//END Marali Sewer
+
+//END Sewers
+
+//************************************************************************
+
+//START Lizard Island
+
+// lizard
+#chest(844,252,200,825);
+#lock(7,8,100);
+#trap(7,8,100);
+#item(190,1,1,20,127); //Eel Pole
+#item(122,1,1,20,127); //Sickle of Durability
+#endchest;
+
+// lizard
+#chest(843,252,100,800);
+#lock(6,7,100);
+#trap(6,9,100);
+#item(190,1,1,50,127); //Eel Pole
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// lizard
+#chest(857,252,100,800);
+#lock(4,7,100);
+#trap(4,9,100);
+#item(190,1,1,50,127); //Eel Poke
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// lizard
+#chest(856,252,100,800);
+#lock(6,8,100);
+#trap(6,8,100);
+#item(190,1,1,50,127); //Eel Pole
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// lizard
+#chest(876,251,200,825);
+#lock(6,8,100);
+#trap(8,9,100);
+#item(190,1,1,20,127); //Eel Pole
+#item(122,1,1,20,127); //Sickle of Durability
+#endchest;
+
+// lizard
+#chest(876,250,100,800);
+#lock(6,8,100);
+#trap(7,7,100);
+#item(190,1,1,50,127); //Eel Pole
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// lizard
+#chest(895,253,100,800);
+#lock(5,7,100);
+#trap(7,9,100);
+#item(190,1,1,50,127); //Eel Pole
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// lizard
+#chest(894,253,100,800);
+#lock(2,8,100);
+#trap(5,8,100);
+#item(190,1,1,50,127); //Eel Poke
+#item(124,1,1,10,127); //Sickle of Speed
+#item(377,1,1,5,127); //Queen's Ruby
+#endchest;
+
+// lizard
+#chest(896,215,200,1200);
+#lock(3,7,100);
+#trap(3,9,100);
+#item(190,1,1,20,127); //Eel Pole
+#item(122,1,1,20,127); //Sickle of Durability
+#endchest;
+
+// lizard
+#chest(896,214,100,1200);
+#lock(6,6,100);
+#trap(3,9,100);
+#item(190,1,1,50,127); //Eel Pole
+#item(124,1,1,10,127); //Sickle of Speed
+#item(288,1,1,10,127); //Gold Ring
+#endchest;
+
+// lizard
+#chest(896,225,100,1200);
+#lock(5,8,100);
+#trap(5,9,100);
+#item(263,1,4,50,127); //Ferrite
+#item(258,1,5,50,127); //Log
+#endchest;
+
+// lizard
+#chest(895,225,100,1200);
+#lock(5,8,100);
+#trap(3,10,100);
+#item(263,1,12,50,127); //Ferrite
+#item(258,1,5,5,127); //Log
+#endchest;
+
+// Crate
+#chest(895,224,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(278,2,5,10,127); // Board
+#endchest;
+
+// Crate
+#chest(896,224,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(273,2,5,10,127); // Pack of Nails
+#endchest;
+
+// Crate
+#chest(895,223,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(372,2,5,10,127); // Ingot
+#endchest;
+
+// Crate
+#chest(896,223,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(341,1,1,1,127); // Raft
+#endchest;
+
+// Crate
+#chest(894,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(126,1,1,10,127); // Poison Sickle
+#endchest;
+
+// Crate
+#chest(895,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(302,25,100,5,127); // Electric Eel
+#endchest;
+
+// Crate
+#chest(896,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); // Ginseng
+#endchest;
+
+// Crate
+#chest(896,253,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); // Amber
+#endchest;
+
+// Crate
+#chest(893,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,5,127); // Volcanic Ash
+#endchest;
+
+// Crate
+#chest(893,253,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(351,2,5,10,127); // Mug of Ale
+#endchest;
+
+// Crate
+#chest(858,215,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(45,1,1,10,127); // Mug of Ale
+#endchest;
+
+// Crate
+#chest(858,214,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(82,1,1,10,127); // Wooden Shield
+#endchest;
+
+// Crate
+#chest(858,213,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(46,1,1,10,127); // Tinkering Tools
+#endchest;
+
+// Crate
+#chest(842,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); // Empty Bottle
+#endchest;
+
+// Crate
+#chest(843,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,2,20,10,127); // Bandage
+#endchest;
+
+// Crate
+#chest(844,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,2,5,10,127); // Ferrite
+#endchest;
+
+// Crate
+#chest(845,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,2,5,10,127); // Log
+#endchest;
+
+// Crate
+#chest(842,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(698,2,5,10,127); // Black Ferrite
+#endchest;
+
+// Crate
+#chest(845,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(373,1,1,10,127); // Bundle of Kindling
+#endchest;
+
+// Crate
+#chest(855,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,2,5,10,127); // Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(856,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,2,5,10,127); // Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(857,251,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,2,5,10,127); // Invisibility Potion
+#endchest;
+
+// Crate
+#chest(855,252,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(805,2,5,5,127); // Greater Mana Potion GMP
+#endchest;
+
+//End Lizard Island
+
+//************************************************************************
+
+//START Volcano
+
+// volcano
+#chest(271,1942,100,500);
+#lock(6,10,100);
+#trap(6,10,100);
+#item(189,1,1,5,127); //Lobster Pole
+#item(124,1,1,5,127); //Sickle of Speed
+#endchest;
+
+// volcano
+#chest(272,1955,1,500);
+#lock(4,6,100);
+#trap(3,8,100);
+#item(189,1,1,20,127); //Lobster Pole
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// volcano
+#chest(267,1954,1,300);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(299,10,20,80,127); //Volcanic Ash VA
+#item(124,1,1,10,127); //Sickle of Speed
+#endchest;
+
+// volcano 2
+#chest(136,1928,1000,5000);
+#lock(8,8,100);
+#trap(9,9,100);
+//#item(263,1,4,50,127); //Ferrite//
+#item(287,1,1,10,127); //Platinum Ring
+#item(576,1,1,5,127); //Pure Crystal Ring PCR
+#item(601,1,1,5,127); //Essence of Speed EoS
+//#item(599,1,1,10,127); //Essence of Power EoP
+#endchest;
+
+// volcano 2
+#chest(115,1955,1000,7000);
+#lock(8,8,100);
+#trap(9,9,100);
+//#item(263,1,4,50,127); //Ferrite//
+//#item(101,1,1,20,127); //Long Sword of Speed LSoS//
+#item(133,1,1,20,127); //Short Bow of Durability SBoD
+#item(172,1,1,20,127); //Red Robe of Protection Red RoP
+#item(193,1,1,30,127); //Flaming Sword FS
+#endchest;
+
+// Crate
+#chest(270,1942,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(409,2,20,10,127); //Fire Crystal
+#endchest;
+
+// Crate
+#chest(269,1942,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(391,2,20,10,127); //Orange Crystal
+#endchest;
+
+// Crate
+#chest(268,1942,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(390,2,20,10,127); //Purple Crystal
+#endchest;
+
+// Crate
+#chest(267,1942,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(388,2,20,10,127); //Red Crystal
+#endchest;
+
+// Crate
+#chest(115,1931,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(453,2,5,5,127); //Pure Orange Crystal
+#endchest;
+
+// Crate
+#chest(116,1931,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(455,2,5,5,127); //Pure Purple Crystal
+#endchest;
+
+// Crate
+#chest(117,1931,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(451,2,5,5,127); //Pure Red Crystal
+#endchest;
+
+// Crate
+#chest(115,1932,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(193,1,1,10,127); //Flaming Sword
+#endchest;
+
+// Crate
+#chest(116,1932,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(64,1,1,10,127); //Metal Shield
+#endchest;
+
+// Crate
+#chest(117,1932,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(28,1,1,10,127); //Long Sword
+#endchest;
+
+// Crate
+#chest(114,1954,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(32,1,1,10,127); //Red Wizard Hat (Jextil)
+#endchest;
+
+// Crate
+#chest(114,1955,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(22,1,1,10,127); //Red Robe (Jextil)
+#endchest;
+
+// Crate
+#chest(114,1956,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(67,1,1,10,127); //Red Boots (Jextil)
+#endchest;
+
+// Crate
+#chest(115,1954,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+// Crate
+#chest(115,1956,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(285,4,8,10,127); //Ruby
+#endchest;
+
+//END Volcano
+
+//************************************************************************
+
+//START Crypts
+
+//START Mirith Crypt
+
+// under cem
+// Level 2
+#chest(1931,1978,2,100);
+#lock(5,10,100);
+#trap(8,10,100);
+#item(166,1,1,10,127); //Holy Dagger HD
+#endchest;
+
+// under cem
+// Level 1
+#chest(1955,1973,80,100);
+#lock(1,5,100);
+#trap(1,5,50);
+#item(28,1,1,70,127); //Long Sword
+#item(1,1,1,60,127); //Katana
+#endchest;
+
+// under cem
+// Level 1
+#chest(1955,1972,50,90);
+#lock(1,3,100);
+#trap(1,3,50);
+#item(30,1,1,30,127); //Scimitar
+#item(37,1,1,30,127); //Short Bow
+#endchest;
+
+// Crate
+#chest(1954,1971,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(42,1,1,10,127); //War Hammer
+#endchest;
+
+// Crate
+#chest(1954,1972,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(38,1,1,10,127); //Battle Axe
+#endchest;
+
+// Crate
+#chest(1954,1973,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(1954,1974,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(1958,1948,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(25,1,1,10,127); //Black Robe
+#endchest;
+
+// Crate
+#chest(1959,1948,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(70,1,1,10,127); //Black Boots
+#endchest;
+
+// Crate
+#chest(1960,1948,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(65,1,1,10,127); //Black Wizard Hat
+#endchest;
+
+// Crate
+#chest(1928,1978,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(349,1,1,10,127); //Silver Necklace
+#endchest;
+
+// Crate
+#chest(1929,1978,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1930,1978,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1932,1978,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1928,1977,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1929,1977,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1930,1977,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(156,1,1,10,127); //Poison Spear - change to Silver Mace or similar when implemented - C
+#endchest;
+
+// Crate
+#chest(1931,1977,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1932,1977,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+//END Mirith Crypt
+
+//START Marali Crypt
+
+//Marali crypt
+#chest(1978,897,50,90);
+#lock(1,3,100);
+#trap(1,3,50);
+#item(30,1,1,30,127); //Scimitar
+#item(37,1,1,30,127); //Short Bow
+#endchest;
+
+//Marali crypt
+#chest(1971,887,50,90);
+#lock(1,3,100);
+#trap(1,3,50);
+#item(97,1,1,15,127); //Silver Katana
+#item(37,1,1,30,127); //Short Bow
+#endchest;
+
+//Marali crypt
+#chest(1952,909,50,90);
+#lock(1,3,100);
+#trap(1,3,50);
+#item(30,1,1,30,127); //Scimitar
+#item(578,1,5,20,127); //Diamond Dust
+#endchest;
+
+//Marali crypt
+#chest(1955,909,50,90);
+#lock(1,3,100);
+#trap(1,3,50);
+#item(30,1,1,30,127); //Scimitar
+#item(179,1,1,1,127); //Grey Robe of Resistance Gray Robe of Resistance Grey RoR Gray RoR
+#item(180,1,1,1,127); //Light Blue Robe of Resistance Light Blue RoR
+#item(181,1,1,1,127); //Red Robe of Resistance Red RoR
+#item(182,1,1,1,127); //Blue Robe of Resistance Blue RoR
+#item(183,1,1,1,127); //Brown Robe of Resistance Brown RoR
+#item(184,1,1,1,127); //Black Robe of Resistance Black RoR
+#item(185,1,1,1,127); //Green Robe of Resistance Green RoR
+#item(186,1,1,1,127); //Purple Robe of Resistance Purple RoR
+#item(187,1,1,1,127); //Yellow Robe of Resistance Yellow RoR
+#endchest;
+
+//Marali Crypt Chests
+#chest(1954,773,250,900);
+#lock(2,3,100);
+#trap(4,5,100);
+#item(349,1,1,25,127); //Silver Necklace
+#endchest;
+
+#chest(1953,773,300,2000);
+#lock(4,5,100);
+#trap(3,9,100);
+#item(150,1,1,15,127);//Silver Glaive
+#endchest;
+
+// Crate
+#chest(1970,895,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1970,896,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(298,25,100,10,127); //Garlic
+#endchest;
+
+// Crate
+#chest(1970,897,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1971,895,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(1971,896,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake Root
+#endchest;
+
+// Crate
+#chest(1971,897,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(1978,892,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(275,2,5,10,127); //Dragon Teeth DT
+#endchest;
+
+// Crate
+#chest(1978,893,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(302,25,100,10,127); //Electric Eel
+#endchest;
+
+// Crate
+#chest(1978,896,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(300,25,100,10,127); //Poison Gland PG
+#endchest;
+
+// Crate
+#chest(1978,900,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,10,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(1978,901,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(51,1,1,10,127); //Purple Wizard Hat
+#endchest;
+
+// Crate
+#chest(1978,904,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(72,1,1,10,127); //Purple Boots
+#endchest;
+
+// Crate
+#chest(1978,907,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(27,1,1,10,127); //Purple Robe
+#endchest;
+
+// Crate
+#chest(1978,908,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1952,908,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1953,908,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1954,908,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1955,908,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(234,1,1,10,127); //Black Leather Breast
+#endchest;
+
+// Crate
+#chest(1952,910,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(239,1,1,10,127); //Black Leather Legs
+#endchest;
+
+// Crate
+#chest(1953,910,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(244,1,1,10,127); //Black Leather Arms
+#endchest;
+
+// Crate
+#chest(1954,910,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(47,1,1,10,127); //Long Bow
+#endchest;
+
+// Crate
+#chest(1955,910,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(279,25,100,10,127); //Arrow
+#endchest;
+
+// Crate
+#chest(1952,892,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(249,1,1,10,127); //Brown Leather Beast
+#endchest;
+
+// Crate
+#chest(1953,892,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(250,1,1,10,127); //Brown Leather Legs
+#endchest;
+
+// Crate
+#chest(1954,892,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(251,1,1,10,127); //Brown Leather Arms
+#endchest;
+
+//END Marali Crypt
+
+//START Andris Crypt
+
+//Andris Crypt
+#chest(1953,929,500,1000);
+#lock(3,5,100);
+#trap(7,10,100);
+#item(117,1,1,5,127); //Silver Dagger
+#endchest;
+
+//Andris Crypt
+#chest(1953,928,500,1000);
+#lock(3,5,100);
+#trap(7,10,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1953,927,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1953,930,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1954,927,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1954,928,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1954,929,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(282,5,10,10,127); //Lesser Heal Potion LHP
+#endchest;
+
+// Crate
+#chest(1954,930,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(342,5,10,10,127); //Lesser Detoxify Potion LDP
+#endchest;
+
+// Crate
+#chest(1960,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1961,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,5,10,10,127); //Night Vision Potion NV
+#endchest;
+
+// Crate
+#chest(1965,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(366,5,10,10,127); //Nourish Potion
+#endchest;
+
+// Crate
+#chest(1966,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(343,5,10,10,127); //Strength Potion
+#endchest;
+
+// Crate
+#chest(1971,951,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1971,950,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(298,25,100,10,127); //Garlic
+#endchest;
+
+// Crate
+#chest(1972,950,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1975,950,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(1976,950,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake Root
+#endchest;
+
+// Crate
+#chest(1976,951,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(1937,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(20,1,1,10,127); //Gray Robe Grey Robe
+#endchest;
+
+// Crate
+#chest(1938,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(217,1,1,10,127); //Gray Boots Grey Boots
+#endchest;
+
+// Crate
+#chest(1939,949,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(2,1,1,10,127); //Gray Wizard Hat Grey Wizard Hat
+#endchest;
+
+//END Andris Crypt
+
+//END Crypts
+
+//************************************************************************
+
+//START Aborek
+
+// Aborek 1
+#chest(1138,1957,50,500);
+#lock(5,7,100);
+#trap(2,12,100);
+#item(286,1,1,10,127); //Crystal Ring
+#item(188,1,1,10,127); //Dwarven Hand Axe DHA
+#endchest;
+
+// Aborek 2
+#chest(1098,1944,50,500);
+#lock(4,8,100);
+#trap(2,15,100);
+#item(289,1,1,20,127); //Silver Ring
+#item(117,1,1,2,127); //Silver Dagger
+#endchest;
+
+// Aborek 3
+#chest(1014,1954,50,500);
+#lock(5,8,100);
+#trap(5,8,100);
+#item(159,1,1,5,127); //Mace of Speed MoS
+#item(85,1,1,10,127); //Plate Arms
+#endchest;
+
+// Aborek 4
+#chest(967,1933,500,1200);
+#lock(7,8,100);
+#trap(1,6,100);
+#item(283,1,10,50,127); //Lesser Mana Potion LMP
+#item(111,1,1,5,127); //Scimitar of Speed
+#endchest;
+
+// Aborek 5
+#chest(926,1961,300,1600);
+#lock(6,9,100);
+#trap(1,15,100);
+#item(289,1,1,20,127); //Silver Ring
+#item(307,1,5,20,127); //Black Dye
+#item(304,1,5,20,127); //Red Dye
+#endchest;
+
+// Aborek 6
+#chest(903,1951,50,1500);
+#lock(8,9,100);
+#trap(7,10,100);
+#item(362,1,10,40,127); //Full Heal Potion FHP
+#item(437,1,1,3,127); //Ring of Lightning Bolt RoLB
+#endchest;
+
+// Aborek 7
+#chest(868,1958,50,1000);
+#lock(8,10,100);
+#trap(8,10,100);
+#item(289,1,1,20,127); //Silver Ring
+#item(117,1,1,5,127); //Silver Dagger
+#endchest;
+
+// Aborek 8
+#chest(868,1958,50,1000);
+#lock(10,12,100);
+#trap(9,10,100);
+#item(131,1,1,10,127); //Flail of Power FoP
+#item(135,1,1,5,127); //Short Bow of Speed SBoS
+#endchest;
+
+// Aborek 9
+#chest(818,1961,80,5000);
+#lock(10,12,100);
+#trap(10,12,100);
+#item(439,1,1,25,127); //Lesser Protection Ring LPR
+#item(172,1,1,50,127); //Red Robe of Protection Red RoP
+#endchest;
+
+// Crate
+#chest(1385,1601,1,50);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(764,2,5,10,127); //Candle
+#endchest;
+
+// Crate
+#chest(1385,1602,1,50);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(307,2,5,10,127); //Bottle of Black Dye
+#endchest;
+
+// Crate
+#chest(1385,1603,1,50);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(373,2,5,10,127); //Bundle of Kindling
+#endchest;
+
+// Crate
+#chest(1385,1607,1,50);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(650,2,6,10,127); //Marali Whiskey
+#endchest;
+
+// Crate
+#chest(1385,1608,1,50);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(118,1,1,10,254); //GM Poison Dagger
+#endchest;
+
+// Crate
+#chest(1048,1956,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(292,2,20,10,127); //Roll of Cloth
+#endchest;
+
+// Crate
+#chest(1047,1956,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(145,1,1,10,127); //Shears
+#endchest;
+
+// Crate
+#chest(1046,1956,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(378,2,5,10,127); //Skull
+#endchest;
+
+// Crate
+#chest(1045,1956,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1044,1956,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(274,2,5,10,127); //Bottle of Poison
+#endchest;
+
+// Crate
+#chest(964,1921,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(556,2,5,10,127); //Acidic Gland
+#endchest;
+
+// Crate
+#chest(965,1921,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(966,1921,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(967,1921,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(555,2,5,10,127); //Elemental Dust
+#endchest;
+
+// Crate
+#chest(968,1921,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(300,2,20,10,127); //Poison Gland
+#endchest;
+
+// Crate
+#chest(901,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(416,2,20,10,127); //Black Crystal
+#endchest;
+
+// Crate
+#chest(902,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(390,2,20,10,127); //Purple Crystal
+#endchest;
+
+// Crate
+#chest(903,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+// Crate
+#chest(904,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(543,2,20,10,127); //Infused Black Crystal
+#endchest;
+
+// Crate
+#chest(905,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(455,2,5,10,127); //Pure Purple Crystal
+#endchest;
+
+// Crate
+#chest(819,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(88,1,1,10,127); //Black Plate Gauntlets
+#endchest;
+
+// Crate
+#chest(820,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(151,1,1,10,127); //Poison Glaive
+#endchest;
+
+// Crate
+#chest(821,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(284,3,6,10,127); //Diamond
+#endchest;
+
+// Crate
+#chest(822,1961,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(285,4,8,10,127); //Ruby
+#endchest;
+
+//END Aborek
+
+//************************************************************************
+
+//START Tree Maze Exterior
+
+//Tree maze
+#chest(1469,924,1,300); // UPDATE 2019-05-05
+#lock(5,7,100);
+#trap(3,7,100);
+#item(299,10,20,80,127); //10 to 20 Volcanic Ash VA
+#item(124,1,1,10,127); //Sickle of Speed
+#item(578,2,5,100,127); //2 to 5 Diamond Dusts
+#endchest;
+
+// Old Chest (prior to 2019-05-05 Update Reshuffle)
+// #chest(1442,979,1,300);
+// #lock(5,7,100);
+// #trap(3,7,100);
+// #item(299,10,20,80); //Volcanic Ash VA
+// #item(124,1,1,10); //Sickle of Speed
+// #endchest;
+
+//END Tree Maze Exterior
+
+//START MariRangers Ruins MR Ruins Tree Maze Interior
+//Boost top level loot at some point - C
+
+// MR
+#chest(1900,972,100,500);
+#lock(4,10,100);
+#trap(6,10,100);
+#item(98,1,1,30,127); //Poison Katana PKat
+#item(301,1,20,30,127); //Piece of Coal
+#endchest;
+
+// MR
+#chest(1889,975,1000,5000);
+#lock(4,10,100);
+#trap(6,10,100);
+#item(98,1,1,30,127); //Poison Katana PKat
+#item(301,1,20,30,127); //Piece of Coal
+#endchest;
+
+// MR
+#chest(1889,958,1000,5000);
+#lock(4,10,100);
+#trap(6,10,100);
+#item(98,1,1,30,127); //Poison Katana PKat
+#item(301,1,20,30,127); //Piece of Coal
+#endchest;
+
+// MR
+#chest(1870,954,1000,5000);
+#lock(4,10,100);
+#trap(6,10,100);
+#item(571,1,1,30,127); //Ancient Rune
+#item(300,1,200,30,127); //Poison Gland PG
+#endchest;
+
+// MR
+#chest(1870,953,1000,5000);
+#lock(4,10,100);
+#trap(6,10,100);
+#item(385,1,1,30,127); //Ancient Tome
+#item(299,1,200,30,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(1901,972,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(55,1,1,10,127); //Green Wizard Hat (Forest Priest)
+#endchest;
+
+// Crate
+#chest(1899,972,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(26,1,1,10,127); //Green Robe (Forest Priest)
+#endchest;
+
+// Crate
+#chest(1899,971,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(71,1,1,10,127); //Green Boots (Forest Priest)
+#endchest;
+
+// Crate
+#chest(1900,971,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(387,2,20,10,127); //Green Crystal
+#endchest;
+
+// Crate
+#chest(1901,971,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(454,2,5,10,127); //Pure Green Crystal
+#endchest;
+
+// Crate
+#chest(1890,975,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(98,1,1,10,254); //GM Poison Katana
+#endchest;
+
+// Crate
+#chest(1888,975,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(537,2,20,10,127); //Infused Green Crystal
+#endchest;
+
+// Crate
+#chest(1889,959,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(544,2,5,10,127); //Infused Pure Green Crystal
+#endchest;
+
+// Crate
+#chest(1888,959,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(357,1,1,10,127); //Orb of Seeing
+#endchest;
+
+// Crate
+#chest(1888,958,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(341,1,1,10,127); //Raft
+#endchest;
+
+// Crate
+#chest(1870,956,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1870,951,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1871,950,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1871,957,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+//END MariRangers
+
+//************************************************************************
+
+//START Ant Farm Ant Cave Lerilin Cave
+// Ant Farm
+#chest(1569,1910,90,120);
+#lock(1,5,100);
+#trap(1,5,75);
+#item(294,1,3,30,127); //Ginseng
+#endchest;
+
+#chest(1586,1883,50,120);
+#lock(1,5,100);
+#trap(1,5,75);
+#item(391,1,2,20,127); //Orange Crystal
+#endchest;
+
+#chest(1597,1941,25,150);
+#lock(1,5,100);
+#trap(1,5,75);
+#item(286,1,1,10,127); //Crystal Ring
+#endchest;
+
+#chest(1597,1975,85,115);
+#lock(1,5,100);
+#trap(1,5,75);
+#item(294,1,3,20,127); //Ginseng
+#endchest;
+
+//Queen Ant chamber**********************
+#chest(1611,1915,300,500);
+#lock(3,6,100);
+#trap(3,6,75);
+#item(284,1,3,20,127); //Diamond
+#endchest;
+
+#chest(1610,1904,500,1200);
+#lock(3,6,100);
+#trap(3,6,75);
+#item(263,1,10,50,127); //Ferrite
+#endchest;
+
+//END Ant Farm
+
+//************************************************************************
+
+//START Ice Dungeon
+
+#chest(1968,1019,200,500);
+#lock(3,6,100);
+#trap(3,6,75);
+#item(263,1,10,50,127); //Ferrite
+#item(364,1,5,30,127); //Full Detoxify Potion FDP
+#item(362,1,5,30,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1916,1110,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(286,1,1,8,127); //Crystal Ring
+#endchest;
+
+#chest(1942,1022,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(286,1,1,10,127); //Crystal Ring
+#endchest;
+
+#chest(1924,1062,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(288,1,1,3,127); //Gold Ring
+#endchest;
+
+#chest(1950,1082,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(287,1,1,3,127); //Platinum Ring
+#endchest;
+
+#chest(1875,1101,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(386,1,1,13,127); //Ice Crystal
+#item(287,1,1,10,127); //Platinum Ring
+#item(364,1,5,30,127); //Full Detoxify Potion FDP
+#item(362,1,5,30,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1968,1023,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(287,1,1,3,127); //Platinum Ring
+#item(364,1,5,30,127); //Full Detoxify Potion FDP
+#item(362,1,5,30,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1947,1051,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(287,1,1,3,127); //Platinum Ring
+#item(364,1,5,30,127); //Full Detoxify Potion FDP
+#item(362,1,5,30,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1945,1051,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(286,1,1,5,127); //Crystal Ring
+//#item(386,1,1,15,127); //Ice Crystal//
+#item(362,1,5,30,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1952,1095,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(287,1,1,3,127); //Platinum Ring
+#endchest;
+
+#chest(1909,1027,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(286,1,1,13,127); //Crystal Ring
+#endchest;
+
+#chest(1870,1024,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(286,1,1,13,127); //Crystal Ring
+#endchest;
+
+#chest(1972,1109,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(286,1,1,13,127); //Crystal Ring
+#endchest;
+
+#chest(1888,1024,200,500);
+#lock(1,3,100);
+#trap(6,9,100);
+//#item(386,0,1,25,127); //Ice Crystal//
+#item(297,1,100,75,127); //Amber
+#endchest;
+
+//*****
+#chest(1916,1055,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(188,1,1,5,127); //Dwarven Hand Axe DHA
+#endchest;
+
+#chest(1908,1058,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(154,1,1,5,127); //Spear of Speed
+#endchest;
+
+#chest(1888,1074,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(162,0,1,15,127); //War Hammer of Speed WHoS
+#endchest;
+
+#chest(1888,1094,100,1000);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(275,1,20,10,127); //Dragon Tooth DT
+#endchest;
+
+#chest(1893,1101,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(386,1,1,13,127); //Ice Crystal
+#item(189,1,1,3,127); //Lobster Pole
+#endchest;
+
+#chest(1937,1062,100,300);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(195,1,1,3,127); //Frost Axe FA
+#endchest;
+
+#chest(1937,1057,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(177,1,1,8,127); //Purple Robe of Protection Purple RoP
+#endchest;
+
+#chest(1942,1058,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(139,1,1,13,127); //Silver Battle Axe
+#endchest;
+
+#chest(1951,1056,100,400);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(157,1,1,8,127); //Mace of Durability MoD
+#endchest;
+
+#chest(1967,1059,200,500);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(95,1,1,3,127); //Katana of Power KoP
+#endchest;
+
+#chest(1966,1075,100,400);
+#lock(6,9,100);
+#trap(6,9,100);
+#item(98,1,5,10,127); //Poison Katana PKat
+#endchest;
+
+// Crate
+#chest(1913,1110,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(284,3,6,10,127); //Diamond
+#endchest;
+
+// Crate
+#chest(1914,1110,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(285,4,8,10,127); //Ruby
+#endchest;
+
+// Crate
+#chest(1915,1110,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(35,1,1,10,254); //GM Club
+#endchest;
+
+// Crate
+#chest(1917,1110,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1918,1110,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(140,1,1,10,127); //Poison Battle Axe
+#endchest;
+
+// Crate
+#chest(1913,1070,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(389,2,20,10,127); //Blue Crystal
+#endchest;
+
+// Crate
+#chest(1914,1070,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(539,2,20,10,127); //Infused Blue Crystal
+#endchest;
+
+// Crate
+#chest(1915,1070,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(450,2,5,5,127); //Pure Blue Crystal
+#endchest;
+
+// Crate
+#chest(1916,1070,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(341,1,1,5,127); //Raft
+#endchest;
+
+// Crate
+#chest(1917,1070,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(572,1,1,1,127); //Nevia Flower
+#endchest;
+
+// Crate
+#chest(1918,1070,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,5,10,10,127); //Ferrite
+#endchest;
+
+// Crate
+#chest(1947,1052,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(30,1,1,10,254); //GM Scimitar
+#endchest;
+
+// Crate
+#chest(1947,1053,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(113,1,1,10,254); //GM Poison Scimitar
+#endchest;
+
+// Crate
+#chest(1947,1054,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(21,1,1,10,127); //Light Blue Robe (Ice Sorceress)
+#endchest;
+
+// Crate
+#chest(1947,1055,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(56,1,1,10,127); //Light Blue Wizard Hat (Ice Sorceress)
+#endchest;
+
+// Crate
+#chest(1947,1056,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(66,1,1,10,127); //Light Blue Boots (Ice Sorceress)
+#endchest;
+
+// Crate
+#chest(1945,1052,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(168,1,1,10,127); //Sextant
+#endchest;
+
+// Crate
+#chest(1945,1053,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(311,2,20,10,127); //Fur
+#endchest;
+
+// Crate
+#chest(1945,1054,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(850,1,1,1,127); //Indigo Robe
+#endchest;
+
+// Crate
+#chest(1945,1055,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(654,2,6,10,127); //Red Nate's Rotgut Rum
+#endchest;
+
+// Crate
+#chest(1945,1056,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+//END Ice Dungeon
+
+//************************************************************************
+
+//START Hidden Peak
+
+// Crate
+#chest(1975,568,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(311,2,5,10,127); //Fur
+#endchest;
+
+// Crate
+#chest(1975,569,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(389,2,20,10,127); //Blue Crystal
+#endchest;
+
+// Crate
+#chest(1975,570,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(539,2,20,10,127); //Infused Blue Crystal
+#endchest;
+
+// Crate
+#chest(1976,568,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1976,569,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(654,2,5,10,127); //Red Nate's Rotgut Rum
+#endchest;
+
+// Crate
+#chest(1976,570,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(267,2,5,10,127); //Dried Trout
+#endchest;
+
+// Crate
+#chest(1953,590,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(450,2,5,5,127); //Pure Blue Crystal
+#endchest;
+
+// Crate
+#chest(1954,590,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(98,1,1,10,127); //Poison Katana
+#endchest;
+
+// Crate
+#chest(1955,590,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(31,1,1,10,127); //Dagger
+#endchest;
+
+// Crate
+#chest(1953,591,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1954,591,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1955,591,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1972,418,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1972,419,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,5,10,10,127); //Night Vision Potion NV
+#endchest;
+
+// Crate
+#chest(1972,420,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+//END Hidden Peak
+
+//************************************************************************
+
+//START Skull Dungeon Creed Black Rose Brose
+
+//Skull Dungeon
+#chest(458,1967,505,1000); // The Closet
+#lock(4,7,100);
+#trap(4,7,100);
+#item(120,1,1,40,127);  //Stave of Power SoP
+#endchest;
+
+#chest(457,1942,505,2000); // Middle of Long Hall
+#lock(5,8,100);
+#trap(8,9,100);
+#item(287,1,1,25,127); //Platinum Ring
+#endchest;
+
+#chest(457,1924,505,2000); // West End of Long Hall
+#lock(5,7,100);
+#trap(5,7,100);
+#item(191,1,1,50,127); //Amber Axe AA
+#item(698,15,30,100,127); //Black Ferrite
+#endchest;
+
+#chest(482,1928,505,1000); // Black Rose Maze C1
+#lock(6,9,100);
+#trap(5,8,100);
+#item(141,0,1,50,127); //Hand Axe of Durability. HAoD
+#endchest;
+
+#chest(471,1928,505,1000); // Black Rose Maze C2
+#lock(5,6,100);
+#trap(4,7,100);
+#item(409,0,2,50,127); //Fire Crystal
+#endchest;
+
+#chest(466,1935,505,1000); // Black Rose Maze C3
+#lock(4,7,100);
+#trap(5,6,100);
+#item(378,0,5,100,127); //Skull
+#endchest;
+
+#chest(477,1935,505,1000); // Black Roze Maze C7
+#lock(2,6,100);
+#trap(8,10,100);
+#item(365,5,10,10,127); //Invisibility Potion InvP
+#endchest;
+
+#chest(482,1941,505,1000); // Black Rose Maze C8 (Final before Holtrer)
+#lock(5,9,100);
+#trap(6,8,100);
+#item(349,1,1,75,127);  //Silver Necklace
+#item(288,1,1,100,127);  // Gold Ring
+#endchest;
+
+#chest(471,1941,505,1000); // Black Roze Maze C6
+#lock(6,9,100);
+#trap(5,8,100);
+#item(393,1,1,90,127);  //Brigand Head audited from Infused Crystal Skull
+#endchest;
+
+#chest(466,1947,505,1000); // Black Roze Maze C4
+#lock(6,9,100);
+#trap(5,8,100);
+#item(273,0,3,75,127);  //Packs of Nails
+#endchest;
+
+#chest(477,1947,505,1000); // Black Roze Maze C5
+#lock(6,9,100);
+#trap(5,8,100);
+#item(713,1,1,90,127);  //Privateer Head
+#endchest;
+
+#chest(480,1950,505,1000); // Black Rose Maze C9 (Hidden in Holtrer Room)
+#lock(6,12,100);
+#trap(6,10,100);
+#item(155,1,1,40,127); //Silver Spear
+#item(182,1,1,80,127); //Blue Rope of Resistance Blue RoR
+#endchest;
+
+#chest(441,1933,7005,12300); // Lich Room
+#lock(10,12,100);
+#trap(8,8,100);
+#item(597,1,1,15,127); //Lesser Mana Ring LMR
+#item(175,1,1,60,127); //Black Robe of Protection Black RoP
+#item(286,1,1,30,127); //Crystal Ring
+#endchest;
+
+// Crate
+#chest(456,1923,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(650,2,5,10,127); //Marali Whiskey
+#endchest;
+
+// Crate
+#chest(457,1923,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(262,2,5,10,127); //Roasted Gaper Stalk
+#endchest;
+
+// Crate
+#chest(458,1923,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(543,2,20,10,127); //Infused Black Crystal
+#endchest;
+
+// Crate
+#chest(456,1924,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(416,2,20,10,127); //Black Crystal
+#endchest;
+
+// Crate
+#chest(458,1924,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(118,1,1,10,254); //GM Poison Dagger
+#endchest;
+
+// Crate
+#chest(456,1967,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(457,1967,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(698,2,5,10,127); //Black Ferrite
+#endchest;
+
+// Crate
+#chest(456,1968,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,2,5,10,127); //Ferrite
+#endchest;
+
+// Crate
+#chest(457,1968,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(458,2,5,10,127); //Pure Black Crystal
+#endchest;
+
+// Crate
+#chest(458,1968,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(550,2,5,10,127); //Infused Pure Black Crystal
+#endchest;
+
+// Crate
+#chest(481,1950,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(151,1,1,10,127); //Poison Glaive
+#endchest;
+
+// Crate
+#chest(482,1950,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(63,1,1,10,127); //Black Plate Legs
+#endchest;
+
+// Crate
+#chest(483,1950,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,2,5,10,127); //Log
+#endchest;
+
+// Crate
+#chest(484,1950,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(556,2,5,10,127); //Acidic Gland
+#endchest;
+
+// Crate
+#chest(480,1949,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(481,1949,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(482,1949,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(764,2,20,10,127); //Candle
+#endchest;
+
+// Crate
+#chest(483,1949,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+// Crate
+#chest(484,1949,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,2,20,10,127); //Bandage
+#endchest;
+
+// Crate
+#chest(437,1939,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(438,1939,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(275,2,5,10,127); //Dragon Tooth DT
+#endchest;
+
+// Crate
+#chest(439,1939,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(302,25,100,10,127); //Electric Eel
+#endchest;
+
+// Crate
+#chest(440,1939,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(298,25,100,10,127); //Garlic
+#endchest;
+
+// Crate
+#chest(441,1939,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(442,1939,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(437,1933,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake Root
+#endchest;
+
+// Crate
+#chest(438,1933,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(439,1933,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(300,25,100,10,127); //Poison Gland
+#endchest;
+
+// Crate
+#chest(440,1933,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,10,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(442,1933,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(284,3,6,10,127); //Diamond
+#endchest;
+
+//END Skull Dungeon Upper Floor
+
+//START CREED LAIR under Skull Dungeon
+
+// Creed Lair - Entrance "Chest" for Escape Hatch - it appears as a dropped skull
+#chest(398,1878,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(378,10,20,100,127); //10 to 20 Skull
+#endchest;
+
+// Creed Lair - Storage/Larder Area Chest
+#chest(415,1892,1,1000);
+#lock(3,5,100);
+#trap(2,5,100);
+#item(118,1,1,100,254); //GM Poison Dagger GMPD
+#item(257,25,100,100,127); //Empty Bottle
+#item(300,25,100,100,127); //Poison Glands PG
+#item(297,25,100,100,127); //Amber
+#item(275,2,10,100,127); //Dragon Teeth DT
+#item(302,25,100,100,127); //Electric Eel
+#item(294,25,100,100,127); //Ginseng
+#item(295,25,100,100,127); //Lotus Flower
+#item(296,25,100,100,127); //Mandrake Root
+#item(299,25,100,100,127); //Volcanic Ash VA
+#item(298,25,100,100,127); //Garlic
+#item(301,25,100,100,127); //Pieces of Coal
+#endchest;
+
+// Creed Lair - Kitchen Soup Chest
+#chest(415,1886,1,300);
+#lock(3,5,100);
+#trap(2,5,100);
+#item(698,20,40,50,127); //20 to 40 Black Ferrite
+#item(372,40,70,70,127); //40 to 70 Ingots
+#item(278,40,70,70,127); //40 to 70 Boards
+#item(76,1,3,100,127); //1 to 5 Blacksmith Hammer
+#item(45,1,3,100,127); //1 to 5 Woodworking Tools
+#item(361,5,10,80,127); //Greater Healing Potion GHP
+#item(363,5,10,80,127); //Greater Detoxify Potion GDP
+#item(806,5,10,80,127); //Greater Mana Potion GMP
+#item(365,5,10,80,127); //Invisibility Potion InvP
+#item(564,3,9,100,127); //3 to 9 Zombie Brain
+#item(681,15,25,100,127); //15 to 25 Mushroom
+#item(298,8,15,100,127); //10 to 15 Garlic
+#endchest;
+
+// Creed Lair - 1-Lich Meeting Room (hints at recipe for Ring of Shadow)
+#chest(380,1891,3000,5000);
+#lock(6,8,100);
+#trap(6,10,100);
+#item(536,90,99,100,127); //90 to 99 Etherite
+#item(547,1,3,100,127); //1 to 3 Infused Pure Yellow Crystals IPYC
+#item(497,4,9,100,127); //4 to 9 Blink Hound Furs BHF
+#item(573,1,1,40,127); //40% chance of 1 Small Moon Fragment SMF
+#endchest;
+
+// Creed Lair - Family Fun Room, N Side
+#chest(404,1904,1,300);
+#lock(5,7,100);
+#trap(3,7,100);
+#item(482,1,1,50,127); //50% chance of 1 Bone Knife
+#endchest;
+
+// Creed Lair - Family Fun Room, S Side
+#chest(392,1904,1,300);
+#lock(5,7,100);
+#trap(3,7,100);
+#item(274,4,9,100,127); //4 to 9 Bottles of Poison BoP
+#item(151,1,1,80,254); //80% chance of 1 GM Poison Glaive GMPG
+#item(442,1,1,20,127); //20% chance of 1 Ring of Remove Curse RoRC
+#endchest;
+
+// Creed Lair - Workshop Area
+#chest(380,1915,1,300);
+#lock(5,7,100);
+#trap(3,7,100);
+#item(378,12,14,100,127); // 2 to 14 Skull
+#item(698,20,50,25,127); //25% chance of 20 to 50 Black Ferrite
+#item(360,1,4,15,127); //15% chance of 1 to 4 Black Roses
+#item(575,1,1,15,127); //15% chance of 1 Tarnished Necklace
+#item(137,1,1,10,127); //10% chance of 1 Battle Axe of Power BAoP
+#item(158,1,1,10,127); //10% chance of 1 Mace of Power MoP
+#item(154,1,1,5,127); //5% chance of 1 Spear of Speed
+#endchest;
+
+// Creed Lair - Sleeping Quarters
+#chest(417,1915,1,1000);
+#lock(6,8,100);
+#trap(6,10,100);
+#item(31,1,1,100,127); //100% chance of 1 Dagger
+#item(439,1,1,10,127); //10% chance of 1 Lesser Protection Ring LPR
+#item(437,1,1,5,127); //5% chance of 1 Ring of Lightning Bolt RoLB
+#item(436,1,1,5,127); //5% chance of 1 Ring of Lesser Heal RoLH
+#item(592,1,1,10,127); //10% chance of 1 Ring of Stealth RoS
+#endchest;
+
+// Creed Lair - Final Chest
+#chest(402,1930,5000,10000);
+#lock(9,12,100);
+#trap(11,14,100);
+#item(166,1,1,100,127); //100% chance of 1 Holy Dagger HD
+#item(118,1,1,75,254); //75% chance of 1 GM Poison Dagger GMPD
+#item(114,1,1,75,127); //75% chance of 1 Dagger of Durability DoD
+#item(117,1,1,75,127); //75% chance of 1 Silver Dagger
+#item(115,1,1,30,127); //30% chance of 1 Dagger of Power DoP
+// #item(116,1,1,10,127); //10% chance of 1 Dagger of Speed - use for next floor//
+// #item(175,1,1,5,254); //5% chance of 1 GM Black RoP - use for next floor//
+// #item(184,1,1,5,254); //5% chance of 1 GM Black RoR - use for next floor//
+#endchest;
+
+// Crate
+#chest(411,1881,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(650,2,5,10,127); //Marali Whiskey
+#endchest;
+
+// Crate
+#chest(411,1882,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(92,1,1,10,127); //Black Plate Viking Helmet
+#endchest;
+
+// Crate
+#chest(411,1883,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(90,1,1,10,127); //Black Slotted Plate Helmet
+#endchest;
+
+// Crate
+#chest(411,1884,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(89,1,1,10,127); //Black Open Plate Helmet
+#endchest;
+
+// Crate
+#chest(411,1885,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(89,1,1,10,127); //Black Open Plate Helmet
+#endchest;
+
+// Crate
+#chest(411,1886,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(378,2,5,10,127); //Skull
+#endchest;
+
+// Crate
+#chest(397,1907,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(145,1,1,100,127); //1 Pair of Shears
+#endchest;
+
+// Crate
+#chest(398,1907,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(77,1,1,60,127); //60% chance of 1 Carving Knife
+#endchest;
+
+// Crate
+#chest(399,1907,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(273,2,20,10,127); //10 to 20 Packs of Nails
+#endchest;
+
+// Crate
+#chest(410,1909,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(285,3,6,10,127); //Ruby
+#endchest;
+
+// Crate
+#chest(411,1909,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(284,4,8,10,127); //Diamond
+#endchest;
+
+// Crate
+#chest(412,1909,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,10,127); //Volcanic Ash VA
+#endchest;
+
+// Crate
+#chest(383,1918,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(416,2,20,10,127); //Black Crystal
+#endchest;
+
+// Crate
+#chest(384,1918,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(543,2,20,10,127); //Infused Black Crystal
+#endchest;
+
+// Crate
+#chest(385,1918,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(458,2,5,10,127); //Pure Black Crystal
+#endchest;
+
+// Crate
+#chest(386,1918,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(550,2,5,10,127); //Infused Pure Black Crystal
+#endchest;
+
+// Crate
+#chest(387,1918,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(764,2,20,10,127); //Candle
+#endchest;
+
+// Crate
+#chest(388,1918,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(25,1,1,10,127); //Black Robe
+#endchest;
+
+//End Creed
+
+//End Skull Dungeon
+
+//************************************************************************
+
+//START Lava Dungeon
+
+#chest(1212,1921,505,3300);
+#lock(6,9,100);
+#trap(5,8,100);
+#item(580,1,1,8,127); //Charm of Undead Cleansing
+#item(361,0,5,90,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1213,1929,505,3300);
+#lock(6,9,100);
+#trap(5,8,100);
+#item(575,1,1,8,127); //Tarnished Necklace
+#item(361,0,3,100,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1211,1949,505,3300);
+#lock(6,9,100);
+#trap(5,8,100);
+#item(577,0,5,25,127); //Enchanted Cloth
+#item(361,0,5,60,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1210,1938,505,3300);
+#lock(6,9,100);
+#trap(5,8,100);
+#item(590,0,10,20,127); //Explosive Dust ED
+#item(361,0,5,60,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1181,1876,505,6300);
+#lock(8,10,100);
+#trap(5,8,100);
+#item(97,1,1,3,127); //Silver Katana
+#item(361,0,10,90,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1173,1952,505,4300);
+#lock(8,9,100);
+#trap(5,8,100);
+#item(409,0,100,75,127); //Fire Crystal
+#item(575,1,1,10,127); //Tarnished Necklace
+#endchest;
+
+#chest(1186,1932,505,4300);
+#lock(8,9,100);
+#trap(5,8,100);
+#item(409,0,100,75,127); //Fire Crystal
+#item(575,1,1,13,127); //Tarnished Necklace
+#endchest;
+
+#chest(1223,1942,505,5300);
+#lock(6,8,100);
+#trap(5,8,100);
+#item(299,10,25,90,127); //Volcanic Ash VA
+#item(600,1,1,13,127); //Essence of Durability EoD
+#endchest;
+
+#chest(1229,1885,505,3300);
+#lock(6,9,100);
+#trap(7,9,100);
+#item(576,1,1,18,127); //Pure Crystal Ring PCR
+#item(181,1,1,25,127); //Red Robe of Resistance Red RoR audited from Sack of Spice
+#endchest;
+
+#chest(1218,1885,505,7300);
+#lock(8,10,100);
+#trap(7,8,100);
+#item(576,1,1,18,127); //Pure Crystal Ring PCR
+#item(601,1,1,13,127); //Essence of Speed EoS
+#endchest;
+
+#chest(1169,1917,505,3300);
+#lock(6,9,100);
+#trap(5,8,100);
+#item(599,1,1,13,127); //Essence of Power EoP
+#item(361,0,10,80,127); //Greater Heal Potion GHP
+#endchest;
+
+#chest(1169,1881,505,3300);
+#lock(6,9,100);
+#trap(5,8,100);
+#item(576,1,1,8,127); //Pure Crystal Ring PCR
+#item(362,0,3,40,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1218,1909,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(409,2,20,10,127); //Fire Crystal
+#endchest;
+
+// Crate
+#chest(1218,1910,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(551,2,20,10,127); //Infused Fire Crystal
+#endchest;
+
+// Crate
+#chest(1218,1911,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(456,2,5,10,127); //Pure Fire Crystal
+#endchest;
+
+// Crate
+#chest(1218,1912,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(391,2,20,10,127); //Orange Crystal
+#endchest;
+
+// Crate
+#chest(1219,1909,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(541,2,20,10,127); //Infused Orange Crystal
+#endchest;
+
+// Crate
+#chest(1219,1910,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(453,2,5,10,127); //Pure Orange Crystal
+#endchest;
+
+// Crate
+#chest(1219,1911,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+// Crate
+#chest(1219,1912,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(193,1,1,10,127); //Flaming Sword
+#endchest;
+
+// Crate
+#chest(1217,1910,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(284,3,6,10,127); //Diamond
+#endchest;
+
+// Crate
+#chest(1217,1911,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(285,4,8,10,127); //Ruby
+#endchest;
+
+//End Lava Dungeon
+
+//************************************************************************
+
+//START Atoll & Shrine
+
+// CHESTS - UPDATE 2019-05-05, TWEAKS 2019-10-21
+// Atoll Micro Room (by Rittah's House) (I'd call it a cave not a room - C)
+#chest(1977,1797,1,2000);
+#lock(1,2,100);
+#trap(1,5,100);
+#item(258,10,40,10,127); //10% chance of 10 to 40 Logs
+#item(361,1,10,30,127); //1 to 10 Greater Heal Potion GHP
+#item(363,1,10,30,127); //1 to 10 Greater Detoxify Potion GDP
+#item(806,1,10,10,127); //1 to 10 Greater Mana PotionGMP
+#item(365,1,10,30,127); //1 to 10 Invisibility Potion InvP
+// #item(439,1,1,5,127); //5% chance of 1 Lesser Protection Ring LPR
+#item(161,1,1,10,127); //10% chance of 1 War Hammer of Power WHoP
+#item(180,1,1,5,127); //5% chance of 1 Light Blue Robe of Resistance Light Blue RoR
+#item(128,1,1,10,127); //10% chance of 1 Club of Power CoP
+// #item(193,1,1,1,254); //1% chance of 1 GM Flaming Sword GMFS
+#endchest;
+
+//End Atoll Tiny
+
+// SHRINE OF THE DISCIPLES
+// SHRINE - SHRINE AREAS
+// Wolf (2 Black Dragons.) - Shrine of Dethras
+#chest(1897,1740,100,1000); // This is the NE corner.
+#lock(5,9,100);
+#trap(4,8,100);
+#item(696,1,1,80,127); //80% chance of 1 Rogue Token
+#item(116,1,1,3,127); //3% chance of 1 Dagger of Speed DoS
+#item(598,1,1,5,127); //5% chance of 1 Ring of Shadow RoS
+#endchest;
+
+// Crate
+#chest(1898,1740,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(1898,1739,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(1897,1739,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(556,2,5,10,127); //Acidic Gland AG
+#endchest;
+
+#chest(1873,1740,100,1000); // This is the SE corner.
+#lock(5,9,100);
+#trap(4,8,100);
+#item(590,15,30,75,127); //15 to 30 Explosive Dust
+#item(601,1,1,3,127); //3% chance of 1 Essence of Speed EoS
+// #item(598,1,1,5,127); //5% chance of 1 Ring of Shadow RoS//
+#endchest;
+
+// Crate
+#chest(1873,1739,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(556,2,5,10,127); //Acidic Gland AG
+#endchest;
+
+// Crate
+#chest(1874,1739,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(274,2,5,10,127); //Bottle of Poison BoP
+#endchest;
+
+// Crate
+#chest(1874,1740,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Rat (Lion, Black Bears, Giants, Sand Dragons) - Shrine of Alvestia
+#chest(1956,1614,100,150);
+#lock(5,9,100);
+#trap(4,8,100);
+#item(383,1,5,25,127); //25% chance of Bag of Flour
+#item(353,1,5,25,127); //25% chance of Bundle of Wool
+#item(311,1,5,25,127); //25% chance of Fur
+#item(257,1,5,25,127); //25% chance of Empty Bottle
+#item(373,1,5,25,127); //25% chance of Bundle of Kindling
+#item(193,1,1,1,254); //1% chance of 1 GM Flaming Sword GMFS
+#item(439,1,1,15,127); //15% chance of 1 Lesser Protection Ring LPR
+#item(440,1,1,1,127); //1% chance of 1 Medium Protection Ring MPR
+#endchest;
+
+// Crate
+#chest(1957,1614,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(653,2,6,10,127); //Lerilin Creme Ale
+#endchest;
+
+// Crate
+#chest(1955,1614,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(33,1,1,10,254); //GM Stave
+#endchest;
+
+// Snake (PEs and SGs) - Shrine of Nystral
+#chest(1956,1640,100,500);
+#lock(5,9,100);
+#trap(4,8,100);
+#item(691,1,1,80,127); //80% chance of 1 Wizard Token
+#item(175,1,1,25,127); //25% chance of 1 Black Robe of Protection Black RoP
+#item(442,1,1,20,127); //20% of chance of 1 RoRC
+#item(597,1,1,3,127); //3% chance of 1 Lesser Mana Ring LMR
+#endchest;
+
+// Crate
+#chest(1957,1640,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(651,2,6,10,127); //Andris Champagne
+#endchest;
+
+// Crate
+#chest(1955,1640,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(646,2,6,10,127); //Red Wine
+#endchest;
+
+// Octopus (Gapers, pixies, Harpies, bats) - Shrine of Paulena
+#chest(1956,1666,100,3000);
+#lock(5,9,100);
+#trap(4,8,100);
+#item(692,1,1,80,127); //80% chance of 1 Druid Token
+#item(436,1,1,5,127); //5% chance of 1 Ring of Lesser Heal RoLH
+#item(594,1,1,20,127); //20% of chance of 1 Charm of Loyalty
+#endchest;
+
+// Crate
+#chest(1957,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1955,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Ginseng
+#endchest;
+
+// Dove (trolls, forest trolls, ants, sand dragon) - Shrine of Valdonna
+#chest(1956,1670,100,500);
+#lock(5,9,100);
+#trap(4,8,100);
+#item(694,1,1,80,127); //80% chance of 1 Fighter Token
+#item(162,1,1,5,127); //5% chance of 1 War Hammer of Speed WHoS
+#item(596,1,1,5,127); //5% of chance of 1 Ring of Brute Strength RoBS
+#endchest;
+
+// Crate
+#chest(1957,1670,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(28,1,1,10,254); //GM Long Sword
+#endchest;
+
+// Crate
+#chest(1957,1670,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(64,1,1,10,254); //GM Metal Shield
+#endchest;
+
+// Elephant (Tuskers, BHs, BMs) - Shrine of Ybarra
+#chest(1927,1693,100,1000);
+#lock(5,9,100);
+#trap(4,8,100);
+#item(695,1,1,80,127); //80% chance of 1 Ranger Token
+#item(135,1,1,2,127); //2% chance of 1 Short Bow of Speed SBoS
+#item(134,1,1,5,127); //5% chance of 1 Short Bow of Power SBoP
+#item(164,1,1,5,127); //5% chance of 1 Long Bow of Power LBoP
+#item(165,1,1,2,127); //2% chance of 1 Long Bow of Speed LBoS
+#item(163,1,1,1,254); //1% chance of 1 GM Long Bow of Durability GMLBoD
+#endchest;
+
+// Crate
+#chest(1928,1693,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(279,25,250,10,127); //Arrow
+#endchest;
+
+// Crate
+#chest(1926,1693,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(47,1,1,10,254); //GM Long Bow
+#endchest;
+
+// Fish (3 Liches) - Shrine of Mha
+#chest(1927,1644,100,2000);
+#lock(5,9,100);
+#trap(4,8,100);
+#item(693,1,1,75,127); //75% chance of 1 Cleric Token
+#item(171,1,1,25,127); //25% chance of 1 Light Blue Robe of Protection Light Blue RoP
+#item(437,1,1,5,127); //5% of chance of 1 Ring of Lightning Bolt RoLB
+#endchest;
+
+// Crate
+#chest(1928,1644,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1926,1644,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(289,1,1,10,127); //Silver Ring
+#endchest;
+
+// Spider  - two chests (Pandora's Box) - Shrine of Elara
+#chest(1905,1666,1000,8000); // N end of statue zone
+#lock(13,13,100);
+#trap(18,19,100)4
+#item(184,1,1,4,254); //4% chance of GM Black Robe of Resistance GM Black RoR
+#item(182,1,1,4,254); //4% chance of GM Blue Robe of Resistance GM Blue RoR
+#item(183,1,1,4,254); //4% chance of GM Brown Robe of Resistance GM Brown RoR
+#item(185,1,1,4,254); //4% chance of GM Green Robe of Resistance GM Green RoR
+#item(179,1,1,4,254); //4% chance of GM Grey Robe of Resistance GM Grey RoR GM Gray Robe of Resistance GM Gray RoR
+#item(180,1,1,4,254); //4% chance of GM Light Blue Robe of Resistance GM Light Blue RoR
+#item(181,1,1,4,254); //4% chance of GM Red Robe of Resistance GM Red RoR
+#item(186,1,1,4,254); //4% chance of GM Purple Robe of Resistance GM Purple RoR
+#item(187,1,1,4,254); //4% chance of GM Yellow Robe of Resistance GM Yellow RoR
+#endchest;
+
+// Level 14 Lock Chest - Took GM LMR from one of the GM Robe chests and put it here
+#chest(1907,1667,2000,10000);
+#lock(14,14,100);
+#trap(19,20,100);
+#item(597,1,1,3,254); //3% chance of GM Lesser Mana Ring GMLMR
+#endchest;
+
+// Crate
+#chest(1902,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1901,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1899,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1898,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1896,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(282,5,10,10,127); //Lesser Heal Potion LHP
+#endchest;
+
+// Crate
+#chest(1895,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(342,5,10,10,127); //Lesser Detoxify Potion LDP
+#endchest;
+
+// Crate
+#chest(1893,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1892,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(344,5,10,10,127); //Agility Potion
+#endchest;
+
+// Crate
+#chest(1890,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(345,5,10,10,127); //Elevate Mind Potion EM
+#endchest;
+
+// Crate
+#chest(1889,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(343,5,10,10,127); //Strength Potion
+#endchest;
+
+// Crate
+#chest(1887,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(364,5,10,10,127); //Full Detoxify Potion
+#endchest;
+
+// Crate
+#chest(1886,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(362,5,10,10,127); //Full Heal Potion
+#endchest;
+
+// Crate
+#chest(1884,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,5,10,10,127); //Night Vision Potion NV
+#endchest;
+
+// Crate
+#chest(1883,1666,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(366,5,10,10,127); //Nourish Potion
+#endchest;
+
+// Level 14 Lock Chest - Semi Hidden - Took GPR from one of the GM Robe chests and put it in here
+#chest(1878,1667,2000,10000);
+#lock(14,14,100);
+#trap(19,20,100);
+#item(441,1,1,3,127); //3% chance of 1 Greater Protection Ring GPR
+#endchest;
+
+#chest(1880,1666,1000,8000); // S end of statue zone
+#lock(13,13,100);
+#trap(18,19,100);
+#item(175,1,1,4,254); //4% chance of GM Black Robe of Protection GM Black RoP
+#item(173,1,1,4,254); //4% chance of GM Blue Robe of Protection GM Blue RoP
+#item(174,1,1,4,254); //4% chance of GM Brown Robe of Protection GM Brown RoP
+#item(176,1,1,4,254); //4% chance of GM Green Robe of Protection GM Green RoP
+#item(170,1,1,4,254); //4% chance of GM Grey Robe Protection GM Grey RoP GM Gray Robe of Protection GM Gray RoP
+#item(171,1,1,4,254); //4% chance of GM Light Blue Robe of Protection GM Light Blue RoP
+#item(172,1,1,4,254); //4% chance of GM Red Robe of Protection GM Red RoP
+#item(177,1,1,4,254); //4% chance of GM Purple Robe of Protection GM Purple RoP
+#item(178,1,1,4,254); //4% chance of GM Yellow Robe of Protection GM Yellow RoP
+#endchest;
+
+// Twilight Harbor Twilight Harbour
+#chest(1974,1615,1,500);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(362,5,20,10,127); //Full Heal Potion FHP
+#item(363,5,20,10,127); //Greater Detoxify Potion GDP
+#item(365,5,20,10,127); //Invisibility Potion InvP
+#item(283,5,20,10,127); //Lesser Mana Potion LMP
+#item(806,5,20,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1975,1615,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(341,1,2,10,127); //1 to 2 Raft
+#endchest;
+
+// Crate
+#chest(1983,1615,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(168,1,6,10,127); //1 to 6 Sextant
+#endchest;
+
+// Crate
+#chest(1984,1615,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(190,1,1,75,127); //75% chance of Eel Pole
+#item(3,1,1,50,127); //50% chance of Fishing Pole
+#item(189,1,1,75,127); //75% chance of Lobster Pole
+#endchest;
+
+// The River of the Dead - Moat with dead trees - hidden
+#chest(1977,1565,1,500);
+#lock(5,7,100);
+#trap(5,7,100);
+#item(299,5,15,100,127); //Volcanic Ash VA
+#item(576,1,1,10,127); //10% of chance of Pure Crystal Ring PCR
+#item(386,1,1,10,127); //10% chance of 1 Ice Crystal
+#item(574,1,3,40,127); //40% chance of 1 to 3 Merfolk Hair
+#item(572,1,3,40,127); //40% chance of 1 to 3 Nevia Flower
+#item(640,1,1,10,127); //10% chance of 1 Crystal Token
+#endchest;
+
+// The Labyrinth of Penance - Pillar Maze - 2 chests
+#chest(1978,1563,1,500);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(806,5,10,50,127); //50% chance of Greater Mana Potion GMP
+#item(361,5,10,50,127); //50% chance of Greater Heal Potion GHP
+#item(363,3,5,100,127); //100% chance of Greater Detoxify Potion GDP
+#item(595,1,1,10,127); //10% chance Charm of Purity
+#endchest;
+
+#chest(1979,1563,1,500);
+#lock(1,3,100);
+#trap(1,3,100);
+#item(806,5,10,50,127); //50% chance of Greater Mana Potion GMP
+#item(361,5,10,50,127); //50% chance of Greater Heal Potion GHP
+#item(363,3,5,100,127); //100% chance of Greater Detoxify Potion GDP
+#item(294,100,200,100,127); //100 to 200 Ginseng
+#endchest;
+
+// Crate
+#chest(1977,1563,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1980,1563,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,2,20,10,127); //Bandage
+#endchest;
+
+// The Cosmic Library
+#chest(1983,1679,500,1000);
+#lock(5,6,100);
+#trap(5,6,100);
+#item(385,1,1,80,127); //80% Ancient Tome
+#item(764,2,4,100,127); //Candle
+#item(640,1,1,10,127); //10% Crystal Token
+#endchest;
+
+// Crate
+#chest(1983,1678,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(307,2,20,10,127); //Bottle of Black Dye
+#endchest;
+
+// Crate
+#chest(1983,1677,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(293,10,50,10,127); //Leather Hide
+#endchest;
+
+// The Hall of Tranquility - Temple/Forge/Stable - 2 chests
+#chest(1966,1556,10,100); // Forge
+#lock(1,1,100);
+#trap(1,1,100);
+#item(76,1,2,100,127); //Blacksmith Hammer
+#item(45,1,2,100,127); //Woodworking Tools
+#item(46,1,2,100,127); //Tinkering Tools
+#item(145,1,2,100,127); //Shears
+#item(372,40,70,100,127); //100% chance of Ingots
+#item(258,10,30,100,127); //100% chance of Logs
+#item(273,20,30,100,127); //100% chance of Pack of Nails
+#item(291,50,150,100,127); //Feathers
+#item(292,5,10,50,127); //50% chance of Rolls of Cloth
+#item(183,1,1,15,127); //15% chance of Brown Robe of Resistance Brown RoR
+#endchest;
+
+#chest(1960,1549,100,1000); //No PG in this one until Charnath noticed
+#lock(1,1,100);
+#trap(1,1,100);
+#item(297,100,200,100,127); //Amber
+#item(275,5,10,100,127); //Dragon Tooth DT
+#item(302,100,200,100,127); //Electric Eel
+#item(298,100,200,100,127); //Garlic
+#item(294,100,200,100,127); //Ginseng
+#item(295,100,200,100,127); //Lotus Flower
+#item(296,100,200,100,127); //Mandrake Root
+#item(301,100,200,100,127); //Piece of Coal
+#item(299,100,200,100,127); //Volcanic Ash VA
+#item(300,100,200,100,127); //Poison Gland PG
+#item(174,1,1,15,127); //15% chance of Brown Robe of Protection Brown RoP
+#endchest;
+
+// The Walk of Illusions - Bedrooms and Storage
+#chest(1939,1567,100,500);
+#lock(5,6,100);
+#trap(5,6,100);
+#item(188,1,1,30,127); //30% chance of Dwarven Hand Axe DHA
+#item(807,1,1,5,127); //5% chance of Dwarven Mining Axe DMA
+#endchest;
+
+// Crate
+#chest(1938,1567,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(2,1,1,10,127); //Gray Robe Grey Robe
+#endchest;
+
+// Crate
+#chest(1940,1567,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(20,1,1,10,127); //Gray Wizard Hat Grey Wizard Hat
+#endchest;
+
+// The Garden of Remembrance - Garden of the Pink Trees
+#chest(1970,1578,100,500);
+#lock(5,6,100);
+#trap(5,6,100);
+#item(572,1,1,90,127); //90% chance of Nevia Flower
+#item(360,1,3,40,127); //40% chance of Black Rose
+#item(684,1,3,40,127); //40% chance of Blue Rose
+#item(796,1,3,40,127); //40% chance of Purple Rose
+#item(358,1,3,40,127); //40% chance of Red Rose
+#item(359,1,3,40,127); //40% chance of Yellow Rose
+#endchest;
+
+// Crate
+#chest(1970,1577,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(1970,1576,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// SHRINE - CAVE AREAS
+
+// The Crooked Descent - N Side
+#chest(1973,1765,1000,2000)
+#lock(6,6,100);
+#trap(4,6,100);
+#item(439,1,1,10,127); //10% chance of Lesser Protection Ring LPR
+#item(175,1,1,20,127); //20% chance of 1 Black Robe of Protection Black RoP
+#item(181,1,1,10,127); //10% chance of 1 Red Robe of Resistance RoR
+#item(361,10,20,100,127); //Greater Heal Potion GHP
+#item(363,10,20,100,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1973,1764,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1973,1763,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,10,20,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// The Sands of Time - Cave with Sand
+#chest(1870,1548,400,600)
+#lock(5,6,100);
+#trap(5,6,100);
+#item(392,3,7,100,127); //Yellow Crystal
+#item(600,1,1,80,127); //80 % chance of Essence of Durability EoD
+#endchest;
+
+// Crate
+#chest(1872,1548,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(763,2,5,10,127); //Grain of Red Sand
+#endchest;
+
+// Crate
+#chest(1868,1548,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// The Cavern of Repose - Cave with Temple + Forge - two chests
+#chest(1865,1569,10,100); //Forge
+#lock(1,1,100);
+#trap(1,1,100);
+#item(76,3,6,100,127); //Blacksmith Hammer
+#item(45,1,2,100,127); //Woodworking Tools
+#item(46,3,6,100,127); //Tinkering Tools
+#item(145,1,2,100,127); //Shears
+#item(372,20,30,100,127); //100% chance of Ingots
+#item(258,5,10,100,127); //100% chance of Logs
+#item(291,50,100,50,127); //50% chance of Feathers
+#item(292,5,10,50,127); //50% chance of Rolls of Cloth
+#item(183,1,1,15,127); //15% chance of Brown Robe of Resistance Brown RoR
+#endchest;
+
+// Crate
+#chest(1865,1568,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+#chest(1865,1567,100,1000); // Mages
+#lock(1,1,100);
+#trap(1,1,100);
+#item(297,10,100,100,127); //100% chance of Amber
+#item(275,5,10,100,127); //100% chance of Dragon Tooth DT
+#item(302,10,175,100,127); //100% chance of Electric Eel
+#item(298,10,200,100,127); //100% chance of Garlic
+#item(294,10,200,100,127); //100% chance of Ginseng
+#item(295,10,200,100,127); //100% chance of Lotus Flower
+#item(296,10,200,100,127); //100% chance of Mandrake Root
+#item(301,10,200,100,127); //100% chance of Piece of Coal
+#item(299,10,175,100,127); //100% chance of Volcanic Ash VA
+#item(300,10,175,100,127); //100% chance of Poison Glands PG
+#item(174,1,1,15,127); //15% chance of Brown Robe of Protection Brown RoP
+#endchest;
+
+// Chamber of Forgotten Memories - Cave with Statue + Chess
+#chest(1892,1601,100,200);
+#lock(5,6,100);
+#trap(5,6,100);
+#item(456,1,2,100,127); //Pure Fire Crystals audited was 2-8 and commented as normal
+#item(640,1,1,10,127); //10% chance of Crystal Token - Silver Knight Key
+#item(107,1,1,10,127); //Silver Broad Sword
+#item(107,1,1,5,254); //5% GM Silver Broad Sword
+#endchest;
+
+// Crate
+#chest(1892,1600,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(289,1,1,80,127); //1 Silver Ring
+#endchest;
+
+// Crate
+#chest(1891,1601,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(144,1,1,40,127); //Silver Hand Axe
+#endchest;
+
+// The Altar of Naught - Cave with Statue + Pot
+#chest(1886,1601,100,200);
+#lock(5,6,100);
+#trap(5,6,100);
+#item(599,1,1,10,127); //10% chance of Essence of Power EoP
+#item(498,1,1,60,127); //1 Zionidic Crystal
+#item(573,1,1,5,127); //5% Small Moon Fragment SMF
+#endchest;
+
+// Crate
+#chest(1886,1602,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(416,20,100,100,127); //20 to 100 Black Crystals
+#endchest;
+
+// Crate
+#chest(1886,1600,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(698,5,25,10,127); //Black Ferrite
+#endchest;
+
+//End Shrine and Atoll
+
+//************************************************************************
+
+//Trince
+#chest(1965,507,500,1500);
+#lock(8,10,100);
+#trap(1,12,100);
+#item(195,1,1,1,254); //1% chance of 1 GM Frost Axe GMFA
+#endchest;
+
+// Crate
+#chest(1963,505,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(698,2,5,10,127); //Black Ferrite
+#endchest;
+
+// Crate
+#chest(1963,506,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,2,5,10,127); //Ferrite
+#endchest;
+
+// Crate
+#chest(1963,507,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,2,5,10,127); //Log
+#endchest;
+
+// Crate
+#chest(1965,505,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1965,506,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+//END Trince
+
+//************************************************************************
+
+//START Migratory Harpies
+
+// Foehan Harpie Nest - Harpie Nest Eggs - Spring + Summer Only (Waking thru Red)
+#chest(985,1010,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(411,1,4,100,127); //Red Egg
+#endchest;
+
+// Ruins of Vermilion Bird - Harpie Nest Eggs - Spring + Summer Only (Waking thru Red)
+#chest(1218,989,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(411,1,4,100,127); //Red Egg
+#endchest;
+
+// SW Archipelago Island 6 (New in 46) - Harpie Nest Eggs - Fall + Winter (Harvest through Sleeping)
+// #chest(251,225,0,0);
+// #lock(1,1,0);
+// #trap(1,1,0);
+// #item(411,1,4,100,127); //Red Egg
+// #endchest;
+
+// SW Archipelago Island 11 (Thickly Forested) - Harpie Nest Eggs - Fall + Winter (Harvest through Sleeping)
+// #chest(357,453,0,0);
+// #lock(1,1,0);
+// #trap(1,1,0);
+// #item(411,1,4,100,127); //Red Egg
+// #endchest;
+
+//END Migratory Harpies
+
+//************************************************************************
+
+//START Ruins
+
+// Ruins of Crimson Thorns
+#chest(298,1342,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(358,1,1,1,127); //1% chance of 1 Red Rose
+#item(646,1,2,100,127); //100% chance of 1-2 Bottles of Red Wine
+#item(361,3,15,50,127); //50% chance of Greater Heal Potion GHP
+#item(363,3,15,50,127); //50% chance of Greater Detoxify Potion GDP
+#item(806,3,8,25,127); //25% chance of 3-8 Greater Mana Potion GMP
+#endchest;
+
+// Ruins of Equitas Concilium
+#chest(488,1438,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(275,1,2,10,127); //10% chance of 1-2 Dragon Tooth DT
+#item(279,50,100,50,127); //50% chance of 50-100 Arrow
+#item(365,3,8,90,127); //3-8 Invisibility Potion InvP
+#item(361,3,13,90,127); //Greater Heal Potion GHP
+#item(363,3,10,90,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Overgrown Ruined Marali Temple
+#chest(1529,1378,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(361,5,15,90,127); //Greater Heal Potion GHP
+#item(363,5,15,90,127); //Greater Detoxify Potion GDP
+#item(806,5,15,95,127); //Greater Mana Potion GMP
+#item(365,5,15,90,127); //Invisibility Potion InvP
+#item(294,1,100,90,127); //90% chance of 1-100 Ginseng
+#item(275,1,2,50,127); //50% chance of 1-2 Dragon Tooth DT
+#endchest;
+
+// Ruins of Abashiri - Oasis
+#chest(451,1104,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(654,6,6,50,127); //50% chance of 6 Red Nate's Rotgut Rum
+#item(373,1,6,50,127); //50% chance of 1-6 Bundles of Kindling
+#item(361,3,8,50,127); //50% chance of 3-8 Greater Heal Potion GHP
+#item(363,3,8,50,127); //50% chance of 3-8 Greater Detoxify Potion GDP
+#item(365,3,8,50,127); //50% chance of 3-8 Invisibility Potion InvP
+#item(341,1,1,1,127); //1% chance of a Raft
+#endchest;
+
+// Ruins of the Nethers (Yarr! Nethers Forever! - AM)
+#chest(1534,378,1,100);
+#lock(1,5,100);
+#trap(1,12,100);
+#item(361,3,10,50,127); //50% chance of Greater Heal Potion GHP
+#item(363,3,10,50,127); //50% chance of Greater Detoxify Potion GDP
+#item(806,3,10,25,127); //25% chance of Greater Mana Potion GMP
+#item(365,3,10,50,127); //50% chance of Invisibility Potion InvP
+#item(157,1,1,1,127); //1% chance of 1 Mace of Durability MoD (Mace Expert)
+#endchest;
+
+//END RUINS
+
+//************************************************************************
+
+//START Shadow Cave Night Cave Night Harpie Rift
+
+// UPDATE 2020-07-03
+
+// Shadow Cave
+#chest(245,1882,500,1500); // South End
+#lock(12,12,100);
+#trap(6,12,100);
+#item(816,1,1,10,127); //10% chance for 1 Slate Robe of Resistance Slate RoR
+#endchest;
+
+#chest(303,1909,250,1000); // Northeast End
+#lock(4,8,100);
+#trap(5,9,100);
+#item(361,3,10,80,127); // 80% Chance for 3-10 Greater Heal Potion GHP
+#item(363,3,10,80,127); // 80% Chance for 3-10 Greater Detoxify Potion GDP
+#item(806,3,10,80,127); // 80% Chance for 3-10 Greater Mana Potion GMP
+#endchest;
+
+#chest(303,1870,1,250); // Northwest End - What have you lot got against PG? - C - Sorry! - F
+#lock(4,8,100);
+#trap(5,9,100);
+#item(297,20,50,80,127); //80% chance for 20-50 Amber
+#item(275,1,5,40,127); //40% chance for 1-5 Dragon Tooth DT
+#item(302,20,50,70,127); //70% Chance for 20-50 Eel
+#item(298,20,50,70,127); //70% Chance for 20-50 Garlic
+#item(294,30,75,70,127); //70% Chance for 30-75 Ginseng
+#item(295,20,50,70,127); //70% Chance for 20-50 Lotus
+#item(296,20,50,70,127); //70% Chance for 20-50 Mandrake
+#item(301,20,50,70,127); //70% Chance for 20-50 Coal
+#item(299,20,50,60,127); //60% Chance for 20-50 Volcanic Ash VA
+#item(300,20,50,60,127); //60% Chance for 20-50 Poison Gland PG
+#endchest;
+
+// Crate
+#chest(302,1909,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(20,1,1,10,127); //Gray Robe
+#endchest;
+
+// Crate
+#chest(303,1908,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(2,1,1,10,127); //Gray Wizard Hat
+#endchest;
+
+// Crate
+#chest(303,1871,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(709,2,20,10,127); //Mandrake Cookie
+#endchest;
+
+// Crate
+#chest(303,1869,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(690,2,6,10,127); //Foehan Vodka
+#endchest;
+
+// Crate
+#chest(246,1882,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,5,10,10,127); //Night Vision Potion
+#endchest;
+
+// Crate
+#chest(246,1881,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(458,1,3,10,127); //Pure Black Crystal
+#endchest;
+
+// Crate
+#chest(245,1881,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(814,1,1,1,127); //Slate Robe
+#endchest;
+
+//END Shadow Cave
+
+//************************************************************************
+
+//START Windswept Islands Cove
+
+// Windswept Islands - The Coves
+#chest(1954,240,250,1000); // Cove 1
+#lock(5,9,100);
+#trap(5,12,100);
+#item(877,1,1,20,127); //20% Seashell Horn
+#item(154,1,1,10,127); //10% Spear of Speed
+#endchest;
+
+#chest(1954,270,1,250); // Cove 3
+#lock(4,8,100);
+#trap(5,9,100);
+#item(361,3,10,80,127); //3 to 10 Greater Heal Potion GHP
+#endchest;
+
+#chest(1908,234,1,250); // Cove 5
+#lock(4,8,100);
+#trap(5,9,100);
+#item(363,3,10,80,127); //3 to 10 Greater Detoxify Potion GDP
+#item(806,3,10,80,127); //3 to 10 Greater Mana Potion GMP
+#item(365,3,10,80,127); //3 to 10 Invisibility Potion InvP
+#endchest;
+
+//Again no PG - who here hates wizards? Hands up! * bol flas* - Faelan guilty of self hatred! Thanks Charnath!
+#chest(1917,208,1,250); // Cove 6
+#lock(4,8,100);
+#trap(5,12,100);
+#item(297,1,75,70,127); //Amber
+#item(275,1,5,20,127); //Dragon Tooth DT
+#item(302,1,25,70,127); //Eel
+#item(298,1,75,70,127); //Garlic
+#item(294,1,100,70,127); //Ginseng
+#item(295,1,75,70,127); //Lotus
+#item(296,1,75,70,127); //Mandrake
+#item(301,1,75,70,127); //Coal
+#item(299,1,25,70,127); //Volcanic Ash VA
+#item(300,1,25,70,127); //Poison Gland PG
+#item(362,1,5,20,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1931,213,1,250); // Cove 7 - The Lighthouse
+#lock(11,11,100);
+#trap(5,12,100);
+#item(813,1,1,25,127); //25% chance Sandy Brown Robe of Resistance Sandy Brown RoR
+#item(129,1,1,10,127); //10% Club of Speed CoS
+#endchest;
+
+#chest(1892,193,250,1000); // SW Basin
+#lock(5,9,100);
+#trap(5,12,100);
+#item(877,1,1,10,127); //10% Seashell Horn
+#item(812,1,1,25,127); //25% Sandy Brown Robe of Protection Sandy Brown RoP
+#endchest;
+
+#chest(1932,246,250,1000); // Inner Sea
+#lock(5,9,100);
+#trap(5,12,100);
+#item(877,1,1,25,127); //25% Seashell Horn
+#item(129,1,1,25,127); //25% Club of Speed CoS
+#endchest;
+
+#chest(1968,145,1,250); // Between Cove 8 and 9
+#lock(5,9,100);
+#trap(5,9,100);
+#item(258,15,35,90,127); //90% chance of 15-35 Logs
+#item(263,15,35,90,127); //90% chance of 15-35 Ferrite
+#item(341,1,1,5,127); //5% chance of 1 Raft
+#item(168,1,1,40,127); //40% chance of 1 Sextant
+#item(357,1,1,5,127); //5% chance of 1 Orb of Seeing OoS
+#endchest;
+
+#chest(1971,242,1,250); // Cove 11
+#lock(5,9,100);
+#trap(5,12,100);
+#item(574,1,1,10,127); //10% Merfolk Hair
+#endchest;
+
+// Crate
+#chest(1955,241,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(811,1,1,1,127); //Sandy Brown Robe
+#endchest;
+
+// Crate
+#chest(1955,240,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(190,1,1,10,127); //Eel Pole
+#endchest;
+
+// Crate
+#chest(1954,241,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(189,1,1,10,127); //Lobster Pole
+#endchest;
+
+// Crate
+#chest(1967,273,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(542,2,20,10,127); //Infused Purple Crystal
+#endchest;
+
+// Crate
+#chest(1966,273,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(539,2,20,10,127); //Infused Blue Crystal
+#endchest;
+
+// Crate
+#chest(1939,258,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(98,1,1,10,254); //GM Poison Katana
+#endchest;
+
+// Crate
+#chest(1938,258,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(108,1,1,10,254); //GM Poison Broad Sword
+#endchest;
+
+// Crate
+#chest(1921,261,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(389,2,20,10,127); //Blue Crystal
+#endchest;
+
+// Crate
+#chest(1920,261,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(390,2,20,10,127); //Purple Crystal
+#endchest;
+
+// Crate
+#chest(73,1738,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(450,2,5,10,127); //Pure Blue Crystal
+#endchest;
+
+// Crate
+#chest(74,1738,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(455,2,5,10,127); //Pure Purple Crystal
+#endchest;
+
+// Crate
+#chest(75,1738,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(251,1,1,10,254); //GM Brown Leather Arms
+#endchest;
+
+// Crate
+#chest(1922,180,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,5,10,10,127); //Log
+#endchest;
+
+// Cove 6 Actual Chest
+#chest(1922,181,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(275,5,10,10,127); //Dragon Tooth DT
+#endchest;
+
+// Crate
+#chest(1937,213,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(675,2,5,10,127); //Chirashizushi
+#endchest;
+
+// Cove 7 Actual Chest
+#chest(1936,213,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(385,1,1,10,127); //Ancient Tome
+#endchest;
+
+// Crate
+#chest(1935,213,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(362,5,10,10,127); //Full Heal Potion FHP
+#endchest;
+
+// Crate
+#chest(1934,213,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(364,5,10,10,127); //Full Detoxify Potion FDP
+#endchest;
+
+// Crate
+#chest(1933,213,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1932,213,1,2000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1958,130,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(654,2,6,10,127); //Red Nate's Rotgut Rum
+#endchest;
+
+// Crate
+#chest(1957,130,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1976,177,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(3,1,1,10,127); //Fishing Pole
+#endchest;
+
+// Crate
+#chest(1975,177,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(350,1,1,10,127); //Leather Belt
+#endchest;
+
+// Crate
+#chest(1976,206,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(278,15,30,10,127); //Board
+#endchest;
+
+// Crate
+#chest(1975,206,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(273,2,20,10,127); //Pack of Nails
+#endchest;
+
+// Crate
+#chest(1978,218,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,25,100,10,127); //Bandage
+#endchest;
+
+// Crate
+#chest(1978,217,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(373,2,5,10,127); //Bundle of Kindling
+#endchest;
+
+//END Windswept Islands
+
+//************************************************************************
+
+//START Troll Palace
+
+#chest(1923,52,1000,2500); // NW Lair
+#lock(5,9,100);
+#trap(5,12,100);
+#item(730,1,1,33,127); //33% Broken Ring
+#endchest;
+
+#chest(1918,86,1,300); // Lair Antechamber
+#lock(4,8,100);
+#trap(5,9,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#item(821,1,1,15,127); //15% 1 Copper Robe of Protection Copper RoP
+#endchest;
+
+#chest(1899,73,1,300); // West Courtyard //Hooray PG!
+#lock(4,8,100);
+#trap(5,9,100);
+#item(297,1,75,70,127); //Amber
+#item(275,1,5,20,127); //Dragon Tooth DT
+#item(298,1,75,70,127); //Garlic
+#item(294,1,100,70,127); //Ginseng
+#item(295,1,75,70,127); //Lotus
+#endchest;
+
+//never mix your DoS with your BSoD
+#chest(1875,35,1,300); // Southwest Wing
+#lock(4,8,100);
+#trap(5,9,100);
+#item(104,1,1,30,127); //30% chance of 1 Broad Sword of Durability BSoD
+#endchest;
+
+#chest(1866,81,1,300); // South Wing - Twisting Corridor
+#lock(5,9,100);
+#trap(7,12,100);
+#item(107,1,1,5,127); //5% chance of 1 Silver Broad Sword
+#endchest;
+
+#chest(1875,112,1,300); // Southeast Wing
+#lock(5,9,100);
+#trap(5,9,100);
+#item(105,1,1,10,127); //10% chance of 1 Broad Sword of Power BSoP
+#endchest;
+
+#chest(1897,145,1,300); // Forge
+#lock(4,8,100);
+#trap(5,9,100);
+#item(76,1,2,100,127); //100% chance of 1-2 Blacksmith Hammer
+#item(45,1,2,100,127); //100% chance of 1-2 Woodworking Tools
+#endchest;
+
+// Crate
+#chest(1901,146,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,5,10,10,127); //Ferrite
+#endchest;
+
+// Crate
+#chest(1902,146,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,5,10,10,127); //Log
+#endchest;
+
+// Crate
+#chest(1903,146,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(698,5,10,10,127); //Black Ferrite
+#endchest;
+
+// Crate
+#chest(1904,146,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(372,5,10,10,127); //Ingot
+#endchest;
+
+// Crate
+#chest(1905,146,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(278,5,10,10,127); //Board
+#endchest;
+
+// Crate
+#chest(1906,146,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(699,5,10,10,127); //Black Ingot
+#endchest;
+
+// Crate
+#chest(1875,110,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,2,20,10,127); //Bandage
+#endchest;
+
+// Crate
+#chest(1875,111,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1874,110,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(292,2,20,10,127); //Roll of Cloth
+#endchest;
+
+// Crate
+#chest(1874,111,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(145,1,1,10,127); //Shears
+#endchest;
+
+// Crate
+#chest(1874,112,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(371,2,5,10,127); //Rat Tail
+#endchest;
+
+// Crate
+#chest(1917,85,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(569,2,5,10,127); //Goo
+#endchest;
+
+// Crate
+#chest(1918,85,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(563,2,5,10,127); //Slime
+#endchest;
+
+// Crate
+#chest(1919,85,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1917,86,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1917,88,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1899,74,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(302,25,100,10,127); //Electric Eel
+#endchest;
+
+// Crate
+#chest(1899,75,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake Root
+#endchest;
+
+// Crate
+#chest(1900,73,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(1900,74,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(300,25,100,10,127); //Poison Gland
+#endchest;
+
+// Crate
+#chest(1900,75,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(299,25,100,10,127); //Volcanic Ash
+#endchest;
+
+// Crate
+#chest(1866,82,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(282,5,10,10,127); //Lesser Heal Potion LHP
+#endchest;
+
+// Crate
+#chest(1866,83,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(342,5,10,10,127); //Lesser Detoxify Potion LDP
+#endchest;
+
+// Crate
+#chest(1867,81,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1867,82,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,5,10,10,127); //Night Vision Potion NV
+#endchest;
+
+// Crate
+#chest(1867,83,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(366,5,10,10,127); //Nourish Potion
+#endchest;
+
+// Crate
+#chest(1876,35,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(284,4,8,10,127); //Diamond
+#endchest;
+
+// Crate
+#chest(1877,35,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(285,3,6,10,127); //Ruby
+#endchest;
+
+// Crate
+#chest(1875,36,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(387,2,20,10,127); //Green Crystal
+#endchest;
+
+// Crate
+#chest(1876,36,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(29,1,1,10,254); //GM Broad Sword
+#endchest;
+
+// Crate
+#chest(1877,36,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(29,1,1,10,127); //Broad Sword
+#endchest;
+
+// Crate
+#chest(1921,51,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(820,1,1,1,127); //Copper Robe
+#endchest;
+
+// Chest (split off)
+#chest(1921,52,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(822,1,1,10,127); //Copper Robe of Resistance Copper RoR
+#endchest;
+
+// Crate
+#chest(1921,53,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(767,2,20,10,127); //Gohoran Chocolate
+#endchest;
+
+// Crate
+#chest(1922,51,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(311,2,5,10,127); //Fur
+#endchest;
+
+// Chest (split off)
+#chest(1922,52,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(106,1,1,10,127); //10% Broad Sword of Speed BSoS
+#endchest;
+
+// Crate
+#chest(1922,53,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(654,2,5,10,127); //Red Nate's Rotgut Rum
+#endchest;
+
+//END Troll Palace
+
+//************************************************************************
+
+//START Plum and Grove
+
+// Bracken Grove + Plum Library
+#chest(72,1911,1,250); // Plum Library N
+#lock(2,4,100);
+#trap(5,10,100);
+#item(297,1,40,60,127); //Amber
+#item(302,1,25,60,127); //Eel
+#item(298,1,40,60,127); //Garlic
+#item(294,1,40,60,127); //Ginseng
+#item(295,1,40,60,127); //Lotus
+#item(296,1,40,60,127); //Mandrake
+#item(301,1,40,60,127); //Coal
+#item(300,1,25,60,127); //Poison Gland PG
+#item(299,1,25,60,127); //Volcanic Ash VA
+#endchest;
+
+#chest(69,1911,1,250); // Plum Library S
+#lock(2,4,100);
+#trap(5,10,100);
+#item(363,5,10,80,127); //5 to 12 Greater Detoxify Potion GDP
+#item(365,5,10,80,127); //5 to 12 Invisibility Potion InvP
+#item(361,5,10,80,127); //5 to 12 Greater Heal Potion GHP
+#endchest;
+
+#chest(71,1873,250,1250); // Bracken Grove - NW Corner
+#lock(6,6,100);
+#trap(6,12,100);
+#item(275,8,15,100,127); //100% chance for 8-15 Dragon Tooth DT
+#item(183,1,1,25,127); //25% chance for 1 Brown Robe of Resistance Brown RoR
+#endchest;
+
+// Crate
+#chest(73,1911,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(275,2,5,10,127); //Dragon Tooth DT
+#endchest;
+
+// Crate
+#chest(74,1911,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(71,1911,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(650,2,5,10,127); //Marali Whiskey (Birek)
+#endchest;
+
+// Crate
+#chest(70,1911,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(649,2,5,10,127); //Mirith Pale Ale (Birek)
+#endchest;
+
+// Crate
+#chest(68,1911,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(383,2,20,10,127); //Bag of Flour
+#endchest;
+
+// Crate
+#chest(67,1911,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,25,100,10,127); //Bandage
+#endchest;
+
+// Crate
+#chest(73,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(847,1,1,1,127); //Violet Robe
+#endchest;
+
+// Crate
+#chest(72,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(71,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(40,1,1,10,127); //Glaive
+#endchest;
+
+// Crate
+#chest(70,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(33,1,1,10,127); //Stave
+#endchest;
+
+// Crate
+#chest(69,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(45,1,1,10,127); //Woodworking Tools
+#endchest;
+
+// Crate
+#chest(68,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(76,1,1,10,127); //Blacksmith Hammer
+#endchest;
+
+// Crate
+#chest(67,1905,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(44,1,1,10,127); //Mining Axe
+#endchest;
+
+//END Plum
+
+//************************************************************************
+
+//START Rem's Revenge
+
+// CHESTS - UPDATE 2013-05-05
+//Nanuht and Cyzna
+
+//Rem's revenge
+#chest(1965,804,3500,7000);
+#lock(8,9,100);
+#trap(8,9,100);
+#item(162,1,1,10,127); //War Hammer of Speed WHoS
+#item(135,1,1,10,127); //Short Bow of Speed SBoS
+#item(175,1,1,25,127); //Black Robe of Protection Black RoP
+#item(203,1,1,80,127); //Black Jester hat - TRIVIA QUESTION - C
+#endchest;
+
+#chest(1938,809,3500,7000);
+#lock(1,3,100);
+#trap(8,9,100);
+#item(295,20,50,50); //Lotus Flower
+#item(436,1,1,10,127); //Ring of Lesser Heal RoLH
+#item(437,1,1,10,127); //Ring of Lightning Bolt RolB
+#item(288,1,1,80,127); //Gold Ring
+#item(287,1,1,80,127); //Platinum Ring
+// #item(440,1,1,10,127); //Medium Protection Ring MPR//
+#item(597,1,1,25,127); //Lesser Mana Ring LMR
+#endchest;
+
+#chest(1976,790,300,700);
+#lock(1,2,100);
+#trap(8,9,100);
+#item(362,3,5,100,127); //Full Heal Potion FHP
+#endchest;
+
+#chest(1950,811,1000,7000);
+#lock(2,3,100);
+#trap(8,9,100);
+#item(360,1,2,50,127); //Black Rose
+#item(385,1,1,25,127); //Ancient Tome
+#endchest;
+
+#chest(1951,826,1000,7000);
+#lock(2,3,100);
+#trap(8,9,100);
+#item(284,15,20,100,127); //Diamond(s are forever)
+#endchest;
+
+// Crate
+#chest(1950,826,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(409,2,20,10,127); //Fire Crystal
+#endchest;
+
+// Crate
+#chest(1949,826,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(416,2,20,10,127); //Black Crystal
+#endchest;
+
+// Crate
+#chest(1952,826,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(551,2,20,10,127); //Infused Fire Crystal
+#endchest;
+
+// Crate
+#chest(1953,826,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(543,2,10,20,127); //Infused Black Crystal
+#endchest;
+
+// Crate
+#chest(1954,826,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(193,1,1,10,127); //Flaming Sword
+#endchest;
+
+// Crate
+#chest(1964,835,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(378,2,20,10,127); //Skull
+#endchest;
+
+// Crate
+#chest(1964,834,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(244,1,1,10,127); //Black Leather Arms
+#endchest;
+
+// Crate
+#chest(1964,833,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(146,1,1,10,127); //Poison Hand Axe
+#endchest;
+
+// Crate
+#chest(1964,832,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(48,1,1,10,127); //Plate Breast
+#endchest;
+
+// Crate
+#chest(1964,831,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(62,1,1,10,127); //Plate Legs
+#endchest;
+
+// Crate
+#chest(1964,830,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(64,1,1,10,127); //Metal Shield
+#endchest;
+
+// Crate
+#chest(1951,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(308,2,5,10,127); //Bottle of Green Dye (Rem)
+#endchest;
+
+// Crate
+#chest(1952,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(69,1,1,10,127); //Brown Boots (Rem)
+#endchest;
+
+// Crate
+#chest(1953,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(16,1,1,10,127); //Brown Pants (Rem)
+#endchest;
+
+// Crate
+#chest(1954,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(6,1,1,10,127); //Red Shirt (Rem)
+#endchest;
+
+// Crate
+#chest(1955,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(357,1,1,10,127); //Orb of Seeing
+#endchest;
+
+// Crate
+#chest(1956,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(649,2,6,10,127); //Mirith Pale Ale
+#endchest;
+
+// Crate
+#chest(1957,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(763,2,5,10,127); //Grain of Red Sand
+#endchest;
+
+// Crate
+#chest(1958,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(1959,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(98,1,1,10,254); //GM Poison Katana
+#endchest;
+
+// Crate
+#chest(1960,836,1,500);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+//END Rem's Revenge
+
+//************************************************************************
+
+//START Twisting Caves, AKA Marali Dungeon, between Hell Lab and Jalux
+
+//twist3 chest
+#chest(1907,665,1000,5000);
+#lock(2,3,100);
+#trap(5,6,100);
+#item(111,1,1,5,127); //Scimitar of Speed
+#item(194,1,1,5,127); //Centaur Mining Axe CMA
+#item(131,1,1,15,127); //Flail of Power FoP
+#item(193,1,1,25,127); //Flaming Sword FS
+#item(181,1,1,5,127); //Red Robe of Resistance Red RoR
+#item(600,1,1,15,127); //Essence of Durability EoD
+#item(598,1,1,5,127); //Ring of Shadow RoS
+#endchest;
+
+//twist2 chest - Contains both portal keys needed for this area
+#chest(1890,788,500,1000);
+#lock(2,3,100);
+#trap(5,6,100);
+#item(416,15,20,100,127); //Black Crystal
+#item(284,15,20,100,127); //Diamond (twisting round my little finger)
+#item(139,1,1,10,127); //Silver Battle Axe
+#endchest;
+
+// Crate
+#chest(1940,718,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(60,1,1,10,127); //Yellow Robe
+#endchest;
+
+// Crate
+#chest(1940,719,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(73,1,1,10,127); //Yellow Boots
+#endchest;
+
+// Crate
+#chest(1940,720,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(93,1,1,10,127); //Yellow Wizard Hat
+#endchest;
+
+// Crate
+#chest(1941,718,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(653,2,5,10,127); //Lerilin Creme Ale
+#endchest;
+
+// Crate
+#chest(1941,719,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(650,2,5,10,127); //Marali Whiskey
+#endchest;
+
+// Crate
+#chest(1941,720,1,100);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(168,1,1,10,127); //Sextant
+#endchest;
+
+// Crate
+#chest(1924,760,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(392,2,20,10,127); //Yellow Crystal
+#endchest;
+
+// Crate
+#chest(1924,761,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(540,2,20,10,127); //Infused Yellow Crystal
+#endchest;
+
+// Crate
+#chest(1924,762,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1925,760,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(237,1,1,10,127); //Yellow Leather Breast
+#endchest;
+
+// Crate
+#chest(1925,761,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(242,1,1,10,127); //Yellow Leather Legs
+#endchest;
+
+// Crate
+#chest(1925,762,1,300);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(247,1,1,10,127); //Yellow Leather Arms
+#endchest;
+
+// Crate
+#chest(1829,759,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(279,25,100,10,127); //Arrow
+#endchest;
+
+// Crate
+#chest(1829,760,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(37,1,1,10,254); //GM Short Bow
+#endchest;
+
+// Crate
+#chest(1829,761,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(43,1,1,10,254); //GM Mace
+#endchest;
+
+// Crate
+#chest(1830,759,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(290,2,20,10,127); //Shaft
+#endchest;
+
+// Crate
+#chest(1830,760,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(291,2,20,10,127); //Feather
+#endchest;
+
+// Crate
+#chest(1830,761,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(31,1,1,10,254); //GM Dagger
+#endchest;
+
+// Crate
+#chest(1922,692,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(297,25,100,10,127); //Amber
+#endchest;
+
+// Crate
+#chest(1922,693,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(298,25,100,10,127); //Garlic
+#endchest;
+
+// Crate
+#chest(1922,694,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(294,25,100,10,127); //Ginseng
+#endchest;
+
+// Crate
+#chest(1923,692,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(295,25,100,10,127); //Lotus Flower
+#endchest;
+
+// Crate
+#chest(1923,693,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(296,25,100,10,127); //Mandrake
+#endchest;
+
+// Crate
+#chest(1923,694,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(301,25,100,10,127); //Piece of Coal
+#endchest;
+
+// Crate
+#chest(1864,649,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1864,650,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1865,649,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(282,5,10,10,127); //Lesser Heal Potion LHP
+#endchest;
+
+// Crate
+#chest(1865,650,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(342,5,10,10,127); //Lesser Detoxify Potion LDP
+#endchest;
+
+// Crate
+#chest(1866,649,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1866,650,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1877,680,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(362,5,10,10,127); //Full Heal Potion FHP
+#endchest;
+
+// Crate
+#chest(1878,680,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(364,5,10,10,127); //Full Detoxify Potion FDP
+#endchest;
+
+// Crate
+#chest(1879,680,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(366,5,10,10,127); //Nourish Potion
+#endchest;
+
+// Crate
+#chest(1877,681,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1878,681,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1879,681,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(343,5,10,10,127); //Strength Potion
+#endchest;
+
+//END Twisting Caves
+
+//************************************************************************
+
+//START Lab aka Hell Mage Hell Lab
+// Temple - Infused Pure Purple Crystal
+#chest(1898,411,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(549,1,3,100,127); //Infused Pure Purple Crystal IPPC
+#endchest;
+
+#chest(1899,411,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(549,1,3,100,127); //Infused Pure Purple Crystal IPPC
+#endchest;
+
+#chest(1900,411,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(549,1,3,100,127); //Infused Pure Purple Crystal IPPC
+#endchest;
+
+#chest(1901,411,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(549,1,3,100,127); //Infused Pure Purple Crystal IPPC
+#endchest;
+
+#chest(1902,411,0,0);
+#lock(1,1,0);
+#trap(1,1,0);
+#item(549,1,3,100,127); //Infused Pure Purple Crystal IPPC
+#endchest;
+
+//hell mage chest
+#chest(1895,486,1000,5000); //edited down from 40-80k
+#lock(8,10,100);
+#trap(8,10,100);
+#item(188,1,1,5,127); //Dwarven Hand Axe DHA
+#item(385,1,1,5,127); //Ancient Tome
+#item(138,1,1,15,127); //Battle Axe of Speed BAoS
+#item(165,1,1,15,127); //Long Bow of Speed LBoS
+#item(172,1,1,20,127); //Red Robe of Protection Red RoP
+#item(179,1,1,5,127); //Grey Robe of Resistance Grey RoR Gray Robe of Resistance Gray RoR
+#item(180,1,1,5,127); //Light Blue Robe of Resistance Light Blue RoR
+#item(181,1,1,25,127); //Red Robe of Resistance Red RoR
+#item(182,1,1,5,127); //Blue Robe of Resistance Blue RoR
+#item(183,1,1,5,127); //Brown Robe of Resistance Brown RoR
+#item(184,1,1,5,127); //Black Robe of Resistance Black RoR
+#item(185,1,1,5,127); //Green Robe of Resistance Green RoR
+#item(186,1,1,5,127); //Purple Robe of Resistance Purple RoR
+#item(187,1,1,5,127); //Yellow Robe of Resistance Yellow RoR
+#endchest;
+
+//temple chest 1
+#chest(1901,463,1,1000);
+#lock(2,3,100);
+#trap(5,6,100);
+#item(188,1,1,10,127); //Dwarven Hand Axe DHA
+#item(385,1,1,5,127); //Ancient Tome
+#item(396,1,1,5,127); //Bracken Seed
+// #item(138,1,1,10,127); //Battle Axe of Speed BAoS
+#item(172,1,1,5,127); //Red Robe of Protection Red RoP
+#endchest;
+
+//temple chest 2
+#chest(1901,451,1,1000);
+#lock(2,3,100);
+#trap(5,6,100);
+#item(436,1,1,10,127); //Ring of Lesser Heal RoLH
+#item(173,1,1,5,127); //Blue Robe of Protection Blue RoP
+#item(170,1,1,5,127); //Grey Robe of Protection Grey RoP Gray Robe of Protection Gray RoP
+#item(172,1,1,5,127); //Red Robe of Protection Red RoP
+#endchest;
+
+//MG area chest
+#chest(1868,373,1,1000);
+#lock(1,2,100);
+#trap(9,10,100);
+#item(76,5,10,100,127); //Blacksmith Hammer
+#item(362,5,10,80,127); //Full Heal Potion FHP
+#item(363,5,10,80,127); //Greater Detoxify Potion GDP
+#item(299,20,40,80,127); //Volcanic Ash Va
+#item(172,1,1,5,127); //Red Robe of Protection Red RoP
+#endchest;
+
+//dead-end corridor
+#chest(1869,439,1,1000);
+#lock(6,7,100);
+#trap(9,10,100);
+#item(285,5,10,100,127); //Ruby
+#item(286,1,1,10,127); //Crystal Ring
+#item(190,1,1,10,127); //Eel Pole
+#item(181,1,1,10,127); //Red Robe of Resistance Red RoR
+#endchest;
+
+//dead forge
+#chest(1869,453,1,1000);
+#lock(8,10,100);
+#trap(9,10,100);
+#item(416,15,20,100,127); //Black Crystal
+#item(115,1,1,10,127); //Dagger of Power DoP
+#item(172,1,1,10,127); //Red Robe of Protection Red RoP
+#endchest;
+
+//portal
+#chest(1894,386,1,1000);
+#lock(1,2,100);
+#trap(5,6,100);
+#item(416,15,20,100,127); //Black Crystal
+#endchest;
+
+// Crate
+#chest(1884,478,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(651,2,5,10,127); //Andris Champagne
+#endchest;
+
+// Crate
+#chest(1884,479,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(383,2,20,10,127); //Bag of Flour
+#endchest;
+
+// Crate
+#chest(1884,480,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(266,2,5,10,127); //Lobster Pie
+#endchest;
+
+// Crate
+#chest(1884,481,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(351,2,5,10,127); //Mug of Ale
+#endchest;
+
+// Crate
+#chest(1884,482,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(794,1,1,1,127); //Orange Robe
+#endchest;
+
+// Crate
+#chest(1891,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(551,2,20,10,127); //Infused Fire Crystal
+#endchest;
+
+// Crate
+#chest(1892,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(541,2,20,10,127); //Infused Orange Crystal
+#endchest;
+
+// Crate
+#chest(1893,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(538,2,20,10,127); //Infused Red Crystal
+#endchest;
+
+// Crate
+#chest(1894,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(540,2,20,10,127); //Infused Yellow Crystal
+#endchest;
+
+// Crate
+#chest(1896,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(193,1,1,10,127); //Flaming Sword
+#endchest;
+
+// Crate
+#chest(1897,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(357,1,1,10,127); //Orb of Seeing
+#endchest;
+
+// Crate
+#chest(1898,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(103,1,1,10,254); //GM Poison Long Sword
+#endchest;
+
+// Crate
+#chest(1899,486,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(279,25,100,10,127); //Arrow
+#endchest;
+
+// Crate
+#chest(1898,431,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(378,2,5,10,127); //Skull
+#endchest;
+
+// Crate
+#chest(1898,432,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(259,2,5,10,127); //Bandage
+#endchest;
+
+// Crate
+#chest(1898,433,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(257,2,20,10,127); //Empty Bottle
+#endchest;
+
+// Crate
+#chest(1898,434,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(361,5,10,10,127); //Greater Heal Potion GHP
+#endchest;
+
+// Crate
+#chest(1898,435,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(363,5,10,10,127); //Greater Detoxify Potion GDP
+#endchest;
+
+// Crate
+#chest(1898,436,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(365,5,10,10,127); //Invisibility Potion
+#endchest;
+
+// Crate
+#chest(1898,437,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(283,5,10,10,127); //Lesser Mana Potion LMP
+#endchest;
+
+// Crate
+#chest(1898,438,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(806,5,10,10,127); //Greater Mana Potion GMP
+#endchest;
+
+// Crate
+#chest(1877,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(362,5,10,5,127); //Full Heal Potion FHP
+#endchest;
+
+// Crate
+#chest(1878,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(364,5,10,5,127); //Full Detoxify Potion FDP
+#endchest;
+
+// Crate
+#chest(1879,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(282,5,10,10,127); //Lesser Heal Potion LHP
+#endchest;
+
+// Crate
+#chest(1880,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(342,5,10,10,127); //Lesser Detoxify Potion LDP
+#endchest;
+
+// Crate
+#chest(1881,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(346,5,10,10,127); //Night Vision Potion
+#endchest;
+
+// Crate
+#chest(1882,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(366,5,10,10,127); //Nourish Potion
+#endchest;
+
+// Crate
+#chest(1883,426,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(343,5,10,10,127); //Strength Potion
+#endchest;
+
+// Crate
+#chest(1870,385,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(263,5,10,10,127); //Ferrite
+#endchest;
+
+// Crate
+#chest(1871,385,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(698,5,10,10,127); //Black Ferrite
+#endchest;
+
+// Crate
+#chest(1869,386,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(258,5,10,10,127); //Log
+#endchest;
+
+// Crate
+#chest(1870,386,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(536,78,156,10,127); //Etherite
+#endchest;
+
+// Crate
+#chest(1871,386,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(76,1,1,10,127); //Blacksmith Hammer
+#endchest;
+
+// Crate
+#chest(1872,386,1,1000);
+#lock(6,6,100);
+#trap(3,3,100);
+#item(45,1,1,10,127); //Woodworking Tools
+#endchest;
+
+//END Hell Lab
+
+//END END ************************************************************************
+
+//Audited by Charnath, Feb 2021, various items tweaked, and some

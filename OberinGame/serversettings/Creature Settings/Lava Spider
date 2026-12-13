@@ -1,0 +1,84 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Lava Spider
+//*************************************************************************//
+SPEED=50;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=80;
+STRENGTH=90;
+INTELLIGENCE=30;
+DEXTERITY=80;
+ALIGNMENT=0;
+MIN_GOLD=21;
+MAX_GOLD=52;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=TRUE;
+CORPSE_ID=36;
+LOCK=0;
+MIN_DAMAGE=7;
+MAX_DAMAGE=23;
+ATTACK_RANGE=1;
+ARMOR_RATING=50;
+MAGIC_RESIST=100;
+POISONOUS=35;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=TRUE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=8;
+TRACKING_LEVEL=8;
+TAMING_LEVEL=8;
+SIZE=1;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(300,2,4); // 2 to 4 poison glands
+#inventory(421,2,2); // 2 fangs
+#inventory(299,2,5); // 2 to 5 ash
+#inventory(562,0,8); //legs

@@ -1,0 +1,95 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Wraith
+//*************************************************************************//
+SPEED=35;
+DOMAIN=3;
+MOBILE=TRUE;
+HIT_POINTS=150;
+STRENGTH=70;
+INTELLIGENCE=250;
+DEXTERITY=250;
+ALIGNMENT=0;
+MIN_GOLD=150;
+MAX_GOLD=250;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=TRUE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=FALSE;
+CORPSE_ID=1;
+LOCK=6;
+MIN_DAMAGE=100;
+MAX_DAMAGE=150;
+ATTACK_RANGE=2;
+ARMOR_RATING=0;
+MAGIC_RESIST=15;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=FALSE;
+UNDEAD=TRUE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=12;
+TRACKING_LEVEL=12;
+TAMING_LEVEL=101;
+SIZE=3;
+MAGERY_LEVEL=15;
+USE_SKILLS=50;
+SELFHEAL_CHANCE=50;
+SELFHEAL_TRIGGER=20;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+#skill(5,0,35); // Disorienting blast, creature only ability
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+#if (ENGLISH,CHASING,HUMAN) say(I will feast on your soul!);
+#if (ENGLISH,HIDING,HUMAN) say(You can't hide for long!);
+#if (ENGLISH,JUST_HID,HUMAN) say(I can see into the shadows.);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+//#inventory(294,0,15); // 0 to 10 ginseng
+//#inventory(295,0,15); // 0 to 10 lotus flowers
+//#inventory(296,0,15); // 0 to 10 mandrake roots
+//#inventory(297,0,15); // 0 to 10 amber
+//#inventory(298,0,15); // 0 to 10 garlic
+//#inventory(299,0,20); // 0 to 10 volcanic ash
+//#inventory(300,0,15); // 0 to 10 poison glands
+//#inventory(301,0,15); // 0 to 10 coal
+//#inventory(302,0,15); // 0 to 10 electric eels
+//#inventory(275,0,1); // 0 to 10 DT
+//#inventory(378,1,1); // 1 skull

@@ -1,0 +1,538 @@
+//*************************************************************************//
+// TEMPLATE FOR CREATURE SETTINGS
+//*************************************************************************//
+// This is a template for the creature settings.
+// Please use this template as a reference on how to set and alter the creature settings,
+// as well as how to add a new creature.
+//
+// At the bottom of this template is a commentless list that you can copy.
+// 
+// For a new creature, make sure the name of the file is the name of the creature.
+//
+// In the future, please use the website tool to make and alter creatures.
+
+//********************//
+// SPEED
+//********************//
+// This stat determines how fast a creature walks around.
+// Possible values: 20-1000
+// Lower is faster
+SPEED=48;
+
+
+//********************//
+// DOMAIN
+//********************//
+// This stat determines where a creature can walk.
+// Possible values are integers:
+// 1 - Land: Ability to walk on all land tiles, but not water.
+// 2 - Water: Ability to walk on all water tiles, but not land.
+// 3 - Air: Ability to walk on both land and water tiles.
+DOMAIN=1;
+
+//********************//
+// MOBILE
+//********************//
+// This stat determines wether a monster can walk around or not.
+// Possible values are either TRUE or FALSE
+MOBILE=TRUE;
+
+//********************//
+// HIT_POINTS
+//********************//
+// This stat determines how much health a creature has.
+// Possible values: 1-100000
+HIT_POINTS=90;
+
+//********************//
+// STRENGTH
+//********************//
+// This stat determines how much strength a creature has,
+// which should technically determine how hard it hits.
+// Sadly this is not yet the case.
+// The only real use right now is the Anatomy message.
+// Players have equal strength to health, so generally the
+// strength and health in creatures could be equal, though it is not necessary.
+// Possible values: 1-100000
+STRENGTH=90;
+
+//********************//
+// INTELLIGENCE
+//********************//
+// This stat determines how much intelligence a creature has.
+// This doesn't have a lot of influence, but it is good to keep it around
+// in case we do decide to make stats count for more.
+// Possible values: 1-100000
+INTELLIGENCE=60;
+
+//********************//
+// DEXTERITY
+//********************//
+// This stat determines the dexterity of a creature.
+// Equal story to intelligence.
+// Possible values: 1-100000
+DEXTERITY=50;
+
+//********************//
+// ALIGNMENT
+//********************//
+// The alignment of the creature
+// Possible values:
+// 0 - Evil
+// 1 - Good
+// 2 - Neutral
+ALIGNMENT=0;
+
+//********************//
+// MIN_GOLD
+//********************//
+// The minimum amount of gold the creature carries.
+// Possible values: 0-1000000
+MIN_GOLD=5;
+
+//********************//
+// MAX_GOLD
+//********************//
+// The maximum amount of gold the creature carries.
+// Possible values: 0-1000000
+MAX_GOLD=20;
+
+//********************//
+// SEEK_GOLD
+//********************//
+// A boolean that determines wether or not the creature will loot gold.
+// TRUE or FALSE
+SEEK_GOLD=TRUE;
+
+//********************//
+// SEEK_MAGIC
+//********************//
+// A boolean that determines wether or not the creature will pick up magical items.
+// TRUE or FALSE
+SEEK_MAGIC=TRUE;
+
+//********************//
+// SEEK_WEAPONS
+//********************//
+// A boolean that determines wether or not the creature will pick up weapons and armour.
+// TRUE or FALSE
+SEEK_WEAPONS=TRUE;
+
+//********************//
+// BLEEDS
+//********************//
+// A boolean that determines wether or not the creature leaves a bloody trail when wounded.
+// TRUE or FALSE
+BLEEDS=TRUE;
+
+//********************//
+// CORPSE_ID
+//********************//
+// An integer pointing to the /drop container to put the creature loot in.
+// Set to 1 if no body (bag)
+// Possible values: 1 to 449
+CORPSE_ID=14;
+
+//********************//
+// LOCK
+//********************//
+// The strength of the lock on the body when a creature dies.
+// 0: no lock
+// A player can pick a lock up to 2 higher then their lockpicking skill.
+// Possible values: 0-100
+LOCK=2;
+
+//********************//
+// MIN_DAMAGE
+//********************//
+// The minimum amount of melee damage a creature deals.
+// Possible values: 0-100000
+MIN_DAMAGE=5;
+
+//********************//
+// MAX_DAMAGE
+//********************//
+// The maximum amount of melee damage a creature deals.
+// Possible values: 0-100000
+MAX_DAMAGE=11;
+
+//********************//
+// ATTACK_RANGE
+//********************//
+// The maximum range of a creature's attack.
+// For example, a skeleton has 1, a sea serpent has 2.
+// Possible values: 1-10
+ATTACK_RANGE=1;
+
+//********************//
+// ARMOR_RATING
+//********************//
+// The amount of Armor Rating a creature has.
+// This is a percentage of the damage that gets removed
+// Possible values: 1-100000
+ARMOR_RATING=5;
+
+//********************//
+// MAGIC_RESIST
+//********************//
+// The amount of Magic Resistance a creature has.
+// This is a percentage of the damage that gets taken
+// Contrarty to armor rating, a lower value means damage will be lower
+// Calc: damage = damage * (magic_resist/100)
+// So if magic resist = 10, damage = 100
+// damage = damage * 0.1 = 100 * 0.1 = 10
+// If magic resist = 200, damage = 100
+// damage = damage * 200 / 100 = damage * 2 = 100 * 2 = 200
+// 100: no change to damage
+// below 100: damage is lowered
+// above 100: damage is increased
+// Possible values: 1-1000
+MAGIC_RESIST=30;
+
+//********************//
+// POISONOUS
+//********************//
+// The chance a creature has to inflict poison on another creature or player
+// Possible values: 0-100
+POISONOUS=25;
+
+//********************//
+// CAUSE_FESTERING
+//********************//
+// The chance a creature has to inflict festering on another creature or player
+// Possible values: 0-100
+CAUSE_FESTERING=25;
+
+//********************//
+// CURSE
+//********************//
+// The chance a creature has to inflict a curse on another creature or player
+// Possible values: 0-100
+CURSE=20;
+
+//********************//
+// POISON_IMMUNITY
+//********************//
+// Determines wether or not a creature can be poisoned.
+// TRUE or FALSE
+POISON_IMMUNITY=FALSE;
+
+//********************//
+// CAUSE_FESTERING
+//********************//
+// Determines wether or not a creature can get festering wounds.
+// TRUE or FALSE
+FESTERING_IMMUNITY=FALSE;
+
+//********************//
+// MEAT_EATER
+//********************//
+// Determines wether or not a creature eats meat
+// TRUE or FALSE
+MEAT_EATER=TRUE;
+
+//********************//
+// VEG_EATER
+//********************//
+// Determines wether or not a creature eats non-meat food
+// TRUE or FALSE
+VEG_EATER=FALSE;
+
+//********************//
+// HIGH_MORALE
+//********************//
+// Determines wether or not a creature has a high morale.
+// High morale creatures will not run away when heavily wounded.
+// (Low morale creatures will still retaliate when cornered)
+HIGH_MORALE=TRUE;
+
+//********************//
+// FIRE
+//********************//
+// Determines wether or not a creature is of the fire elemental type.
+// This only indicates wether it can walk through fire field or not.
+FIRE=TRUE;
+
+//********************//
+// UNDEAD
+//********************//
+// Determines wether or not a creature is undead or not.
+// This determines wether silver weapons deal more damage.
+// This determines wether TU deals damage or not.
+// ...
+// WARNING: IN THE PAST, UNDEAD HAD HIGH MORALE, THIS IS NO LONGER THE CASE
+// PLEASE SET HIGH MORALE TO TRUE IF THIS IS THE DESIRED OUTCOME
+UNDEAD=FALSE;
+
+//********************//
+// METAL
+//********************//
+// A boolean that indicates if a creature uses a metal weapon (for the sound)
+// ex: Skeleton and Lizard man would have the value at TRUE
+METAL=TRUE;
+
+//********************//
+// BLUNT
+//********************//
+// A boolean that indicates if a creature uses a blunt weapon for the sound  ('Thwack' sound)
+// ex: Giant would have the value at TRUE
+BLUNT=FALSE;
+
+//********************//
+// LEVEL
+//********************//
+// The level of the creature
+// Possible values: 1-100
+LEVEL=5;
+
+//********************//
+// TRACKING_LEVEL
+//********************//
+// The required level of tracking to be able to track the creature
+// Set very high if you don't want it to be trackable
+// Possible values: 1-101
+TRACKING_LEVEL=5;
+
+//********************//
+// TAMING_LEVEL
+//********************//
+// The required taming level to be able to tame the creature
+// Set to 101 if not tameable
+// Possible values: 1-101
+TAMING_LEVEL=101;
+
+//********************//
+// MAGERY_LEVEL
+//********************//
+// The level of magery for the creature
+// Higher level: stronger spells
+// Higher level: faster spell cast speed
+// Possible values: 1-100
+MAGERY_LEVEL=5;
+
+//********************//
+// SIZE
+//********************//
+// Something to do with tracking and anatomy, values go up to and including 3
+// 0 = white, 1 = yellow, 2 = blue, 3 = red
+SIZE=1;
+
+//********************//
+// USE_SKILLS
+//********************//
+// Chance of the creature to use skills from the skill list (similar to spellcast chance)
+USE_SKILLS=20;
+
+//********************//
+// SELFHEAL_CHANCE
+//********************//
+// Chance to heal self when the trigger condition is met (similar to spellcast chance
+SELFHEAL_CHANCE=98;
+
+//********************//
+// SELFHEAL_TRIGGER
+//********************//
+// The hp the creature must be blelow to be able to cast heal on itself
+// For example, if remaining creature hp is 50, and trigger is 50, it won't have a chance to heal
+// But if remaining creautre hp is 49, it will have a chance (the self heal chance)
+// Possible values: 0-100000
+SELFHEAL_TRIGGER=0;
+
+//********************//
+// SELF_DETOXIFY_CHANCE
+//********************//
+// Chance to detoxify self when poisoned
+SELF_DETOXIFY_CHANCE=0;
+
+//********************//
+// KEEP_DISTANCE
+//********************//
+// The amount of steps a ranged, non-magical creature should maintain
+// or the amount it'll come towards, but not take the last steps
+// We would have to test this
+// Possible values: 0-10
+KEEP_DISTANCE=0;
+
+//********************//
+// ATTACK_TYPE
+//********************//
+// The type of attacker the creature is (Default: 1)
+// Possible values are 1,2 and 3
+// 1: Melee/physical attacks only
+// 2: Magic attacks only
+// 3: Able to do both physical and magic attacks
+// For example
+// Bracken is pure magic, so ATTACK_TYPE=2;
+// Giant is pure melee, so ATTACK_TYPE=1;
+// Lizard Shaman has both melee & magic, so ATTACK_TYPE=3;
+// If we were to set the shaman to 1, it wouldn't cast spells
+// Likewise, changing it to 2 would make it so it doesn't attack with melee
+ATTACK_TYPE=1;
+
+//********************//
+// PHYSICAL_ATTACK_SPEED
+//********************//
+// This defines the time in ticks between each physical attack
+// One tick is 1/60th of a second, or 60 ticks = 1 second
+// The default for monsters is 3.33 seconds, or 200 ticks
+PHYSICAL_ATTACK_SPEED=200;
+
+//********************//
+// MAGICAL_ATTACK_SPEED
+//********************//
+// This defines the time in ticks between each magical spell
+// One tick is 1/60th of a second, or 60 ticks = 1 second
+// The default for monsters is 10 seconds, or 600 ticks
+// In the past, magery_level would remove 10 ticks per magery_level
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(1000,0,35); //FB
+#spell(1501,0,25); // chaos field
+#spell(331,0,10);  // LB
+#spell(1010,0,20); //summon skells
+
+//********************//
+// SKILL LIST
+//********************//
+// A list of skills
+// ITEM_ID: every skill is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#skill(2100,0,10);
+#skill(2101,0,10);
+#skill(2102,0,10);
+#skill(2103,0,100);
+#skill(2104,0,30);
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+
+#if (ENGLISH,CHASING,HUMAN) say(You can't escape ... sssss);
+#if (ENGLISH,CHASING,WIZARD) say(Run magic user .. sss);
+#if (ENGLISH,CHASING,FIGHTER) say(Must.. eat...);
+#if (ENGLISH,CHASING,RANGER) say(aaahhhhhgggg);
+#if (ENGLISH,CHASING,ROGUE) say(mmmMMMmmmMMMmmm);
+
+#if (ENGLISH,RETREATING) say(ssss ... Show mercy);
+
+#if (ENGLISH,ATTACKING,HUMAN) say(Die human .... ssssss);
+#if (ENGLISH,ATTACKING,CLERIC) say(Meet your Godssss.);
+#if (ENGLISH,ATTACKING,WIZARD) say(Die mage ... ssss);
+#if (ENGLISH,ATTACKING,WIZARD) say(You run like ssssssnail.);
+#if (ENGLISH,ATTACKING,FIGHTER) say(Sssssssssssssssssss);
+#if (ENGLISH,ATTACKING,PET) say(Kill the beassssst.);
+
+#if (ENGLISH,KILLING,HUMAN) say(ssss ... DIE!);
+#if (ENGLISH,KILLING,HUMAN) say(Death to Humansssss..);
+#if (ENGLISH,KILLING,HUMAN) say(Ssss... Sssss.. Sssss...);
+#if (ENGLISH,KILLING,HUMAN) say(You are sssslow.);
+#if (ENGLISH,KILLING,HUMAN) say(We will win.);
+#if (ENGLISH,KILLING,PET) say(Die!);
+
+#if (ENGLISH,HIDING,HUMAN) say(Ssssssilly human can not hide from usssss.);
+#if (ENGLISH,JUST_HID,HUMAN) say(I can ssssmell you.);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(288,1,10); // 1 in 10 gold ring
+#inventory(297,0,10); // 0 to 10 amber
+#inventory(298,0,10); // 0 to 10 garlic
+
+//*************************************************************************//
+// CREATURE SETTINGS: CREATURE
+//*************************************************************************//
+SPEED=35;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINT=0;
+STRENGTH=0;
+INTELLIGENCE=0;
+DEXTERITY=0;
+ALIGNMENT=0;
+MIN_GOLD=0;
+MAX_GOLD=0;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=TRUE;
+CORPSE_ID=1;
+LOCK=0;
+MIN_DAMAGE=0;
+MAX_DAMAGE=0;
+ATTACK_RANGE=1;
+ARMOR_RATING=0;
+MAGIC_RESIST=100;
+POISONOUS=0;
+CAUSE_FESTERING=25;
+CURSE=0;
+POISON_IMMUNITY=FALSE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=1;
+TRACKING_LEVEL=1;
+TAMING_LEVEL=1;
+MAGERY_LEVEL=0;
+SIZE=1;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item

@@ -1,0 +1,76 @@
+; OpenPlay.def - Windows DLL Export Definitions
+; 
+; PURPOSE:
+; Defines which OpenPlay functions are exported from OpenPlay.dll on Windows.
+; On macOS, exports are handled by openplay_darwin64.exp using -exported_symbols_list.
+; On Windows, we use this .def file with /DEF linker flag.
+;
+; LIMITATIONS:
+; This is a MINIMAL export list containing only the functions actually used by Oberin.
+; The complete OpenPlayWin.exp file lists ~90 exports, but many are:
+;   - macOS-specific (NSpDoModalHostDialog, etc.)
+;   - Unused by Oberin
+;   - AppleTalk-specific (we only use TCP/IP)
+;
+; WHY NOT USE OpenPlayWin.exp?
+; - Contains macOS-only functions that don't exist on Windows → linker errors
+; - .exp format (/EXPORT:Name) can't be used directly as .def EXPORTS section
+; - Would need conversion script to filter platform-specific symbols
+;
+; WHEN TO UPDATE:
+; If you get "undefined symbol" linker errors for OpenPlay functions:
+;   1. Check if the function exists in op_endpoint.cpp or other OpenPlay sources
+;   2. Add it to the EXPORTS section below
+;   3. Rebuild OpenPlay
+;
+; ALTERNATIVE APPROACH (not implemented):
+; Could generate this file from OpenPlayWin.exp by:
+;   - Filtering out macOS-only functions
+;   - Converting /EXPORT:Name → Name format
+;   - Would require build-time script
+;
+; MAINTAINER NOTES:
+; - Keep alphabetically sorted for easy maintenance
+; - Add comments for function groups
+; - Verify function exists in code before adding
+; - Check OpenPlayWin.exp for reference if needed
+;
+; Last updated: November 15, 2025
+; Status: Verified working for Oberin client-server on Windows
+
+LIBRARY OpenPlay
+EXPORTS
+    ; Protocol Layer - Core endpoint functions
+    ProtocolAcceptConnection
+    ProtocolCloseEndpoint
+    ProtocolGetStaleCallbackCount
+    ProtocolIsAlive
+    ProtocolOpenEndpoint
+    ProtocolReceivePacket
+    ProtocolRejectConnection
+    ProtocolResetStaleCallbackCount
+    ProtocolSendPacket
+    ProtocolSetTimeout
+    
+    ; NetSprocket - Game networking
+    NSpClearMessageHeader
+    NSpCreateIPAddressReference
+    NSpGame_Dispose
+    NSpGame_Host
+    NSpGame_Join
+    NSpInitialize
+    NSpMessage_Get
+    NSpMessage_Release
+    NSpMessage_Send
+    NSpPlayer_GetEnumeration
+    NSpPlayer_GetInfo
+    NSpPlayer_GetMyID
+    NSpPlayer_ReleaseEnumeration
+    NSpPlayer_ReleaseInfo
+    NSpProtocol_CreateIP
+    NSpProtocol_Dispose
+    NSpProtocol_New
+    NSpProtocolList_Append
+    NSpProtocolList_Dispose
+    NSpProtocolList_New
+    NSpReleaseAddressReference

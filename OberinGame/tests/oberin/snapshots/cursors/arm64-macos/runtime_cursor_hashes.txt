@@ -1,0 +1,15 @@
+Runtime cursor PNG hashes
+crsr_128: 0xe3f197ab66310581 dims=16x16 hotspot=5,8 mono_fallback=0
+crsr_129: 0xcba7e0fcfa8777bb dims=16x16 hotspot=7,0 mono_fallback=0
+crsr_130: 0x18eafb3da88cada8 dims=16x16 hotspot=8,1 mono_fallback=0
+crsr_131: 0x3dd8e8dfa288942a dims=16x16 hotspot=8,14 mono_fallback=0
+crsr_132: 0xef18b4f53caef4b4 dims=16x16 hotspot=1,8 mono_fallback=0
+crsr_133: 0x849aec37c0c278df dims=16x16 hotspot=14,8 mono_fallback=0
+crsr_134: 0x48b99dc41eac39d5 dims=16x16 hotspot=2,13 mono_fallback=0
+crsr_135: 0x16dcd729c9a80c90 dims=16x16 hotspot=13,13 mono_fallback=0
+crsr_136: 0x22059a877b1072f9 dims=16x16 hotspot=2,2 mono_fallback=0
+crsr_137: 0x65392c3b2e76621d dims=16x16 hotspot=13,2 mono_fallback=0
+crsr_138: 0x8757ed3ad6015a24 dims=16x16 hotspot=7,7 mono_fallback=0
+crsr_139: 0xe620734bc4cdc0d4 dims=16x16 hotspot=1,1 mono_fallback=0
+crsr_140: 0x1c95d37ee6820ba0 dims=16x16 hotspot=1,1 mono_fallback=0
+crsr_228: 0xd634acaafdebce9b dims=16x16 hotspot=8,8 mono_fallback=0

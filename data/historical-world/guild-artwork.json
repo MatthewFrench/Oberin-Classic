@@ -1,0 +1,262 @@
+{
+  "scope": "Static preservation and reference check, not a visual rendering test.",
+  "resource_container": "OberinGame/assets/Oberin Graphics/Emblems.pxt",
+  "resource_payload": "OberinGame/assets/Oberin Graphics/Emblems.pxt.rsrc",
+  "payload_bytes": 6131470,
+  "payload_sha256": "563930164f8871ad183deed74fb4a11c1fee076d454182b552f4f9a36278687c",
+  "matches_original_intake": true,
+  "pict_resource_ids": [
+    3000,
+    3001,
+    3003,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    3023,
+    3024,
+    3025,
+    3026,
+    3027,
+    3028,
+    3029,
+    3030,
+    3031,
+    3033,
+    3034,
+    3035,
+    3036,
+    3038,
+    3039,
+    3040,
+    3041,
+    3042,
+    3043,
+    3044,
+    3045,
+    3046,
+    3047,
+    3048,
+    3049,
+    3050,
+    3051,
+    3052,
+    3053,
+    3054
+  ],
+  "pict_resource_count": 49,
+  "indexed_halls": 41,
+  "unique_indexed_guild_labels": 39,
+  "mapped_guilds": [
+    {
+      "guild": "Andris Vanguard",
+      "picture_id": 3008,
+      "resource_present": true
+    },
+    {
+      "guild": "Black Roses",
+      "picture_id": 3020,
+      "resource_present": true
+    },
+    {
+      "guild": "Cavalier Knights",
+      "picture_id": 3030,
+      "resource_present": true
+    },
+    {
+      "guild": "Children of the Sun",
+      "picture_id": 3018,
+      "resource_present": true
+    },
+    {
+      "guild": "Circle of Friends",
+      "picture_id": 3023,
+      "resource_present": true
+    },
+    {
+      "guild": "Citrinitas Aegis",
+      "picture_id": 3039,
+      "resource_present": true
+    },
+    {
+      "guild": "Diluculo Guardians",
+      "picture_id": 3021,
+      "resource_present": true
+    },
+    {
+      "guild": "Dragon Riders",
+      "picture_id": 3015,
+      "resource_present": true
+    },
+    {
+      "guild": "Dragon's Gate",
+      "picture_id": 3047,
+      "resource_present": true
+    },
+    {
+      "guild": "Ebony Empire",
+      "picture_id": 3050,
+      "resource_present": true
+    },
+    {
+      "guild": "F.I.V.E.",
+      "picture_id": 3054,
+      "resource_present": true
+    },
+    {
+      "guild": "GYPSY",
+      "picture_id": 3009,
+      "resource_present": true
+    },
+    {
+      "guild": "Gold of the Gods",
+      "picture_id": 3042,
+      "resource_present": true
+    },
+    {
+      "guild": "Guardians",
+      "picture_id": 3028,
+      "resource_present": true
+    },
+    {
+      "guild": "Lerilin Vanguard",
+      "picture_id": 3007,
+      "resource_present": true
+    },
+    {
+      "guild": "Marali Vanguard",
+      "picture_id": 3031,
+      "resource_present": true
+    },
+    {
+      "guild": "Mirith Vanguard",
+      "picture_id": 3001,
+      "resource_present": true
+    },
+    {
+      "guild": "Ordo Chao",
+      "picture_id": 3052,
+      "resource_present": true
+    },
+    {
+      "guild": "Phoenix Dawn",
+      "picture_id": 3035,
+      "resource_present": true
+    },
+    {
+      "guild": "Raven Shield",
+      "picture_id": 3048,
+      "resource_present": true
+    },
+    {
+      "guild": "Red Battalion",
+      "picture_id": 3025,
+      "resource_present": true
+    },
+    {
+      "guild": "Rhovanion Rebels",
+      "picture_id": 3012,
+      "resource_present": true
+    },
+    {
+      "guild": "S.R.C.N.",
+      "picture_id": 3024,
+      "resource_present": true
+    },
+    {
+      "guild": "Samourai Freiheit",
+      "picture_id": 3016,
+      "resource_present": true
+    },
+    {
+      "guild": "Scamp",
+      "picture_id": 3051,
+      "resource_present": true
+    },
+    {
+      "guild": "Sect of the Crystal",
+      "picture_id": 3011,
+      "resource_present": true
+    },
+    {
+      "guild": "Serpent's Pledge",
+      "picture_id": 3000,
+      "resource_present": true
+    },
+    {
+      "guild": "Suzugane",
+      "picture_id": 3036,
+      "resource_present": true
+    },
+    {
+      "guild": "The Arctic Legion",
+      "picture_id": 3049,
+      "resource_present": true
+    },
+    {
+      "guild": "The Gestalts",
+      "picture_id": 3017,
+      "resource_present": true
+    },
+    {
+      "guild": "The Hidden Vale",
+      "picture_id": 3053,
+      "resource_present": true
+    },
+    {
+      "guild": "The Looting Jesters",
+      "picture_id": 3013,
+      "resource_present": true
+    },
+    {
+      "guild": "The Pillars",
+      "picture_id": 3040,
+      "resource_present": true
+    },
+    {
+      "guild": "Three Paths",
+      "picture_id": 3010,
+      "resource_present": true
+    },
+    {
+      "guild": "Tipsy Socialists",
+      "picture_id": 3027,
+      "resource_present": true
+    }
+  ],
+  "historical_labels_without_explicit_current_client_mapping": [
+    "A.R.R.",
+    "Abandoned",
+    "Game Master",
+    "all"
+  ],
+  "source_references": [
+    "OberinGame/src/Shell.c: Emblems.pxt resource loading",
+    "OberinGame/src/Graphics.c: guild-emblem mapping beginning near line 11200",
+    "OberinGame/src/GuildHalls.c: gh_InitGuildHalls / fi_LoadGuildHalls",
+    "OberinGame/serversettings/Oberin Halls/Halls Locations"
+  ],
+  "current_debug_staged_payload_checks": {
+    "client": {
+      "staged_file_exists": true,
+      "matches_source": true
+    },
+    "server": {
+      "staged_file_exists": true,
+      "matches_source": true
+    }
+  },
+  "content_policy": "Preserve supplied guild artwork, names and relationships; do not invent or reassign pictures. No removed web-only art restored."
+}

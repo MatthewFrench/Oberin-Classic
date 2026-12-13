@@ -1,0 +1,293 @@
+name: Native builds and releases
+
+"on":
+  push:
+    branches: [main]
+    tags: ['v*.*.*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      release_build:
+        description: Also validate Release packages without publishing
+        type: boolean
+        default: true
+
+# Use standard GitHub-hosted runners in a public community checkout only.
+permissions:
+  contents: read
+
+concurrency:
+  group: native-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ !startsWith(github.ref, 'refs/tags/') }}
+
+jobs:
+  plan:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      publish: ${{ steps.plan.outputs.publish }}
+      release_build: ${{ steps.plan.outputs.release_build }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check release identity and community inputs
+        id: plan
+        shell: bash
+        env:
+          MANUAL_RELEASE_BUILD: ${{ github.event_name == 'workflow_dispatch' && inputs.release_build }}
+        run: |
+          publish=false
+          if [[ "$GITHUB_REPOSITORY" == MatthewFrench/Oberin-Classic &&
+                "$GITHUB_EVENT_NAME" == push && "$GITHUB_REF" == refs/tags/* ]]; then
+            python3 OberinGame/tools/ci/release.py check-tag --tag "$GITHUB_REF_NAME"
+            publish=true
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+          release_build=$publish
+          if [[ "$MANUAL_RELEASE_BUILD" == true ]]; then release_build=true; fi
+          if [[ "$release_build" == true ]]; then
+            python3 OberinGame/tools/ci/release.py check-source
+          fi
+          echo "release_build=$release_build" >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: plan
+    name: Build and test ${{ matrix.platform }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: linux-x86_64
+            os: ubuntu-24.04
+            cc: gcc-14
+            cxx: g++-14
+          - platform: macos-arm64
+            os: macos-26
+            cc: clang
+            cxx: clang++
+          - platform: macos-x86_64
+            os: macos-26-intel
+            cc: clang
+            cxx: clang++
+          - platform: windows-x86_64
+            os: windows-2025
+            cc: clang-cl
+            cxx: clang-cl
+    env:
+      CC: ${{ matrix.cc }}
+      CXX: ${{ matrix.cxx }}
+      CMAKE_BUILD_PARALLEL_LEVEL: '3'
+      SDL_AUDIODRIVER: dummy
+      SDL_RENDER_DRIVER: software
+      OBERIN_REQUIRE_WINDOWS_CRT: '1'
+      OBERIN_EXPECTED_PLATFORM: ${{ matrix.platform }}
+      BUILD_RELEASE: ${{ needs.plan.outputs.release_build }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12'
+      - name: Install build tools
+        run: >-
+          python -m pip install --disable-pip-version-check
+          --only-binary=:all: cmake==4.2.3 ninja==1.13.0
+      - name: Install Linux desktop and test dependencies
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install --no-install-recommends -y \
+            gcc-14 g++-14 pkg-config xvfb xauth desktop-file-utils python3-gi gir1.2-glib-2.0 \
+            libasound2-dev libpulse-dev libpipewire-0.3-dev \
+            libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxfixes-dev \
+            libxi-dev libxss-dev libxtst-dev libxrender-dev libxkbcommon-dev \
+            libwayland-dev wayland-protocols libdecor-0-dev \
+            libdrm-dev libgbm-dev libgl1-mesa-dev libgles2-mesa-dev libegl1-mesa-dev \
+            libdbus-1-dev libibus-1.0-dev libudev-dev libusb-1.0-0-dev \
+            libfontconfig1-dev libcurl4-openssl-dev
+          # Ubuntu's GIO bindings belong to the distro interpreter.
+          /usr/bin/python3 -m unittest discover -s OberinGame/tools/tests -p test_linux_desktop_launcher.py
+      - name: Check out pinned Windows dependency tooling
+        if: runner.os == 'Windows'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: microsoft/vcpkg
+          ref: c52f7bd748185ef0e0daf033d9f2ddfc8a3449ea
+          path: .ci-vcpkg
+          persist-credentials: false
+      - name: Install static curl with Windows native TLS
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          & .\.ci-vcpkg\bootstrap-vcpkg.bat -disableMetrics
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          & .\.ci-vcpkg\vcpkg.exe install 'curl[core,ssl,winidn]:x64-windows-static-md' --disable-metrics
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Build, test and verify native archives
+        if: runner.os != 'Windows'
+        shell: bash
+        run: |
+          args=(--community)
+          if [[ "$BUILD_RELEASE" == true ]]; then args+=(--release); fi
+          python OberinGame/tools/ci/native_ci.py "${args[@]}"
+      - name: Build, test and verify Windows archives
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $vswhere = "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe"
+          $vs = & $vswhere -latest -products '*' -requires Microsoft.VisualStudio.Component.VC.Tools.x86.x64 -property installationPath
+          if (-not $vs) { throw 'Visual Studio C++ SDK is missing' }
+          & "$vs\Common7\Tools\Launch-VsDevShell.ps1" -Arch amd64 -HostArch amd64 -SkipAutomaticLocation
+          $clang = "$vs\VC\Tools\Llvm\x64\bin"
+          if (Test-Path "$clang\clang-cl.exe") { $env:PATH = "$clang;$env:PATH" }
+          $env:PATH = "$env:pythonLocation\Scripts;$env:ProgramFiles\Git\bin;$env:PATH"
+          Get-Command clang-cl -ErrorAction Stop
+          $env:CMAKE_TOOLCHAIN_FILE = "$env:GITHUB_WORKSPACE/.ci-vcpkg/scripts/buildsystems/vcpkg.cmake"
+          $env:VCPKG_TARGET_TRIPLET = 'x64-windows-static-md'
+          $ciArgs = @('--community')
+          if ($env:BUILD_RELEASE -eq 'true') { $ciArgs += '--release' }
+          python OberinGame/tools/ci/native_ci.py @ciArgs
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Upload Debug downloads
+        if: github.event_name == 'workflow_dispatch' && needs.plan.outputs.release_build == 'false'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-debug-${{ matrix.platform }}
+          path: dist/archives/debug/*
+          if-no-files-found: error
+          retention-days: 3
+          compression-level: 0
+      - name: Upload tested Release downloads
+        if: needs.plan.outputs.release_build == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-release-${{ matrix.platform }}
+          path: dist/archives/release/*
+          if-no-files-found: error
+          retention-days: 14
+          compression-level: 0
+      - name: Upload diagnostics
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-diagnostics-${{ matrix.platform }}
+          retention-days: 7
+          if-no-files-found: warn
+          path: |
+            OberinGame/build/*-tests.xml
+            OberinGame/build/build_all_ninja*/Testing/Temporary/LastTest.log
+            OberinGame/build/build_all_ninja*/Testing/Temporary/LastTestsFailed.log
+            OberinGame/build/build_all_ninja*/CMakeFiles/CMakeConfigureLog.yaml
+
+  rehearse:
+    needs: [plan, build]
+    if: github.event_name == 'workflow_dispatch' && needs.plan.outputs.release_build == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: native-release-*
+          path: release-assets
+          merge-multiple: true
+      - name: Validate all platforms together without publishing
+        run: |
+          python3 OberinGame/tools/ci/release.py assemble --directory release-assets
+          echo '### Dry run passed. Eight packages verified. Download the native-release artifacts from this run.' >> "$GITHUB_STEP_SUMMARY"
+          cat release-assets/SHA256SUMS.txt >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: release-preview
+          path: |
+            release-assets/SHA256SUMS.txt
+            release-assets/RELEASE_NOTES.md
+          if-no-files-found: error
+          retention-days: 14
+
+  sign-macos:
+    needs: [plan, build]
+    if: github.repository == 'MatthewFrench/Oberin-Classic' && github.event.repository.private == false && github.event_name == 'push' && startsWith(github.ref, 'refs/tags/') && needs.plan.outputs.publish == 'true' && vars.MACOS_SIGNING_ENABLED == 'true'
+    environment: release-signing
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - platform: macos-arm64
+            os: macos-26
+          - platform: macos-x86_64
+            os: macos-26-intel
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7.0.0
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: native-release-${{ matrix.platform }}
+          path: unsigned
+      - name: Sign, notarize and staple trusted Mac packages
+        env:
+          MACOS_CERTIFICATE_P12_BASE64: ${{ secrets.MACOS_CERTIFICATE_P12_BASE64 }}
+          MACOS_CERTIFICATE_PASSWORD: ${{ secrets.MACOS_CERTIFICATE_PASSWORD }}
+          MACOS_SIGNING_IDENTITY: ${{ secrets.MACOS_SIGNING_IDENTITY }}
+          ASC_API_KEY_P8: ${{ secrets.ASC_API_KEY_P8 }}
+          ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+          ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+        run: python OberinGame/tools/ci/sign_macos.py --input-dir unsigned --output-dir signed
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: native-signed-${{ matrix.platform }}
+          path: signed/*
+          retention-days: 14
+          if-no-files-found: error
+          compression-level: 0
+
+  publish:
+    needs: [plan, build, sign-macos]
+    if: >-
+      always() && !cancelled() && github.repository == 'MatthewFrench/Oberin-Classic' &&
+      github.event.repository.private == false && github.event_name == 'push' && startsWith(github.ref, 'refs/tags/') &&
+      needs.plan.outputs.publish == 'true' && needs.build.result == 'success' &&
+      (needs.sign-macos.result == 'success' ||
+      (needs.sign-macos.result == 'skipped' && vars.MACOS_SIGNING_ENABLED != 'true'))
+    runs-on: ubuntu-24.04
+    environment: release
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: native-release-*
+          path: release-assets
+          merge-multiple: true
+      - name: Replace Mac downloads with notarized archives
+        if: needs.sign-macos.result == 'success'
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: native-signed-*
+          path: release-assets
+          merge-multiple: true
+      - name: Verify eight downloads and publish the versioned release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MACOS_NOTARIZED: ${{ needs.sign-macos.result == 'success' }}
+        run: python3 OberinGame/tools/ci/release.py publish --directory release-assets

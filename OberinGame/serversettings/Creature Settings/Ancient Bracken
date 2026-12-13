@@ -1,0 +1,99 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Ancient Bracken
+//*************************************************************************//
+SPEED=320;
+DOMAIN=1;
+MOBILE=FALSE;
+HIT_POINTS=225;
+STRENGTH=100;
+INTELLIGENCE=150;
+DEXTERITY=20;
+ALIGNMENT=0;
+MIN_GOLD=44;
+MAX_GOLD=150;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=FALSE;
+CORPSE_ID=237;
+LOCK=0;
+MIN_DAMAGE=8;
+MAX_DAMAGE=22;
+ATTACK_RANGE=5;
+ARMOR_RATING=40;
+MAGIC_RESIST=20;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=11;
+TRACKING_LEVEL=11;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=11;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=55;
+SELF_DETOXIFY_CHANCE=0;
+SELFHEAL_TRIGGER=25;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=2;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=540;
+
+//********************//
+// SPELL LIST (Updated 29/05/2020 on test server)
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(3002,0,7); // Summon fay
+#spell(3003,350,40); // Poisonous bolt
+#spell(1018,250,20); // Entangle
+#spell(334,150,15); // Drain Mana
+#spell(338,250,5); // Paralyze
+#spell(339,150,13); // explosion
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(258,6,18); // 6 to 18 logs
+#inventory(275,0,1); // 0 to 1 dragon teeth
+#inventory(294,0,8); // 0 to 8 ginseng
+#inventory(295,0,8); // 0 to 8 lotus flowers
+#inventory(296,0,8); // 0 to 8 mandrake roots
+#inventory(297,0,15); // 0 to 15 amber
+#inventory(298,0,8); // 0 to 8 garlic
+#inventory(299,0,8); // 0 to 8 volcanic ash
+#inventory(300,0,8); // 0 to 8 poison glands
+#inventory(301,0,8); // 0 to 8 coal
+#inventory(302,0,8); // 0 to 8 electric eels
+#inventory(557,0,2); // 0 to 2 bracken roots
+#inventory(879,0,1); // 0 to 1 Amber Fossil

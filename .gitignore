@@ -1,0 +1,31 @@
+# Local build trees and dependency caches
+/build/
+/OberinGame/build/
+/.cache/
+/OberinGame/.cache/
+
+# Local settings and OS metadata
+.DS_Store
+*.pbxuser
+.env
+.env.local
+.env.*.local
+/OberinGame/server-runtime.local.json
+/OberinGame/tools/ci/node_modules/
+
+# Mutable account data must never enter the release source tree.
+/OberinGame/serversettings/Accounts/
+/OberinGame/serversettings_CR/Accounts/
+
+# Generated benchmark history and visual diagnostics, not test baselines.
+/OberinGame/lib/pomme/tests/test_data/timings/
+/OberinGame/lib/pomme/tests/test_data/temporary/
+/OberinGame/oberin_creature_artifacts/
+/OberinGame/oberin_effect_artifacts/
+/OberinGame/oberin_effect_artifacts_neutral/
+
+# Generated packaging, compilation database and Python bytecode.
+/dist/
+/OberinGame/compile_commands.json
+__pycache__/
+*.pyc

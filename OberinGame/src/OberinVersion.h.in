@@ -1,0 +1,21 @@
+#ifndef OBERIN_VERSION_H
+#define OBERIN_VERSION_H
+
+#define kOberinAppVersion "@OBERIN_APP_VERSION@"
+
+#define kOberinNetworkProtocolVersion @OBERIN_NETWORK_PROTOCOL_VERSION@
+#define kOberinNetworkProtocolVersionString "@OBERIN_NETWORK_PROTOCOL_VERSION@"
+
+#define kOberinAccountFileFormatVersion @OBERIN_ACCOUNT_FILE_FORMAT_VERSION@
+#define kOberinAccountFileFormatVersionString "@OBERIN_ACCOUNT_FILE_FORMAT_VERSION@"
+
+#define kOberinContentCompatibilityVersion @OBERIN_CONTENT_COMPATIBILITY_VERSION@
+#define kOberinContentCompatibilityVersionString "@OBERIN_CONTENT_COMPATIBILITY_VERSION@"
+
+// Legacy aliases retained while older identifiers are phased out.
+#define kNetworkCompatibilityToken kOberinNetworkProtocolVersionString
+#define kBuildVersion kOberinAppVersion
+#define kServerVersion kOberinAccountFileFormatVersionString
+#define kClientVersion kOberinNetworkProtocolVersionString
+
+#endif

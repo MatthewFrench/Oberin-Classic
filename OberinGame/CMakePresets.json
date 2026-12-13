@@ -1,0 +1,1599 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": {
+    "major": 3,
+    "minor": 25,
+    "patch": 0
+  },
+  "configurePresets": [
+    {
+      "name": "compiler-launcher-configuration",
+      "hidden": true,
+      "cacheVariables": {
+        "CMAKE_C_COMPILER_LAUNCHER": "$penv{CMAKE_C_COMPILER_LAUNCHER}",
+        "CMAKE_CXX_COMPILER_LAUNCHER": "$penv{CMAKE_CXX_COMPILER_LAUNCHER}"
+      }
+    },
+    {
+      "name": "default-configuration",
+      "hidden": true,
+      "inherits": "compiler-launcher-configuration",
+      "cacheVariables": {
+        "BUILD_CLIENT": "OFF",
+        "BUILD_SERVER": "OFF"
+      }
+    },
+    {
+      "name": "client-configuration",
+      "hidden": true,
+      "inherits": "default-configuration",
+      "cacheVariables": {
+        "BUILD_CLIENT": "ON"
+      }
+    },
+    {
+      "name": "server-configuration",
+      "hidden": true,
+      "inherits": "default-configuration",
+      "cacheVariables": {
+        "BUILD_SERVER": "ON"
+      }
+    },
+    {
+      "name": "all-configuration",
+      "hidden": true,
+      "inherits": "default-configuration",
+      "cacheVariables": {
+        "BUILD_CLIENT": "ON",
+        "BUILD_SERVER": "ON"
+      }
+    },
+    {
+      "name": "client-ninja",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "client-ninja-native-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_arm64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "client-ninja-native-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_x86_64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "client-ninja-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_arm64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "client-ninja-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_x86_64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "client-ninja-release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_release",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "client-ninja-release-native-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_release_arm64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "client-ninja-release-native-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_release_x86_64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "client-ninja-release-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_release_arm64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "client-ninja-release-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_release_x86_64",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "client-ninja-strict",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_strict",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "OBERIN_WARNINGS_AS_ERRORS": "ON",
+        "OBERIN_STRICT_LOCAL_PARITY": "ON"
+      }
+    },
+    {
+      "name": "client-ninja-asan",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_asan",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS": "-g -O0 -fsanitize=address -fno-omit-frame-pointer",
+        "CMAKE_C_FLAGS": "-g -O0 -fsanitize=address -fno-omit-frame-pointer",
+        "CMAKE_EXE_LINKER_FLAGS": "-fsanitize=address"
+      }
+    },
+    {
+      "name": "all-ninja",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_all_ninja",
+      "inherits": "all-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "all-ninja-native-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_all_ninja_arm64",
+      "inherits": "all-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "all-ninja-native-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_all_ninja_x86_64",
+      "inherits": "all-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "all-ninja-release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_all_ninja_release",
+      "inherits": "all-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "all-ninja-release-native-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_all_ninja_release_arm64",
+      "inherits": "all-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "all-ninja-release-native-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_all_ninja_release_x86_64",
+      "inherits": "all-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "server-ninja",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "server-ninja-native-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_arm64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "server-ninja-native-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_x86_64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "server-ninja-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_arm64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "server-ninja-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_x86_64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "server-ninja-release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_release",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "server-ninja-release-native-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_release_arm64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "server-ninja-release-native-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_release_x86_64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "server-ninja-release-arm64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_release_arm64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "arm64"
+      }
+    },
+    {
+      "name": "server-ninja-release-x86_64",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_release_x86_64",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release",
+        "CMAKE_OSX_ARCHITECTURES": "x86_64"
+      }
+    },
+    {
+      "name": "server-ninja-strict",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_strict",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "OBERIN_WARNINGS_AS_ERRORS": "ON",
+        "OBERIN_STRICT_LOCAL_PARITY": "ON"
+      }
+    },
+    {
+      "name": "server-ninja-asan",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_server_ninja_asan",
+      "inherits": "server-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "CMAKE_CXX_FLAGS": "-g -O0 -fsanitize=address -fno-omit-frame-pointer",
+        "CMAKE_C_FLAGS": "-g -O0 -fsanitize=address -fno-omit-frame-pointer",
+        "CMAKE_EXE_LINKER_FLAGS": "-fsanitize=address"
+      }
+    },
+    {
+      "name": "client-ninja-linux-gui",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_linux_gui",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "client-ninja-linux-gui-release",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/build_client_ninja_linux_gui_release",
+      "inherits": "client-configuration",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    },
+    {
+      "name": "default-xcode-configuration",
+      "hidden": true,
+      "inherits": "compiler-launcher-configuration",
+      "cacheVariables": {
+        "BUILD_CLIENT": "ON",
+        "BUILD_SERVER": "ON"
+      }
+    },
+    {
+      "name": "xcode",
+      "generator": "Xcode",
+      "binaryDir": "${sourceDir}/build/build_xcode",
+      "inherits": "default-xcode-configuration",
+      "cacheVariables": {
+        "CMAKE_CONFIGURATION_TYPES": "Debug;Release",
+        "CMAKE_C_COMPILER": "/usr/bin/clang",
+        "CMAKE_CXX_COMPILER": "/usr/bin/clang++",
+        "CREATE_SEPARATE_DEBUG_RELEASE_TARGETS": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "all-ninja",
+      "configurePreset": "all-ninja"
+    },
+    {
+      "name": "all-ninja-native-arm64",
+      "configurePreset": "all-ninja-native-arm64"
+    },
+    {
+      "name": "all-ninja-native-x86_64",
+      "configurePreset": "all-ninja-native-x86_64"
+    },
+    {
+      "name": "all-ninja-ci-debug",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug",
+        "pomme_tests_debug",
+        "pomme_benchmarks_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-native-arm64-ci-debug",
+      "configurePreset": "all-ninja-native-arm64",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug",
+        "pomme_tests_debug",
+        "pomme_benchmarks_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-native-x86_64-ci-debug",
+      "configurePreset": "all-ninja-native-x86_64",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug",
+        "pomme_tests_debug",
+        "pomme_benchmarks_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-ci-debug-no-bench",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug",
+        "pomme_tests_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-ci-debug-oberin",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-server-debug",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "all-ninja-native-arm64-server-debug",
+      "configurePreset": "all-ninja-native-arm64",
+      "targets": [
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "all-ninja-native-x86_64-server-debug",
+      "configurePreset": "all-ninja-native-x86_64",
+      "targets": [
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "all-ninja-resource-preflight-all",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "resource_preflight_all"
+      ]
+    },
+    {
+      "name": "all-ninja-release",
+      "configurePreset": "all-ninja-release"
+    },
+    {
+      "name": "all-ninja-ci-release",
+      "configurePreset": "all-ninja-release",
+      "targets": [
+        "ci_client_verify_release_build",
+        "ci_server_verify_release_build"
+      ]
+    },
+    {
+      "name": "all-ninja-ci-release-no-bench",
+      "configurePreset": "all-ninja-release",
+      "targets": [
+        "client_app_release",
+        "server_app_release",
+        "pomme_tests_release",
+        "openplay_tests_release",
+        "openplay_cross_runtime_release",
+        "oberin_fx_snapshot_suite",
+        "oberin_server_directory_bootstrap_service_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-ci-release-oberin",
+      "configurePreset": "all-ninja-release",
+      "targets": [
+        "client_app_release",
+        "server_app_release",
+        "openplay_tests_release",
+        "openplay_cross_runtime_release",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "all-ninja-server-release",
+      "configurePreset": "all-ninja-release",
+      "targets": [
+        "server_app_release"
+      ]
+    },
+    {
+      "name": "all-ninja-parallel-openplay-pomme",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "ci_client_parallel_openplay_pomme_build"
+      ]
+    },
+    {
+      "name": "all-ninja-parallel-openplay",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "ci_client_parallel_openplay_build"
+      ]
+    },
+    {
+      "name": "client-ninja",
+      "configurePreset": "client-ninja"
+    },
+    {
+      "name": "client-ninja-arm64",
+      "configurePreset": "client-ninja-arm64"
+    },
+    {
+      "name": "client-ninja-x86_64",
+      "configurePreset": "client-ninja-x86_64"
+    },
+    {
+      "name": "client-ninja-strict",
+      "configurePreset": "client-ninja-strict"
+    },
+    {
+      "name": "client-ninja-strict-client-debug",
+      "configurePreset": "client-ninja-strict",
+      "targets": [
+        "client_app_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-strict-resource-preflight-all",
+      "configurePreset": "client-ninja-strict",
+      "targets": [
+        "resource_preflight_all"
+      ]
+    },
+    {
+      "name": "client-ninja-strict-ci-debug",
+      "configurePreset": "client-ninja-strict",
+      "targets": [
+        "ci_client_verify_debug_build"
+      ]
+    },
+    {
+      "name": "client-ninja-client-debug",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "client_app_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-arm64-client-debug",
+      "configurePreset": "client-ninja-arm64",
+      "targets": [
+        "client_app_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-x86_64-client-debug",
+      "configurePreset": "client-ninja-x86_64",
+      "targets": [
+        "client_app_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-ci-debug",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "client_app_debug",
+        "pomme_tests_debug",
+        "pomme_benchmarks_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_unit_tests",
+        "oberin_fx_snapshot_tests",
+        "oberin_input_loop_contract_tests",
+        "oberin_server_directory_bootstrap_service_tests",
+        "oberin_server_network_throttle_policy_tests"
+      ]
+    },
+    {
+      "name": "client-ninja-client-release",
+      "configurePreset": "client-ninja-release",
+      "targets": [
+        "client_app_release"
+      ]
+    },
+    {
+      "name": "client-ninja-arm64-client-release",
+      "configurePreset": "client-ninja-release-arm64",
+      "targets": [
+        "client_app_release"
+      ]
+    },
+    {
+      "name": "client-ninja-x86_64-client-release",
+      "configurePreset": "client-ninja-release-x86_64",
+      "targets": [
+        "client_app_release"
+      ]
+    },
+    {
+      "name": "client-ninja-ci-release",
+      "configurePreset": "client-ninja-release",
+      "targets": [
+        "ci_client_verify_release_build"
+      ]
+    },
+    {
+      "name": "client-ninja-parallel-openplay-pomme",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "ci_client_parallel_openplay_pomme_build"
+      ]
+    },
+    {
+      "name": "client-ninja-tests-debug",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "pomme_tests_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-tests-release",
+      "configurePreset": "client-ninja-release",
+      "targets": [
+        "pomme_tests_release"
+      ]
+    },
+    {
+      "name": "client-ninja-bench-debug",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "pomme_benchmarks_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-bench-release",
+      "configurePreset": "client-ninja-release",
+      "targets": [
+        "pomme_benchmarks_release"
+      ]
+    },
+    {
+      "name": "client-ninja-resource-preflight-all",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "resource_preflight_all"
+      ]
+    },
+    {
+      "name": "client-ninja-resource-preflight-client",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "resource_preflight_client"
+      ]
+    },
+    {
+      "name": "client-ninja-resource-preflight-server",
+      "configurePreset": "client-ninja",
+      "targets": [
+        "resource_preflight_server"
+      ]
+    },
+    {
+      "name": "client-ninja-asan",
+      "configurePreset": "client-ninja-asan"
+    },
+    {
+      "name": "server-ninja",
+      "configurePreset": "server-ninja"
+    },
+    {
+      "name": "server-ninja-arm64",
+      "configurePreset": "server-ninja-arm64"
+    },
+    {
+      "name": "server-ninja-x86_64",
+      "configurePreset": "server-ninja-x86_64"
+    },
+    {
+      "name": "server-ninja-strict",
+      "configurePreset": "server-ninja-strict"
+    },
+    {
+      "name": "server-ninja-strict-ci-debug",
+      "configurePreset": "server-ninja-strict",
+      "targets": [
+        "ci_server_verify_debug_build"
+      ]
+    },
+    {
+      "name": "server-ninja-server-debug",
+      "configurePreset": "server-ninja",
+      "targets": [
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "server-ninja-arm64-server-debug",
+      "configurePreset": "server-ninja-arm64",
+      "targets": [
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "server-ninja-x86_64-server-debug",
+      "configurePreset": "server-ninja-x86_64",
+      "targets": [
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "server-ninja-ci-debug",
+      "configurePreset": "server-ninja",
+      "targets": [
+        "ci_server_verify_debug_build"
+      ]
+    },
+    {
+      "name": "server-ninja-server-release",
+      "configurePreset": "server-ninja-release",
+      "targets": [
+        "server_app_release"
+      ]
+    },
+    {
+      "name": "server-ninja-arm64-server-release",
+      "configurePreset": "server-ninja-release-arm64",
+      "targets": [
+        "server_app_release"
+      ]
+    },
+    {
+      "name": "server-ninja-x86_64-server-release",
+      "configurePreset": "server-ninja-release-x86_64",
+      "targets": [
+        "server_app_release"
+      ]
+    },
+    {
+      "name": "server-ninja-ci-release",
+      "configurePreset": "server-ninja-release",
+      "targets": [
+        "ci_server_verify_release_build"
+      ]
+    },
+    {
+      "name": "server-ninja-asan",
+      "configurePreset": "server-ninja-asan"
+    },
+    {
+      "name": "client-ninja-linux-gui-client-debug",
+      "configurePreset": "client-ninja-linux-gui",
+      "targets": [
+        "client_app_debug"
+      ]
+    },
+    {
+      "name": "client-ninja-linux-gui-client-release",
+      "configurePreset": "client-ninja-linux-gui-release",
+      "targets": [
+        "client_app_release"
+      ]
+    },
+    {
+      "name": "xcode",
+      "configurePreset": "xcode"
+    },
+    {
+      "name": "native-debug-apps",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug"
+      ]
+    },
+    {
+      "name": "native-release-apps",
+      "configurePreset": "all-ninja-release",
+      "targets": [
+        "client_app_release",
+        "server_app_release"
+      ]
+    },
+    {
+      "name": "native-debug-full",
+      "configurePreset": "all-ninja",
+      "targets": [
+        "client_app_debug",
+        "server_app_debug",
+        "pomme_tests_debug",
+        "openplay_tests_debug",
+        "openplay_cross_runtime_debug",
+        "oberin_fx_snapshot_suite",
+        "oberin_server_directory_bootstrap_service_tests",
+        "client_fx_runtime_harness_debug",
+        "client_creature_runtime_harness_debug"
+      ]
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "all-ninja-debug-all",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|pomme_benchmarks_debug|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-debug-required-no-bench",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-debug-required-windows",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-debug-required-oberin",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy)$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-release-all",
+      "configurePreset": "all-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_release_unit|pomme_tests_release_nonbench|pomme_benchmarks_release|openplay_tests_release_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-release-required-no-bench",
+      "description": "Release behavior and networking tests. Rendering harnesses are built and tested in Debug only.",
+      "configurePreset": "all-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "exclude": {
+          "label": "^(debug|benchmark|runtime|runtime_harness)$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-release-required-oberin",
+      "configurePreset": "all-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_network_throttle_policy)$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-parallel-openplay-pomme-regression",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|pomme_tests_release_unit|pomme_tests_release_nonbench|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|openplay_tests_release_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout)))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-parallel-openplay-regression",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|openplay_tests_release_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout)))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-parallel-openplay-pomme-regression-windows",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout)))$"
+        }
+      }
+    },
+    {
+      "name": "all-ninja-parallel-openplay-regression-windows",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-debug-unit",
+      "configurePreset": "client-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^pomme_tests_debug_unit$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-arm64-debug-unit",
+      "inherits": "client-ninja-debug-unit",
+      "configurePreset": "client-ninja-arm64"
+    },
+    {
+      "name": "client-ninja-x86_64-debug-unit",
+      "inherits": "client-ninja-debug-unit",
+      "configurePreset": "client-ninja-x86_64"
+    },
+    {
+      "name": "client-ninja-debug-nonbench",
+      "configurePreset": "client-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_nonbench|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-arm64-debug-nonbench",
+      "inherits": "client-ninja-debug-nonbench",
+      "configurePreset": "client-ninja-arm64"
+    },
+    {
+      "name": "client-ninja-x86_64-debug-nonbench",
+      "inherits": "client-ninja-debug-nonbench",
+      "configurePreset": "client-ninja-x86_64"
+    },
+    {
+      "name": "client-ninja-debug-bench",
+      "configurePreset": "client-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^pomme_benchmarks_debug$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-arm64-debug-bench",
+      "inherits": "client-ninja-debug-bench",
+      "configurePreset": "client-ninja-arm64"
+    },
+    {
+      "name": "client-ninja-x86_64-debug-bench",
+      "inherits": "client-ninja-debug-bench",
+      "configurePreset": "client-ninja-x86_64"
+    },
+    {
+      "name": "client-ninja-debug-all",
+      "configurePreset": "client-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|pomme_benchmarks_debug|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-arm64-debug-all",
+      "inherits": "client-ninja-debug-all",
+      "configurePreset": "client-ninja-arm64"
+    },
+    {
+      "name": "client-ninja-x86_64-debug-all",
+      "inherits": "client-ninja-debug-all",
+      "configurePreset": "client-ninja-x86_64"
+    },
+    {
+      "name": "client-ninja-release-unit",
+      "configurePreset": "client-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^pomme_tests_release_unit$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-release-arm64-unit",
+      "inherits": "client-ninja-release-unit",
+      "configurePreset": "client-ninja-release-arm64"
+    },
+    {
+      "name": "client-ninja-release-x86_64-unit",
+      "inherits": "client-ninja-release-unit",
+      "configurePreset": "client-ninja-release-x86_64"
+    },
+    {
+      "name": "client-ninja-release-nonbench",
+      "configurePreset": "client-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_release_nonbench|openplay_tests_release_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-release-arm64-nonbench",
+      "inherits": "client-ninja-release-nonbench",
+      "configurePreset": "client-ninja-release-arm64"
+    },
+    {
+      "name": "client-ninja-release-x86_64-nonbench",
+      "inherits": "client-ninja-release-nonbench",
+      "configurePreset": "client-ninja-release-x86_64"
+    },
+    {
+      "name": "client-ninja-release-bench",
+      "configurePreset": "client-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^pomme_benchmarks_release$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-release-arm64-bench",
+      "inherits": "client-ninja-release-bench",
+      "configurePreset": "client-ninja-release-arm64"
+    },
+    {
+      "name": "client-ninja-release-x86_64-bench",
+      "inherits": "client-ninja-release-bench",
+      "configurePreset": "client-ninja-release-x86_64"
+    },
+    {
+      "name": "client-ninja-release-all",
+      "configurePreset": "client-ninja-release",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_release_unit|pomme_tests_release_nonbench|pomme_benchmarks_release|openplay_tests_release_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-release-arm64-all",
+      "inherits": "client-ninja-release-all",
+      "configurePreset": "client-ninja-release-arm64"
+    },
+    {
+      "name": "client-ninja-release-x86_64-all",
+      "inherits": "client-ninja-release-all",
+      "configurePreset": "client-ninja-release-x86_64"
+    },
+    {
+      "name": "client-ninja-parallel-openplay-pomme-regression",
+      "configurePreset": "client-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|pomme_tests_release_unit|pomme_tests_release_nonbench|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|openplay_tests_release_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout)))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-parallel-openplay-pomme-regression-windows",
+      "configurePreset": "client-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "execution": {
+        "repeat": {
+          "mode": "until-pass",
+          "count": 2
+        }
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout)))$"
+        }
+      }
+    },
+    {
+      "name": "client-ninja-strict-debug-all",
+      "configurePreset": "client-ninja-strict",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "include": {
+          "name": "^(pomme_tests_debug_unit|pomme_tests_debug_nonbench|pomme_benchmarks_debug|openplay_tests_debug_(abi|protocol|netsprocket_(roundtrip|multiclient|timeout))|oberin_(fx_(unit|snapshot|gamepath_adapter_synthetic)|input_loop_contracts|server_directory_bootstrap_service|server_network_throttle_policy))$"
+        }
+      }
+    },
+    {
+      "name": "native-debug-full",
+      "configurePreset": "all-ninja",
+      "output": {
+        "outputOnFailure": true
+      },
+      "filter": {
+        "exclude": {
+          "name": "(_release_|benchmarks|_benchmark$)"
+        }
+      }
+    }
+  ],
+  "workflowPresets": [
+    {
+      "name": "all-ninja-ci-debug-workflow",
+      "description": "Required CI shared Debug lane: configure once, build client/server/tests, then run debug tests.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "all-ninja"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-resource-preflight-all"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-ci-debug"
+        },
+        {
+          "type": "test",
+          "name": "all-ninja-debug-all"
+        }
+      ]
+    },
+    {
+      "name": "all-ninja-ci-debug-workflow-windows",
+      "description": "Windows required Debug lane: configure once, build client/server/tests except debug benchmarks, then run required debug tests.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "all-ninja"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-resource-preflight-all"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-ci-debug-no-bench"
+        },
+        {
+          "type": "test",
+          "name": "all-ninja-debug-required-windows"
+        }
+      ]
+    },
+    {
+      "name": "all-ninja-ci-release-workflow",
+      "description": "Required CI shared Release lane: configure once, build client/server release targets, then run release tests without benchmark gating.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "all-ninja-release"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-ci-release"
+        },
+        {
+          "type": "test",
+          "name": "all-ninja-release-required-no-bench"
+        }
+      ]
+    },
+    {
+      "name": "all-ninja-ci-parallel-openplay-pomme-workflow",
+      "description": "Shared OpenPlay regression lane: build OpenPlay binaries once, then run debug+release OpenPlay suites.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "all-ninja"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-parallel-openplay"
+        },
+        {
+          "type": "test",
+          "name": "all-ninja-parallel-openplay-regression"
+        }
+      ]
+    },
+    {
+      "name": "all-ninja-ci-parallel-openplay-pomme-windows-workflow",
+      "description": "Windows shared Debug regression lane for required OpenPlay coverage without duplicate POMME reruns.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "all-ninja"
+        },
+        {
+          "type": "build",
+          "name": "all-ninja-parallel-openplay"
+        },
+        {
+          "type": "test",
+          "name": "all-ninja-parallel-openplay-regression-windows"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-ci-debug-workflow",
+      "description": "Required CI client debug lane: configure, resource preflight, build, test.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-resource-preflight-all"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-ci-debug"
+        },
+        {
+          "type": "test",
+          "name": "client-ninja-debug-all"
+        }
+      ]
+    },
+    {
+      "name": "server-ninja-ci-debug-workflow",
+      "description": "Required CI server debug lane: configure and build.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "server-ninja"
+        },
+        {
+          "type": "build",
+          "name": "server-ninja-ci-debug"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-ci-release-workflow",
+      "description": "Required CI client release lane: configure, build, test.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja-release"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-ci-release"
+        },
+        {
+          "type": "test",
+          "name": "client-ninja-release-all"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-ci-parallel-openplay-pomme-workflow",
+      "description": "Regression lane: build OpenPlay/POMME test binaries for the active CI configuration set, then execute both suites.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-parallel-openplay-pomme"
+        },
+        {
+          "type": "test",
+          "name": "client-ninja-parallel-openplay-pomme-regression"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-ci-parallel-openplay-pomme-windows-workflow",
+      "description": "Windows regression lane: run debug OpenPlay/POMME regression tests in the Debug single-config tree.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-parallel-openplay-pomme"
+        },
+        {
+          "type": "test",
+          "name": "client-ninja-parallel-openplay-pomme-regression-windows"
+        }
+      ]
+    },
+    {
+      "name": "server-ninja-ci-release-workflow",
+      "description": "Required CI server release lane: configure and build.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "server-ninja-release"
+        },
+        {
+          "type": "build",
+          "name": "server-ninja-ci-release"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-strict-ci-debug-workflow",
+      "description": "Local strict parity lane: configure strict client preset, resource preflight, build, and test.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja-strict"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-strict-resource-preflight-all"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-strict-ci-debug"
+        },
+        {
+          "type": "test",
+          "name": "client-ninja-strict-debug-all"
+        }
+      ]
+    },
+    {
+      "name": "server-ninja-strict-ci-debug-workflow",
+      "description": "Local strict parity lane: configure strict server preset and build debug CI target.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "server-ninja-strict"
+        },
+        {
+          "type": "build",
+          "name": "server-ninja-strict-ci-debug"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-linux-gui-debug-workflow",
+      "description": "Linux packaging helper: configure Linux GUI client preset and build debug target.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja-linux-gui"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-linux-gui-client-debug"
+        }
+      ]
+    },
+    {
+      "name": "client-ninja-linux-gui-release-workflow",
+      "description": "Linux packaging helper: configure Linux GUI client preset and build release target.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "client-ninja-linux-gui-release"
+        },
+        {
+          "type": "build",
+          "name": "client-ninja-linux-gui-client-release"
+        }
+      ]
+    },
+    {
+      "name": "native-debug-full",
+      "description": "Build native Debug applications and all nonbenchmark native Debug behavior tests. Missing reference fixtures fail rather than skip.",
+      "steps": [
+        {
+          "type": "configure",
+          "name": "all-ninja"
+        },
+        {
+          "type": "build",
+          "name": "native-debug-full"
+        },
+        {
+          "type": "test",
+          "name": "native-debug-full"
+        }
+      ]
+    }
+  ]
+}

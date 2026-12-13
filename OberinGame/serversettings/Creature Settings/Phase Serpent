@@ -1,0 +1,86 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Phase Serpent
+//*************************************************************************//
+SPEED=50;
+DOMAIN=3;
+MOBILE=TRUE;
+HIT_POINTS=400;
+STRENGTH=175;
+INTELLIGENCE=60;
+DEXTERITY=50;
+ALIGNMENT=0;
+MIN_GOLD=850;
+MAX_GOLD=1200;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=TRUE;
+CORPSE_ID=197;
+LOCK=0;
+MIN_DAMAGE=65;
+MAX_DAMAGE=100;
+ATTACK_RANGE=3;
+ARMOR_RATING=100;
+MAGIC_RESIST=100;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=13;
+TRACKING_LEVEL=13;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=5;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(352,6,10); // 6 to 10 raw steaks
+#inventory(284,0,5); // 0 to 5 diamonds
+#inventory(285,0,5); // 0 to 5 rubies
+#inventory(458,0,5); // 0 to 5 pure black crystals
+#inventory(498,0,1); // zionidic crysyal
+#inventory(766,0,1); // black egg

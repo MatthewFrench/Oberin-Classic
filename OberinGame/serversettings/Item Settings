@@ -1,0 +1,153 @@
+#item(44,20); // Mining Axe
+#item(45,20); // Woodworking Tools
+#item(46,20); // Tinkering Tools
+#item(57,12000); // Black Plate Breast - These and all other black armor pieces were formerly sold at the SLS.
+#item(63,8000); // Black Plate Legs
+#item(86,6000); // Black Plate Arms
+#item(88,4000); // Black Plate Gauntlets
+#item(89,5000); // Black Open Plate Helmet
+#item(90,5500); // Black Slotted Plate Helmet
+#item(91,5750); // Black Closed Plate Helmet
+#item(92,8000); // Black Viking Helmet
+#item(94,1000); // Katana of Durability - unused in shops. Why are these here?
+#item(95,1000); // Katana of Power - unused in shops
+#item(96,1000); // Katana of Speed - unused in shops
+#item(97,1000); // Silver Katana - unused in shops
+#item(99,1000); // Long Sword of Durability - unused in shops
+// #item(106,250000); // Broad Sword of Speed - tested in 2020. GP limit is 50000, have to use store tokens and quests instead.
+// #item(116,250000); // Dagger of Speed - same as above.
+// #item(165,250000); // Long Bow of Speed - same as above.
+#item(170,20000); // Grey RoP - These are occasionally sold at the SLS.
+#item(171,20000); // Light Blue RoP
+#item(172,20000); // Red RoP
+#item(173,20000); // Blue RoP
+#item(174,20000); // Brown RoP
+#item(175,20000); // Black RoP
+#item(176,20000); // Green RoP
+#item(177,20000); // Purple RoP
+#item(178,20000); // Yellow RoP
+#item(179,20000); // Grey RoR
+#item(180,20000); // Light Blue RoR
+#item(181,20000); // Red RoR
+#item(182,20000); // Blue RoR
+#item(183,20000); // Brown RoR
+#item(184,20000); // Black RoR
+#item(185,20000); // Green RoR
+#item(186,20000); // Purple RoR
+#item(187,20000); // Yellow RoR
+#item(194,50000); // Centaur Mining Axe - unused
+#item(195,5000); // Frost Axe - can buy and sell at the SLS.
+#item(196,10000); // Neptune's Trident - unused. Appears to be formerly sold at SLS?
+#item(201,50); // Blue Jester Hat
+#item(203,50); // Black Jester Hat
+#item(262,16); // Roasted Gaper Stalk
+#item(265,40); // Eel Pie
+#item(266,60); // Lobster Pie
+#item(267,6); // Dried Trout
+#item(268,24); // Apple Pie
+#item(271,156); // Lobster Soup
+#item(272,24); // Lobster
+#item(275,2000); // Dragon Tooth - sold by the Old Hag for a while... but people had way too much DT as it was already.
+#item(284,800); // Diamond
+#item(285,600); // Ruby
+#item(286,5000); // Crystal Ring - these four were formerly common, and could be sold to city gem shops at much lower prices.
+#item(287,25000); // Platinum Ring
+#item(288,15000); // Gold Ring
+#item(289,500); // Silver Ring
+#item(299,50); // Volcanic Ash - used in Silver Leaf Shop
+#item(300,40); // Poison Gland - used in Silver Leaf Shop
+#item(341,1000); // Raft - used by Trader Ren
+#item(349,800); // Silver Necklace
+#item(357,1500); // Orb of Seeing
+#item(358,9999); // Red Rose - all roses used by Dahlia
+#item(359,8333); // Yellow Rose
+#item(360,24999); // Black Rose
+#item(362,100); // Full Heal Potion
+#item(363,60); // Greater Detoxify Pootion
+#item(380,15); // Gaper Stalk
+#item(381,10000); // Sack of Spice - formerly sold by Trader Ren
+#item(382,75); // Boiled Lobster
+#item(384,26); // Banana Pie
+#item(411,100); // Red Egg - unused in shops
+#item(412,2222); // Purple Egg - unused in shops
+#item(423,60000); // Elemental Ring - unused... why are these rings even in here?
+#item(424,60000); // Immunity Ring - unused
+#item(425,60000); // Neptune's Ring - unused
+#item(426,60000); // Hades Ring - unused
+#item(427,60000); // Mana Ring - unused
+#item(436,60000); // Ring of Lesser Heal - unused
+#item(437,60000); // Ring of Lightning Bolt - unused
+#item(438,60000); // Ring of Greater Heal - unused
+#item(439,60000); // LPR - unused
+#item(440,60000); // MPR - unused
+#item(441,30000); // GPR  - unused
+#item(442,50000); // RoRC - unused
+#item(510,50000); // Store Token
+#item(536,16); // Etherite
+#item(537,70); // Infused Green Crystal
+#item(538,150); // Infused Red Crystal
+#item(539,150); // Infused Blue Crystal
+#item(540,220); // Infused Yellow Crystal
+#item(541,220); // Infused Orange Crystal
+#item(542,260); // Infused Purple Crystal
+#item(543,350); // Infused Black Crystal
+#item(544,440); // Infused Pure Green Crystal
+#item(545,500); // Infused Pure Red Crystal
+#item(546,500); // Infused Pure Blue Crystal
+#item(547,570); // Infused Pure Yellow Crystal
+#item(548,570); // Infused Pure Orange Crystal
+#item(549,600); // Infused Pure Purple Crystal
+#item(550,600); // Infused Pure Black Crystal
+#item(551,750); // Infused Fire Crystal
+#item(552,1000); // Infused Ice Crystal
+#item(564,60); // Zombie Brain
+#item(566,45); // Giant Heart
+#item(572,20000); // Nevia Flower - formerly traded in SLS
+#item(574,20000); // Merfolk Hair - formerly traded in SLS
+#item(615,1); // North Stone
+#item(616,1); // South Stone
+#item(617,1); // East Stone
+#item(618,1); // West Stone
+#item(654,12); // Red Nate's Rotgut Rum
+#item(674,70); // Steak Flambe
+#item(675,136); // Chirashizushi
+#item(676,134); // Harpie Egg Omelette
+#item(677,4000); // Sea Serpent Omelette
+#item(679,306); // Rum Cake
+#item(681,50); // Mushroom
+#item(682,19); // Candied Apple
+#item(683,2199); // Mushroom Flatbread
+#item(684,9167); // Blue Rose - Dahlia
+#item(686,40); // Blue Moon Gin
+#item(687,16); // Hayate's Sake
+#item(688,3999); // Pumpkin Pie
+#item(690,779); // Foehan Vodka
+#item(708,184); // Zombie Brain Stew
+#item(709,2); // Mandrake Cookie
+#item(714,32); // Tuna
+#item(715,40); // Sea Bass
+#item(719,172); // Sake Sea Bass
+#item(741,218); // Stuffed Giant Heart
+#item(742,128); // Egg Nog
+#item(743,108); // Andris Banana Cake
+#item(764,4); // Candle
+#item(765,84); // Birthday Cake
+#item(767,63); // Gohoran Chocolate
+#item(770,160); // Shark Fin
+#item(771,180); // Shark Fin Soup
+#item(772,16); // Troll House Cookie
+#item(777,50000); // Silver Leaf Token
+#item(796,10499); // Purple Rose
+#item(806,180); // Greater Mana Potion
+#item(812,50000); // Sandy Brown RoP - when new robes become "commonly" accessible (chest/quest/bag/drop), sell at the SLS.
+#item(813,50000); // Sandy Brown RoR
+#item(815,50000); // Slate RoP
+#item(816,50000); // Slate RoR
+#item(821,50000); // Copper RoP
+#item(822,50000); // Copper RoR
+#item(848,50000); // Violet RoP
+#item(849,50000); // Violet RoR
+#item(851,50000); // Indigo RoP
+#item(852,50000); // Indigo RoR
+#item(874,50000); // Orange RoP
+#item(875,50000); // Orange RoR

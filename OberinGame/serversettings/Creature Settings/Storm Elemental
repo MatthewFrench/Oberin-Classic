@@ -1,0 +1,86 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Storm Elemental
+//*************************************************************************//
+SPEED=60;
+DOMAIN=3;
+MOBILE=TRUE;
+HIT_POINTS=170;
+STRENGTH=90;
+INTELLIGENCE=150;
+DEXTERITY=200;
+ALIGNMENT=0;
+MIN_GOLD=100;
+MAX_GOLD=200;
+SEEK_GOLD=FALSE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=FALSE;
+CORPSE_ID=1;
+LOCK=0;
+MIN_DAMAGE=6;
+MAX_DAMAGE=14;
+ATTACK_RANGE=2;
+ARMOR_RATING=50;
+MAGIC_RESIST=50;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=FALSE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=TRUE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=9;
+TRACKING_LEVEL=6;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=1;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=70;
+SELFHEAL_TRIGGER=60;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=3;
+PHYSICAL_ATTACK_SPEED=420;
+MAGICAL_ATTACK_SPEED=150;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+#spell(3001,0,5); // Summon 2-3 AE/WE
+#spell(337,100,2); // Disorient
+#spell(3000,30,93);  // Lightning fling attack
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(555,1,2); // Elemental Dust
+#inventory(302,0,10); // Eel
+#inventory(437,1,1000) // 0.1% chance for 1 RoLB 

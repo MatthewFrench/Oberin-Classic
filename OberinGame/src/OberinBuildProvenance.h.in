@@ -1,0 +1,9 @@
+#ifndef OBERIN_BUILD_PROVENANCE_H
+#define OBERIN_BUILD_PROVENANCE_H
+
+#define kOberinBuildProvenance "@OBERIN_BUILD_PROVENANCE@"
+
+// Legacy alias retained while older identifiers are phased out.
+#define kBuildProvenance kOberinBuildProvenance
+
+#endif

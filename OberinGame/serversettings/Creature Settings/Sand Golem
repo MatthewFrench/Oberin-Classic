@@ -1,0 +1,110 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Sand Golem
+//*************************************************************************//
+SPEED=75;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=1000;
+STRENGTH=500;
+INTELLIGENCE=50;
+DEXTERITY=50;
+ALIGNMENT=0;
+MIN_GOLD=5000;
+MAX_GOLD=11000;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=FALSE;
+CORPSE_ID=193;
+LOCK=0;
+MIN_DAMAGE=32;
+MAX_DAMAGE=150;
+ATTACK_RANGE=1;
+ARMOR_RATING=75;
+MAGIC_RESIST=38;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=TRUE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=13;
+TRACKING_LEVEL=13;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+//#if (ENGLISH,ATTACKING,HUMAN) say(Me crush tiny skull.);
+//#if (ENGLISH,ATTACKING,HUMAN) say(You die now.);
+//#if (ENGLISH,ATTACKING,HUMAN) say(Me eat you.);
+//#if (ENGLISH,ATTACKING,HUMAN) say(Arrrrhhhg!);
+//#if (ENGLISH,ATTACKING,CLERIC) say(You die fast.);
+//#if (ENGLISH,ATTACKING,WIZARD) say(Sparkles hurt!);
+//#if (ENGLISH,ATTACKING,WIZARD) say(Don't do that.);
+//#if (ENGLISH,ATTACKING,FIGHTER) say(Tough meat.);
+//#if (ENGLISH,ATTACKING,PET) say(Your pet don't like me.);
+//#if (ENGLISH,ATTACKING,PET) say(Die now.);
+//#if (ENGLISH,ATTACKING,DRUID) say(Can't tame me.);
+
+//#if (ENGLISH,RETREATING) say(Noooo!);
+//#if (ENGLISH,RETREATING) say(Me run now.);
+
+//#if (ENGLISH,CHASING,HUMAN) say(Slow down.);
+//#if (ENGLISH,CHASING,HUMAN) say(Come here food.);
+
+//#if (ENGLISH,KILLING,HUMAN) say(Food ready.);
+//#if (ENGLISH,KILLING,HUMAN) say(Meal time.);
+//#if (ENGLISH,KILLING,HUMAN) say(Mmmmmm... human.);
+
+//#if (ENGLISH,HIDING,HUMAN) say(Where dinner go?);
+
+//#if (ENGLISH,JUST_HID,HUMAN) say(Hide and me seek.);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+//#inventory(352,10,12); // 10 to 12 steaks
+#inventory(263,0,7); // Ferrite
+#inventory(536,0,30); // Etherite
+#inventory(763,2,6);//GGrain of Red Sand
+#inventory(781,0,1);//Jade

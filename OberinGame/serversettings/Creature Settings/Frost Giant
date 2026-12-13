@@ -1,0 +1,136 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Frost Giant
+//*************************************************************************//
+SPEED=85;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=220;
+STRENGTH=200;
+INTELLIGENCE=70;
+DEXTERITY=40;
+ALIGNMENT=0;
+MIN_GOLD=882;
+MAX_GOLD=2812;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=FALSE;
+SEEK_WEAPONS=TRUE;
+BLEEDS=TRUE;
+CORPSE_ID=40;
+LOCK=0;
+MIN_DAMAGE=43;
+MAX_DAMAGE=60;
+ATTACK_RANGE=1;
+ARMOR_RATING=70;
+MAGIC_RESIST=25;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=FALSE;
+FESTERING_IMMUNITY=FALSE;
+MEAT_EATER=TRUE;
+VEG_EATER=FALSE;
+HIGH_MORALE=FALSE;
+FIRE=FALSE;
+UNDEAD=FALSE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=10;
+TRACKING_LEVEL=10;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=0;
+USE_SKILLS=0;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=0;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+//#if (ENGLISH,ATTACKING,HUMAN) say(Me crush tiny skull.);
+//#if (ENGLISH,ATTACKING,HUMAN) say(You die now.);
+//#if (ENGLISH,ATTACKING,HUMAN) say(Me eat you.);
+//#if (ENGLISH,ATTACKING,HUMAN) say(Arrrrhhhg!);
+//#if (ENGLISH,ATTACKING,CLERIC) say(You die fast.);
+//#if (ENGLISH,ATTACKING,WIZARD) say(Sparkles hurt!);
+//#if (ENGLISH,ATTACKING,WIZARD) say(Don't do that.);
+//#if (ENGLISH,ATTACKING,FIGHTER) say(Tough meat.);
+//#if (ENGLISH,ATTACKING,PET) say(Your pet don't like me.);
+//#if (ENGLISH,ATTACKING,PET) say(Die now.);
+//#if (ENGLISH,ATTACKING,DRUID) say(Can't tame me.);
+
+//#if (ENGLISH,RETREATING) say(Noooo!);
+//#if (ENGLISH,RETREATING) say(Me run now.);
+
+//#if (ENGLISH,CHASING,HUMAN) say(Slow down.);
+//#if (ENGLISH,CHASING,HUMAN) say(Come here food.);
+
+//#if (ENGLISH,KILLING,HUMAN) say(Food ready.);
+//#if (ENGLISH,KILLING,HUMAN) say(Meal time.);
+//#if (ENGLISH,KILLING,HUMAN) say(Mmmmmm... human.);
+
+//#if (ENGLISH,HIDING,HUMAN) say(Where dinner go?);
+
+//#if (ENGLISH,JUST_HID,HUMAN) say(Hide and me seek.);
+#if (ENGLISH,ATTACKING,HUMAN) say(Human break easy.); 
+#if (ENGLISH,ATTACKING,HUMAN) say(We win war!); 
+#if (ENGLISH,ATTACKING,HUMAN) say(Masters want you dead!); 
+#if (ENGLISH,ATTACKING,HUMAN) say(Arrrrhhhg!); 
+#if (ENGLISH,ATTACKING,CLERIC) say(Break like icicle.); 
+#if (ENGLISH,ATTACKING,WIZARD) say(Lightning not scare me!); 
+#if (ENGLISH,ATTACKING,WIZARD) say(No fire from dis wizard!); 
+#if (ENGLISH,ATTACKING,WIZARD) say(Me strong! You weak!.); 
+#if (ENGLISH,ATTACKING,FIGHTER) say(Metal human still die.); 
+#if (ENGLISH,ATTACKING,PET) say(Stupid animal dead soon.); 
+#if (ENGLISH,ATTACKING,PET) say(This make good dinner!); 
+#if (ENGLISH,ATTACKING,DRUID) say(I eat you and pet!); 
+
+#if (ENGLISH,RETREATING) say(We be back!); 
+#if (ENGLISH,RETREATING) say(Human strong today!); 
+
+#if (ENGLISH,CHASING,HUMAN) say(Human scared to fight!); 
+#if (ENGLISH,CHASING,HUMAN) say(Masters will win!); 
+
+#if (ENGLISH,KILLING,HUMAN) say(This one dead.); 
+#if (ENGLISH,KILLING,HUMAN) say(Me do good!); 
+#if (ENGLISH,KILLING,HUMAN) say(Dis one look tasty.); 
+
+#if (ENGLISH,HIDING,HUMAN) say(Little thing hide good.); 
+
+#if (ENGLISH,JUST_HID,HUMAN) say(Where you go? Come back!);
+
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(352,10,12); // 10 to 12 steaks
+#inventory(195,1,3); // frost axe
+#inventory(436,1,500); // lesser heal ring
+#inventory(566,0,1); //giant heart

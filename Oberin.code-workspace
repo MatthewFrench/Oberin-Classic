@@ -1,0 +1,29 @@
+{
+	"folders": [
+		{
+			"name": "Oberin Source",
+			"path": "OberinGame"
+		},
+		{
+			"name": "Documentation",
+			"path": "Documentation"
+		},
+		{
+			"name": "Classic Mac archive",
+			"path": "legacy/macos9"
+		},
+		{
+			"name": "All files",
+			"path": "."
+		}
+	],
+	"settings": {
+		"workbench.tree.indent": 20,
+		"editor.wordWrap": "on"
+	},
+	"extensions": {
+		"recommendations": [
+			"k--kato.intellij-idea-keybindings"
+		]
+	}
+}

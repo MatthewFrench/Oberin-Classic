@@ -1,0 +1,12 @@
+# Oberin creature runtime harness profile
+# This profile defines strict fixture validation and explicit runtime cases.
+require_picture_assets=1
+asset_manifest=creature_runtime_fixture_manifest_v1.tsv
+case_manifest=../creature_runtime_cases_v1.tsv
+canvas_width=384
+canvas_height=224
+asset=Oberin Graphics/General.pxt
+asset=Oberin Graphics/General.pxt.rsrc
+asset=../rsrc/OberinClient.rsrc
+asset=../rsrc/OberinClient.rsrc.rsrc
+asset=fonts/NotoSansJP-Regular.otf

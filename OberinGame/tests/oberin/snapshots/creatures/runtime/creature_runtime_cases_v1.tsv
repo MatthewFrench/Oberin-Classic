@@ -1,0 +1,64 @@
+# name	creature_type	screen_index	creature_direction	creature_facing	x_offset	y_offset	display_name	draw_name	draw_health_bars	creature_health	local_target	standing_on_container	local_class	local_magic_points	local_intelligence	local_stamina	local_dexterity	terrain	animation_frame2	is_pet	quest_char	gm_char	stealth_char	creature_attacking	color_own_name	festering	poisoned	regenerating	human_name_rules
+giant_rat_named_targeted	22	90	4	0	0	0	Giant Rat	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Humans
+humans_player_named_targeted	1	90	4	0	0	0	Human Player	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	1
+humans_npc_male_named_targeted	2	90	4	0	0	0	Human Male	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	1
+humans_npc_female_named_targeted	99	90	4	0	0	0	Human Female	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	1
+
+# Shelters
+shelters_brigand_named_targeted	37	90	4	0	0	0	Brigand Shelter	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Elementals
+elementals_air_named_targeted	4	90	4	0	0	0	Air Elemental	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Slug type beasts
+slug_beasts_sludge_named_targeted	7	90	4	0	0	0	Sludge Beast	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Serpents
+serpents_sea_named_targeted	34	90	4	0	0	0	Sea Serpent	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Undead
+undead_skeleton_named_targeted	6	90	4	0	0	0	Skeleton	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Humanoids
+humanoids_dwarf_named_targeted	68	90	4	0	0	0	Dwarf	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Wolves
+wolves_grey_named_targeted	9	90	4	0	0	0	Grey Wolf	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Dogs
+dogs_grey_named_targeted	46	90	4	0	0	0	Grey Dog	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Dragons
+dragons_red_named_targeted	10	90	4	0	0	0	Red Dragon	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Ancient Dragons
+ancient_dragons_red_named_targeted	65	90	4	0	0	0	Ancient Red Dragon	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Dracos
+dracos_red_named_targeted	58	90	4	0	0	0	Red Draco	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Spiders
+spiders_giant_named_targeted	26	90	4	0	0	0	Giant Spider	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Ants
+ants_giant_named_targeted	30	90	4	0	0	0	Giant Ant	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Golems
+golems_stone_named_targeted	70	90	4	0	0	0	Stone Golem	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Bears
+bears_black_named_targeted	79	90	4	0	0	0	Black Bear	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Cats
+cats_black_named_targeted	86	90	4	0	0	0	Black Cat	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Creatures
+creatures_bracken_named_targeted	12	90	4	0	0	0	Bracken	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# Spirit panda
+spirit_panda_named_targeted	89	90	4	0	0	0	Spirit Panda	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0
+
+# New creatures
+new_creatures_storm_elemental_named_targeted	92	90	4	0	0	0	Storm Elemental	1	1	18	90	1	2	12	18	0	1	default	0	0	0	0	0	0	0	0	0	0	0

@@ -1,0 +1,84 @@
+//*************************************************************************//
+// CREATURE SETTINGS: Skeleton Archer
+//*************************************************************************//
+SPEED=60;
+DOMAIN=1;
+MOBILE=TRUE;
+HIT_POINTS=75;
+STRENGTH=25;
+INTELLIGENCE=80;
+DEXTERITY=50;
+ALIGNMENT=0;
+MIN_GOLD=15;
+MAX_GOLD=50;
+SEEK_GOLD=TRUE;
+SEEK_MAGIC=TRUE;
+SEEK_WEAPONS=FALSE;
+BLEEDS=FALSE;
+CORPSE_ID=2;
+LOCK=3;
+MIN_DAMAGE=10;
+MAX_DAMAGE=20;
+ATTACK_RANGE=4;
+ARMOR_RATING=50;
+MAGIC_RESIST=50;
+POISONOUS=0;
+CAUSE_FESTERING=0;
+CURSE=0;
+POISON_IMMUNITY=TRUE;
+FESTERING_IMMUNITY=TRUE;
+MEAT_EATER=FALSE;
+VEG_EATER=FALSE;
+HIGH_MORALE=TRUE;
+FIRE=FALSE;
+UNDEAD=TRUE;
+METAL=FALSE;
+BLUNT=FALSE;
+LEVEL=8;
+TRACKING_LEVEL=8;
+TAMING_LEVEL=101;
+SIZE=2;
+MAGERY_LEVEL=0;
+USE_SKILLS=100;
+SELFHEAL_CHANCE=0;
+SELFHEAL_TRIGGER=0;
+SELF_DETOXIFY_CHANCE=0;
+KEEP_DISTANCE=1;
+ATTACK_TYPE=1;
+PHYSICAL_ATTACK_SPEED=200;
+MAGICAL_ATTACK_SPEED=600;
+
+//********************//
+// SPELL LIST
+//********************//
+// A list of spells
+// ITEM_ID: every spell is basically an item in the code
+// #spell(ITEM_ID,UNKNOWN,CHANCE);
+
+//********************//
+// SKILL LIST
+//********************//
+#skill(3,0,15); // Double shot
+#skill(2,0,15); // Grappling shot
+
+//********************//
+// TALK SCRIPT
+//********************//
+// LANGUAGE field:  ENGLISH
+// STATE field: CHASING, RETREATING, ATTACKING, or KILLING
+// TARGET field:  HUMAN, PET, CLERIC, DRUID, FIGHTER, RANGER, ROGUE, or WIZARD
+// #if (LANGUAGE,STATE,TARGET) say(MESSAGE);
+
+//********************//
+// INVENTORY
+//********************//
+// Creature Inventory
+// Inventory command:
+//
+//  For grouped items, like potions:
+//  #inventory(ITEM_NUMBER,MINIMUM,MAXIMUM);
+//
+//  For ungrouped items, like weapons:
+//  #inventory(ITEM_NUMBER,1,ODDS); // 1 in ODDS chance of carrying item
+#inventory(378,1,1); 	// 1 skull
+#inventory(279,15,79); 	// Arrows
