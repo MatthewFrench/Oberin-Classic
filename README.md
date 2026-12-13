@@ -1,4 +1,4 @@
-# [<img src="OberinGame/assets/icons/linux/oberin-client.png" alt="Download the latest release" width="48" height="48" align="absmiddle">](https://github.com/MatthewFrench/Oberin-Classic/releases/latest) Oberin Classic
+# [<img src="OberinGame/assets/icons/linux/oberin-client.png" alt="Download the latest release" width="48" height="48" align="absmiddle" hspace="5">](https://github.com/MatthewFrench/Oberin-Classic/releases/latest)Oberin Classic
 
 **A classic online fantasy world, built together.**
 
