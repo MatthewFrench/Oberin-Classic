@@ -68,9 +68,43 @@ that setting automatically. The [bug form](ISSUE_TEMPLATE/bug_report.yml) and
 
 ## Optional Developer ID signing and notarization
 
-Without configuration, Mac releases are ad-hoc signed and explicitly labelled
-**not notarized**. Windows packages are not Authenticode signed. No signing secret
-is used in build/test jobs or PR jobs.
+By default the workflow uses ad-hoc signatures for Mac releases and labels them
+**not notarized**. Windows packages are not Authenticode signed. Build and pull
+request jobs run without signing credentials.
+
+### Sign on a Mac
+
+For a local release, keep your [Developer ID Application certificate](https://developer.apple.com/help/account/certificates/create-developer-id-certificates/)
+and its matching private key in Keychain. Confirm the identity appears in
+`security find-identity -v -p codesigning`. Use an existing `notarytool` profile
+or run `xcrun notarytool store-credentials Oberin-Classic` and follow Apple's
+interactive prompts. Keep private keys and passwords out of the checkout,
+command history and GitHub.
+
+Download a trusted `native-release-macos-arm64` or `native-release-macos-x86_64`
+artifact from a reviewed release build. Extract it into its own input directory.
+Each input must contain just one architecture's client and server archives and
+the matching `SHA256SUMS-macos-*.txt`. Use a checkout matching the release
+version. For example, run this from the repository root after substituting the
+exact identity printed by `security`.
+
+```sh
+python3 OberinGame/tools/ci/sign_macos.py \
+  --input-dir dist/unsigned/macos-arm64 \
+  --output-dir dist/signed/macos-arm64 \
+  --identity 'Developer ID Application: NAME (TEAMID)' \
+  --keychain-profile Oberin-Classic
+```
+
+Repeat with separate directories for `macos-x86_64`. Each run submits both apps
+to Apple, staples the accepted tickets and creates a new checksum manifest.
+The script reopens the finished archives to check their signatures, tickets
+and Gatekeeper assessments. Use the signed archives and their new checksums
+together. This command leaves the inputs untouched and publishes nothing.
+If Apple rejects a submission, use the reported ID to inspect the log locally
+with `xcrun notarytool log SUBMISSION_ID --keychain-profile Oberin-Classic`.
+
+### Sign from a protected GitHub tag job
 
 Before enabling signing, create a protected GitHub environment `release-signing`
 with a required reviewer and deployment rules limited to release tags. Configure
@@ -92,8 +126,7 @@ inside out with hardened runtime and timestamps, submits to Apple, staples and
 validates the ticket, verifies Gatekeeper assessment, and removes its keychain/key
 files. It does not change the user's default keychain or keychain search list.
 Notarization requires Apple Developer membership and appropriate Developer ID/API
-access. Actual signing/notarization must be validated with the owner's credentials;
-the private setup does not create, inspect, retrieve or configure them.
+access. Local Keychain profiles are disabled in CI.
 
 Also protect the `release` environment and `main`/release tags against unreviewed
 changes. All actions are pinned to reviewed commit SHAs; checkout credentials are
