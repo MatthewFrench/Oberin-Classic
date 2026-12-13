@@ -64,6 +64,14 @@ class ReleasePlanTests(unittest.TestCase):
             with self.assertRaises(subprocess.CalledProcessError):
                 policy.release_version(HEAD)
 
+    def test_drafts_reserve_only_their_version_and_can_be_resumed_by_the_same_merge(self):
+        pages = [[dict(tag_name="v1.2.3", draft=False, prerelease=False),
+                  dict(tag_name="v1.2.4", draft=True, prerelease=False, target_commitish=HEAD)]]
+        for sha, expected in [(HEAD, "1.2.4"), ("f" * 40, "1.2.5")]:
+            with patch.object(policy, "run", side_effect=[json.dumps(pages), PRIOR, ""]), \
+                    patch.object(policy, "source_version", return_value="1.2.3"):
+                self.assertEqual(policy.release_version(sha), (expected, "v1.2.3", False))
+
     def test_release_version_override_has_no_leading_zero_or_suffix(self):
         with patch.dict(os.environ, {"OBERIN_RELEASE_VERSION": "3.2.42"}):
             self.assertEqual(release.version(), "3.2.42")

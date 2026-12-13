@@ -105,8 +105,16 @@ jobs:
       - name: Install Linux desktop and test dependencies
         if: runner.os == 'Linux'
         run: |
-          sudo apt-get update
-          sudo apt-get install --no-install-recommends -y \
+          # All dependencies come from Ubuntu. Ignore unrelated vendor feeds
+          # installed on the image, without changing the runner's apt config.
+          sources="$RUNNER_TEMP/ubuntu-sources"
+          mkdir -p "$sources"
+          for entry in /etc/apt/sources.list.d/ubuntu*.{list,sources}; do
+            if [[ -f "$entry" ]]; then cp "$entry" "$sources/"; fi
+          done
+          apt=(sudo apt-get -o "Dir::Etc::sourceparts=$sources" -o Acquire::Retries=3)
+          "${apt[@]}" update
+          "${apt[@]}" install --no-install-recommends -y \
             gcc-14 g++-14 pkg-config xvfb xauth desktop-file-utils python3-gi gir1.2-glib-2.0 \
             libasound2-dev libpulse-dev libpipewire-0.3-dev \
             libx11-dev libxext-dev libxrandr-dev libxcursor-dev libxfixes-dev \

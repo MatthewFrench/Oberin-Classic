@@ -50,10 +50,11 @@ def release_version(head):
     """Use the source version as a floor. Never recycle an existing tag."""
     pages = json.loads(run("gh", "api", "--paginate", "--slurp",
                            f"repos/{UPSTREAM}/releases?per_page=100"))
-    stable = [r["tag_name"] for page in pages for r in page
-              if not r["draft"] and not r["prerelease"] and re.fullmatch(release_notes.TAG, r["tag_name"])]
+    releases = [r for page in pages for r in page if re.fullmatch(release_notes.TAG, r["tag_name"])]
+    stable = [r["tag_name"] for r in releases if not r["draft"] and not r["prerelease"]]
     latest = max(stable, key=lambda tag: version_numbers(tag[1:]), default="")
     floor = version_numbers(source_version())
+    previous = None
     if latest:
         previous = run("git", "rev-parse", "--verify", f"refs/tags/{latest}^{{commit}}")
         if previous != head:
@@ -61,8 +62,14 @@ def release_version(head):
             run("git", "merge-base", "--is-ancestor", previous, head)
         major, minor, patch = version_numbers(latest[1:])
         floor = max(floor, (major, minor, patch + 1))
-    candidate = ".".join(map(str, floor))
-    return candidate, latest, bool(latest and previous == head)
+    # A failed upload may have reserved this version. Never resume a draft
+    # belonging to a different commit, or overwrite an existing prerelease.
+    occupied = {version_numbers(r["tag_name"][1:]) for r in releases
+                if r["prerelease"] or (r["draft"] and r.get("target_commitish") != head)}
+    while floor in occupied:
+        major, minor, patch = floor
+        floor = (major, minor, patch + 1)
+    return ".".join(map(str, floor)), latest, previous == head
 
 
 @dataclass(frozen=True)
