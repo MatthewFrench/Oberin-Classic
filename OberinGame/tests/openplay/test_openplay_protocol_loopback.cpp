@@ -2,6 +2,7 @@
 
 #include <array>
 #include <atomic>
+#include <cerrno>
 #include <chrono>
 #include <cstdint>
 #include <cstdlib>
@@ -57,6 +58,85 @@ constexpr std::chrono::milliseconds kOpenPlayPumpInterval(2);
 constexpr std::chrono::milliseconds kOpenPlayCloseDrainTimeout(2000);
 constexpr NMUInt32 kMaxLoopbackStaleCallbacks = 1;
 constexpr NMUInt32 kMaxReentrantStaleCallbacks = 2;
+
+std::uint16_t ChooseAvailableLoopbackPort()
+{
+#if defined(_WIN32)
+    // This helper also runs before OpenPlay is loaded in an isolated test.
+    struct SocketRuntime
+    {
+        WSADATA data{};
+        int status = WSAStartup(MAKEWORD(2, 2), &data);
+        ~SocketRuntime() { if (status == 0) WSACleanup(); }
+    } runtime;
+    REQUIRE(runtime.status == 0);
+    using TestSocket = SOCKET;
+    constexpr TestSocket invalid = INVALID_SOCKET;
+#else
+    using TestSocket = int;
+    constexpr TestSocket invalid = -1;
+#endif
+    struct SocketPair
+    {
+        TestSocket tcp;
+        TestSocket udp;
+        ~SocketPair()
+        {
+            for (const auto socket : {tcp, udp})
+            {
+                if (socket != invalid)
+                {
+#if defined(_WIN32)
+                    closesocket(socket);
+#else
+                    close(socket);
+#endif
+                }
+            }
+        }
+    };
+
+    // Ask the OS for an available TCP port, then prove that UDP can bind the
+    // same port while TCP is still bound. Windows exclusions differ by protocol.
+    // These are fixture probes only; no failed OpenPlay operation is retried.
+    for (int probe = 0; probe < 64; ++probe)
+    {
+        SocketPair sockets{socket(AF_INET, SOCK_STREAM, IPPROTO_TCP),
+                           socket(AF_INET, SOCK_DGRAM, IPPROTO_UDP)};
+        REQUIRE(sockets.tcp != invalid);
+        REQUIRE(sockets.udp != invalid);
+#if defined(_WIN32)
+        const int exclusive = 1;
+        for (const auto socket : {sockets.tcp, sockets.udp})
+            REQUIRE(setsockopt(socket, SOL_SOCKET, SO_EXCLUSIVEADDRUSE,
+                              reinterpret_cast<const char*>(&exclusive), sizeof(exclusive)) == 0);
+        int length = sizeof(sockaddr_in);
+#else
+        socklen_t length = sizeof(sockaddr_in);
+#endif
+        sockaddr_in address{};
+        address.sin_family = AF_INET;
+        address.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+        REQUIRE(bind(sockets.tcp, reinterpret_cast<const sockaddr*>(&address), sizeof(address)) == 0);
+        REQUIRE(getsockname(sockets.tcp, reinterpret_cast<sockaddr*>(&address), &length) == 0);
+        const auto port = ntohs(address.sin_port);
+        REQUIRE(port != 0);
+        const int udp_result = bind(sockets.udp, reinterpret_cast<const sockaddr*>(&address), sizeof(address));
+        if (udp_result == 0)
+            return port;
+#if defined(_WIN32)
+        const int error = WSAGetLastError();
+        const bool unavailable = error == WSAEADDRINUSE || error == WSAEACCES;
+#else
+        const int error = errno;
+        const bool unavailable = error == EADDRINUSE || error == EACCES;
+#endif
+        CAPTURE(port, error);
+        REQUIRE(unavailable);
+    }
+    FAIL("No OS-selected loopback port was available for both TCP and UDP");
+    return 0;
+}
 
 struct EndpointEvents
 {
@@ -1147,8 +1227,8 @@ TEST_CASE("OpenPlay defers receive EOF callbacks until the notifier is released"
     static ListenerContext listener_context{&listener_events, &accepted_events};
     ResetEvents(listener_events);
     ResetEvents(accepted_events);
-    const auto port = openplay::tests::PortForAttempt(
-        openplay::tests::BuildPortSeed("openplay_deferred_eof"), 0);
+    const auto port = ChooseAvailableLoopbackPort();
+    CAPTURE(port);
 
     PConfigRef config = nullptr;
     REQUIRE(CreateIPConfig(port, nullptr, &config, kNMStreamMode, false) == kNMNoError);
@@ -1221,13 +1301,10 @@ TEST_CASE("OpenPlay accepts Windows socket handles above the POSIX select limit"
           "[integration][openplay][network][windows-handles]")
 {
     const ScopedLoopbackMode loopback("1");
-    const auto port = openplay::tests::PortForAttempt(
-        openplay::tests::BuildPortSeed("openplay_windows_high_handles"), 0);
-
     // Initialize the normal OpenPlay module before reserving handles, so lazy
     // DLL loading cannot release low file handles during the measured setup.
     PConfigRef config = nullptr;
-    REQUIRE(CreateIPConfig(port, nullptr, &config) == kNMNoError);
+    REQUIRE(CreateIPConfig(0, nullptr, &config) == kNMNoError);
     REQUIRE(ProtocolDisposeConfig(config) == kNMNoError);
 
     struct SocketReservations
@@ -1258,6 +1335,8 @@ TEST_CASE("OpenPlay accepts Windows socket handles above the POSIX select limit"
     CAPTURE(held.sockets.size(), consecutive_high);
     REQUIRE(consecutive_high == 16);
 
+    const auto port = ChooseAvailableLoopbackPort();
+    CAPTURE(port);
     const auto result = RunLoopbackAttempt(port);
     INFO(result.detail);
     REQUIRE(result.success);

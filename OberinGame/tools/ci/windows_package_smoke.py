@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Start the shipped Windows Release server in a disposable local world."""
 import argparse
+import errno
 import http.client
 import json
 import os
@@ -14,10 +15,24 @@ import time
 READY_MARKER = b"Network initialization complete after"
 
 
-def free_port():
-    with socket.socket() as endpoint:
-        endpoint.bind(("127.0.0.1", 0))
-        return endpoint.getsockname()[1]
+def free_port(*, gameplay=False):
+    # Windows can reserve different port ranges for TCP and UDP. Pick a
+    # compatible test fixture before starting the server exactly once.
+    for _ in range(32):
+        with socket.socket() as endpoint:
+            endpoint.bind(("127.0.0.1", 0))
+            port = endpoint.getsockname()[1]
+            if gameplay:
+                with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as udp:
+                    try:
+                        udp.bind(("127.0.0.1", port))
+                    except OSError as error:
+                        if error.errno not in (errno.EACCES, errno.EADDRINUSE) and getattr(
+                                error, "winerror", None) not in (10013, 10048):
+                            raise
+                        continue
+            return port
+    raise RuntimeError("No shared TCP and UDP port available for the test world")
 
 
 def server_environment(world, game_port, http_port):
@@ -105,7 +120,7 @@ def smoke(package, timeout=90, settle_seconds=15):
         root = Path(temporary)
         world = root / "Test World"
         world.mkdir()
-        game_port = free_port()
+        game_port = free_port(gameplay=True)
         http_port = free_port()
         while http_port == game_port:
             http_port = free_port()

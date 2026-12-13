@@ -231,6 +231,8 @@ Add `--headless` for a server without a display, or `--variant release` to launc
 
 ### Direct CMake builds
 
+On Windows, the [PowerShell instructions](#windows) above run the full build for you. For direct CMake configuration in that same shell, add `-DVCPKG_TARGET_TRIPLET=x64-windows-static-md -DOBERIN_REQUIRE_CURL=ON` to each **configure** command below. The triplet must match the installed curl library. If an earlier configuration cached a different triplet, reconfigure with `--fresh`.
+
 From `OberinGame/`, build both Debug applications:
 
 ```sh

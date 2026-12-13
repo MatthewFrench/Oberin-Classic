@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
-from unittest.mock import Mock, patch
+from unittest.mock import MagicMock, Mock, patch
 
 SPEC = importlib.util.spec_from_file_location("windows_package_smoke", Path(__file__).parents[1] / "ci/windows_package_smoke.py")
 smoke = importlib.util.module_from_spec(SPEC)
@@ -14,6 +14,15 @@ SPEC.loader.exec_module(smoke)
 
 
 class WindowsPackageSmokeTests(unittest.TestCase):
+    def test_gameplay_fixture_checks_both_transports_before_launch(self):
+        tcp, reserved, other, available = [MagicMock() for _ in range(4)]
+        tcp.__enter__.return_value.getsockname.return_value = ("127.0.0.1", 50100)
+        other.__enter__.return_value.getsockname.return_value = ("127.0.0.1", 50300)
+        reserved.__enter__.return_value.bind.side_effect = PermissionError(smoke.errno.EACCES, "reserved")
+        with patch.object(smoke.socket, "socket", side_effect=[tcp, reserved, other, available]):
+            self.assertEqual(smoke.free_port(gameplay=True), 50300)
+        available.__enter__.return_value.bind.assert_called_once_with(("127.0.0.1", 50300))
+
     def clock(self):
         now = [0.0]
         stack = ExitStack()
