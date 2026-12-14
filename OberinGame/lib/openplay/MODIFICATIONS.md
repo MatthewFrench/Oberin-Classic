@@ -97,3 +97,9 @@ Prepared this source record and removed the unused Rendezvous module from the co
 Kept full Windows socket handles when building the Winsock readiness sets. Deferred disconnect callbacks now honor the same notifier lock as other endpoint events.
 
 - Changed `Source/OPNetModules/Posix/TCP_IP/tcp_module_communication.cpp`
+
+### 2026-12-13
+
+Updated Windows automatic port selection to request TCP first and bind UDP to the same port. Bounded the search for a usable pair, release discarded sockets and report the final startup error.
+
+- Changed `Source/OPNetModules/Posix/TCP_IP/tcp_module_communication.cpp`
