@@ -13,6 +13,23 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  membership:
+    if: github.repository == 'MatthewFrench/Oberin-Classic' && github.event.repository.private == false && github.ref == 'refs/heads/main' && vars.APPLE_MEMBERSHIP_REMINDER != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Remind the owner to check Apple Developer membership
+        env:
+          GH_TOKEN: ${{ github.token }}
+          APPLE_MEMBERSHIP_REMINDER: ${{ vars.APPLE_MEMBERSHIP_REMINDER }}
+        run: python3 OberinGame/tools/ci/certificate_renewal.py membership --apply
+
   inspect:
     if: github.repository == 'MatthewFrench/Oberin-Classic' && github.event.repository.private == false && github.ref == 'refs/heads/main'
     runs-on: macos-26

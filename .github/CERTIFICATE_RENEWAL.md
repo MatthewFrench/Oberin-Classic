@@ -8,6 +8,12 @@ A separate Ubuntu job has permission to maintain one GitHub issue. The first iss
 
 When a public release replaces all certificates that were within the renewal window, the workflow closes the issue. It reuses that issue for future renewals. Failed downloads, invalid signatures, missing release files or stale reports fail the workflow without changing the issue. Check the failed Actions run if the inspection cannot complete.
 
+## Apple Developer membership reminder
+
+The same weekly workflow runs a separate GitHub-only reminder when the repository variable `APPLE_MEMBERSHIP_REMINDER` is set. Choose a reminder date about one month before renewal, in `MM-DD` format. The first run in the 28 days starting on that reminder date creates one public maintenance issue assigned to the repository owner. Check [GitHub notification settings](https://github.com/settings/notifications) for how to receive assignment notifications. Closing the issue acknowledges it for that year.
+
+This reminder uses no Apple credentials. Check [Apple Developer membership](https://developer.apple.com/account/) to confirm actual renewal. If the renewal moves, update the reminder date. Clear the variable to turn this reminder off. The signing certificate check continues independently.
+
 ## Renewing the CI signing identity
 
 1. Create or renew the Developer ID Application signing identity in the Apple Developer account.
@@ -30,8 +36,8 @@ The second command requires GitHub CLI for read-only issue lookup and prints its
 
 ## Limits
 
-This is a weekly check of published applications. A certificate stored in CI can change before the next public release exposes it. Apple membership renewal, expired notarization API credentials, certificate revocation and pending Apple agreements are outside this monitor's scope. Regular release rehearsals check those dependencies.
+This is a weekly check of published applications. A certificate stored in CI can change before the next public release exposes it. The workflow cannot detect whether Apple membership actually renewed, whether an API key expired or whether Apple requires a new agreement. Regular release rehearsals check those dependencies.
 
-GitHub can delay scheduled jobs and disables schedules on public repositories after 60 days without repository activity. Manual runs remain available. A separate calendar reminder is useful when the project is quiet. This workflow consumes ordinary public-runner compute and retains a small public report for seven days.
+GitHub can delay scheduled jobs and disables schedules on public repositories after 60 days without repository activity. Manual runs remain available. This workflow consumes ordinary public-runner compute and retains a small public report for seven days.
 
 [GitHub's schedule behavior](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) and [Apple's Developer ID certificate guidance](https://developer.apple.com/help/account/certificates/create-developer-id-certificates/) describe these limits.

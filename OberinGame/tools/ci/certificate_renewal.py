@@ -210,6 +210,49 @@ def notify_milestone(number, report, phase):
     github(endpoint, "--method", "POST", "--input", "-", payload={"body": body})
 
 
+def require_upstream_workflow():
+    if (os.environ.get("GITHUB_REPOSITORY") != UPSTREAM or os.environ.get("GITHUB_REF") != "refs/heads/main"
+            or os.environ.get("GITHUB_EVENT_NAME") not in ("schedule", "workflow_dispatch")):
+        raise ValueError("Issue writes require the upstream scheduled or manual main workflow")
+
+
+def membership_reminder(*, apply=False):
+    """Notify once in the annual reminder window, without querying Apple."""
+    month_day = os.environ.get("APPLE_MEMBERSHIP_REMINDER", "")
+    if not re.fullmatch(r"[0-9]{2}-[0-9]{2}", month_day):
+        raise ValueError("Set APPLE_MEMBERSHIP_REMINDER to an annual MM-DD reminder date")
+    # A non-leap year ensures the reminder works every year.
+    start = datetime.strptime("2001-" + month_day, "%Y-%m-%d").date()
+    today = utc_now().date()
+    start = start.replace(year=today.year)
+    if today < start:
+        start = start.replace(year=today.year - 1)
+    if today - start >= timedelta(days=28):
+        return "Outside the Apple membership reminder window"
+
+    marker = f"<!-- oberin-membership-check:{start.year} -->"
+    endpoint = f"repos/{UPSTREAM}/issues"
+    pages = github(endpoint + "?state=all&creator=github-actions%5Bbot%5D&per_page=100",
+                   "--paginate", "--slurp")
+    if any(not issue.get("pull_request") and issue.get("user", {}).get("login") == "github-actions[bot]"
+           and (issue.get("body") or "").startswith(marker) for page in pages for issue in page):
+        return "Apple membership reminder already issued this year"
+    if not apply:
+        return "Would assign an Apple membership reminder to the repository owner"
+    require_upstream_workflow()
+    owner = UPSTREAM.split("/")[0]
+    issue = github(endpoint, "--method", "POST", "--input", "-", payload={
+        "title": "Check Apple Developer Program renewal for Mac releases",
+        "body": marker + "\n\nPlease check [Apple Developer membership](https://developer.apple.com/account/) "
+                "and confirm renewal is on track for Mac releases. Close this reminder when checked. "
+                "Keep account and billing details private.",
+        "assignees": [owner],
+    })
+    if not any(person.get("login") == owner for person in issue.get("assignees", [])):
+        raise RuntimeError("Membership issue created but GitHub did not confirm assignment")
+    return "Apple membership reminder assigned to the repository owner"
+
+
 def sync_issue(report, *, apply=False):
     validate_report(report)
     phase = renewal_phase(report)
@@ -239,9 +282,7 @@ def sync_issue(report, *, apply=False):
         payload["state_reason"] = "completed" if state == "closed" else "reopened"
     if not apply:
         return "Would " + ("create" if not issue else "update") + " the renewal issue (" + state + ")"
-    if (os.environ.get("GITHUB_REPOSITORY") != UPSTREAM or os.environ.get("GITHUB_REF") != "refs/heads/main"
-            or os.environ.get("GITHUB_EVENT_NAME") not in ("schedule", "workflow_dispatch")):
-        raise ValueError("Issue writes require the upstream scheduled or manual main workflow")
+    require_upstream_workflow()
     if issue and state == "open" and issue.get("state") == "open":
         # Comment first. If the following update fails, the next run can find
         # this notice and retry the update without notifying subscribers twice.
@@ -258,6 +299,8 @@ def main():
     sync = actions.add_parser("sync-issue")
     sync.add_argument("--report", type=Path, required=True)
     sync.add_argument("--apply", action="store_true", help="Write the tracking issue from the upstream workflow")
+    membership = actions.add_parser("membership")
+    membership.add_argument("--apply", action="store_true", help="Assign the annual GitHub reminder when due")
     args = parser.parse_args()
     if args.action == "inspect":
         report = inspect_release()
@@ -266,6 +309,8 @@ def main():
         expires = min(timestamp(asset["expires_at"]) for asset in report["assets"])
         print("Verified four public Mac certificates. Earliest expiry " + expires.isoformat())
         print("Renewal phase " + renewal_phase(report))
+    elif args.action == "membership":
+        print(membership_reminder(apply=args.apply))
     else:
         print(sync_issue(json.loads(args.report.read_text()), apply=args.apply))
 

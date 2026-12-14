@@ -231,5 +231,65 @@ class CertificateRenewalTests(unittest.TestCase):
             self.assertFalse(any("security" in c or "--sign" in c for c in commands))
 
 
+class MembershipReminderTests(unittest.TestCase):
+    def configure(self, day, reminder="03-01", **extra):
+        today = datetime.fromisoformat(day).replace(tzinfo=timezone.utc)
+        env = dict(APPLE_MEMBERSHIP_REMINDER=reminder, GITHUB_EVENT_NAME="schedule",
+                   GITHUB_REPOSITORY=monitor.UPSTREAM, GITHUB_REF="refs/heads/main")
+        env.update(extra)
+        self.enterContext(patch.dict(os.environ, env, clear=True))
+        self.enterContext(patch.object(monitor, "utc_now", return_value=today))
+        return self.enterContext(patch.object(monitor, "github"))
+
+    def test_no_activity_outside_window(self):
+        for day in ("2027-02-28", "2027-03-29"):
+            with self.subTest(day=day):
+                api = self.configure(day)
+                self.assertIn("Outside", monitor.membership_reminder(apply=True))
+                api.assert_not_called()
+
+    def test_date_parsing_is_strict_and_supports_annual_schedule(self):
+        for reminder in ("02-29", "20-00", "2027-02-10", "03-01\ninvalid", ""):
+            with self.subTest(reminder=reminder):
+                api = self.configure("2027-03-01", reminder)
+                with self.assertRaises(ValueError):
+                    monitor.membership_reminder(apply=True)
+                api.assert_not_called()
+
+    def test_one_owner_assignment_without_renewal_details(self):
+        for day in ("2027-03-01", "2027-03-28"):
+            with self.subTest(day=day):
+                api = self.configure(day)
+                api.side_effect = [[[]], {"assignees": [{"login": "MatthewFrench"}]}]
+                self.assertIn("assigned", monitor.membership_reminder(apply=True))
+                self.assertEqual(api.call_count, 2)
+                payload = api.call_args.kwargs["payload"]
+                self.assertEqual(["MatthewFrench"], payload["assignees"])
+                self.assertIn("oberin-membership-check:2027", payload["body"])
+                self.assertNotIn("03-01", payload["body"])
+                self.assertNotIn("@", payload["body"])
+
+    def test_closed_issue_prevents_repeats_across_new_year(self):
+        api = self.configure("2028-01-01", "12-15")
+        api.return_value = [[], [dict(user={"login": "github-actions[bot]"}, state="closed",
+                                      body="<!-- oberin-membership-check:2027 -->")]]
+        self.assertIn("already issued", monitor.membership_reminder(apply=True))
+        self.assertEqual(api.call_count, 1)
+
+    def test_dry_run_and_fork_never_write(self):
+        api = self.configure("2027-03-04", GITHUB_REPOSITORY="example/fork")
+        api.return_value = [[]]
+        self.assertIn("Would assign", monitor.membership_reminder())
+        with self.assertRaisesRegex(ValueError, "upstream"):
+            monitor.membership_reminder(apply=True)
+        self.assertTrue(all("--method" not in call.args for call in api.call_args_list))
+
+    def test_unconfirmed_assignment_raises_an_error(self):
+        api = self.configure("2027-03-02")
+        api.side_effect = [[[]], {"assignees": []}]
+        with self.assertRaisesRegex(RuntimeError, "assignment"):
+            monitor.membership_reminder(apply=True)
+
+
 if __name__ == "__main__":
     unittest.main()
