@@ -473,6 +473,7 @@ static NMErr _create_sockets(op_socket_t *sockets, word required_port, NMBoolean
 	for (int attempt = 0; attempt < attemptLimit; ++attempt)
 	{
 		attempts = attempt + 1;
+		lastPort = required_port;
 		failedOperation = firstType == _stream_socket ? "TCP socket" : "UDP socket";
 		const op_socket_t first = socket(PF_INET, socketTypes[firstType], 0);
 		if (first == INVALID_SOCKET)

@@ -121,9 +121,12 @@ def smoke(package, timeout=90, settle_seconds=15):
         world = root / "Test World"
         world.mkdir()
         game_port = free_port(gameplay=True)
-        http_port = free_port()
-        while http_port == game_port:
+        for _ in range(32):
             http_port = free_port()
+            if http_port != game_port:
+                break
+        else:
+            raise RuntimeError("No distinct account-service port available for the test world")
         log = root / "server-startup.log"
         environment = server_environment(world, game_port, http_port)
         with log.open("wb") as output:
@@ -140,14 +143,37 @@ def smoke(package, timeout=90, settle_seconds=15):
                 stop(process)
 
 
+def smoke_series(package, timeout=90, settle_seconds=15, starts=1):
+    """Require every independent startup to succeed; never retry a failure."""
+    if type(starts) is not int or not 1 <= starts <= 20:
+        raise ValueError("Use between 1 and 20 independent startups")
+    if not 0 < settle_seconds < timeout <= 300:
+        raise ValueError("Use a positive settle time shorter than the startup timeout, at most 300 seconds")
+    results = []
+    for index in range(starts):
+        # Exercise startup races repeatedly, keeping the full readiness hold
+        # on the last run. Each smoke() owns a fresh world and cleans it up.
+        steady = settle_seconds if index == starts - 1 else min(2, settle_seconds)
+        print(f"Checking packaged Windows server startup {index + 1}/{starts}...", flush=True)
+        try:
+            results.append(smoke(package, timeout, steady))
+        except (ValueError, RuntimeError, OSError) as error:
+            raise RuntimeError(f"Packaged Windows server startup {index + 1}/{starts} failed: {error}") from None
+    if starts == 1:
+        return results[0]
+    return dict(passed=True, starts=starts, results=results)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--packages", type=Path, required=True, help="Folder containing Oberin Server")
     parser.add_argument("--report", type=Path)
     parser.add_argument("--timeout", type=float, default=90)
     parser.add_argument("--settle-seconds", type=float, default=15)
+    parser.add_argument("--starts", type=int, default=1,
+                        help="Independent fresh-world starts (1–20). Earlier runs hold readiness for at most 2 seconds.")
     args = parser.parse_args()
-    result = smoke(args.packages, args.timeout, args.settle_seconds)
+    result = smoke_series(args.packages, args.timeout, args.settle_seconds, args.starts)
     if args.report:
         args.report.parent.mkdir(parents=True, exist_ok=True)
         args.report.write_text(json.dumps(result, indent=2) + "\n")

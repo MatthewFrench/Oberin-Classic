@@ -100,6 +100,6 @@ Kept full Windows socket handles when building the Winsock readiness sets. Defer
 
 ### 2026-12-13
 
-Updated Windows automatic port selection to request TCP first and bind UDP to the same port. Bounded the search for a usable pair, release discarded sockets and report the final startup error.
+Updated Windows automatic port selection to request TCP first and bind UDP to the same port. Bounded the search for a usable pair, closed discarded sockets and added diagnostics for failed startup.
 
 - Changed `Source/OPNetModules/Posix/TCP_IP/tcp_module_communication.cpp`

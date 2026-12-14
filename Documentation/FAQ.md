@@ -28,7 +28,7 @@ Quit the earlier client completely before opening the new one. If the earlier ap
 
 ## Why does Start Local World.cmd close or stop during startup on Windows?
 
-**Blank window and exit code `-1073740791` on v0.1.26?** We reproduced a Windows networking startup failure with that symptom. Download a newer matching client and server together. Extract each into a fresh folder. Your saved world stays in place.
+**Blank window and exit code `-1073740791` on v0.1.26 or v0.1.27?** We reproduced two Windows networking startup failures with that symptom. Use a matching client and server from v0.1.28 or later. Extract each into a fresh folder. Your saved world stays in place.
 
 Starting with **v0.1.26**, the launcher checks for essential package files, saves server output and keeps early exits or errors visible.
 
