@@ -29,6 +29,10 @@ Use Extract All on the Windows Server ZIP before opening Start Local World.cmd.
 Keep Oberin Server.exe, every DLL, resources and subfolders together. Quit any
 other Oberin Server first. Leave the launcher's console open while playing.
 
+If v0.1.26 or v0.1.27 stopped with a blank window and exit code -1073740791,
+update both the client and server to v0.1.28 or later. Extract each into a new
+folder to avoid reusing an old networking module.
+
 Starting with v0.1.26, the launcher reports missing package files and keeps
 early exits or errors visible. Note its error and exit code. Paste this path
 into File Explorer's address bar and open the log with Notepad.

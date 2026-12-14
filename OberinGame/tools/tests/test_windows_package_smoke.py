@@ -14,6 +14,79 @@ SPEC.loader.exec_module(smoke)
 
 
 class WindowsPackageSmokeTests(unittest.TestCase):
+    def test_five_starts_require_all_results_and_keep_the_final_hold(self):
+        with patch.object(smoke, "smoke", return_value={"passed": True}) as run:
+            result = smoke.smoke_series(Path("package"), starts=5)
+        self.assertTrue(result["passed"])
+        self.assertEqual(result["starts"], 5)
+        self.assertEqual(len(result["results"]), 5)
+        self.assertEqual([call.args[2] for call in run.call_args_list], [2, 2, 2, 2, 15])
+        self.assertTrue(all(call.args[1] == 90 for call in run.call_args_list))
+
+    def test_series_stops_at_the_first_failed_start_without_retry(self):
+        for failure in range(5):
+            with self.subTest(failure=failure + 1), patch.object(smoke, "smoke", side_effect=
+                    [{"passed": True}] * failure + [RuntimeError("exit 0xC0000409")]) as run, \
+                    self.assertRaisesRegex(RuntimeError, f"startup {failure + 1}/5 failed: exit 0xC0000409"):
+                smoke.smoke_series(Path("package"), starts=5)
+            self.assertEqual(run.call_count, failure + 1)
+
+    def test_series_preserves_single_start_interface_and_bounds_run_count(self):
+        original = {"passed": True, "steady_seconds": 15}
+        with patch.object(smoke, "smoke", return_value=original) as run:
+            self.assertEqual(smoke.smoke_series(Path("package")), original)
+            run.assert_called_once_with(Path("package"), 90, 15)
+        for count in (0, -1, 21, 1.5, True):
+            with self.subTest(count=count), patch.object(smoke, "smoke") as run, self.assertRaises(ValueError):
+                smoke.smoke_series(Path("package"), starts=count)
+            run.assert_not_called()
+        for timeout, steady in ((1, 2), (301, 2), (90, 0), (90, float("nan"))):
+            with self.subTest(timeout=timeout, steady=steady), patch.object(smoke, "smoke") as run, self.assertRaises(ValueError):
+                smoke.smoke_series(Path("package"), timeout=timeout, settle_seconds=steady, starts=5)
+            run.assert_not_called()
+
+    def test_account_port_selection_is_bounded_before_launch(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            executable = root / "Oberin Server/Oberin Server.exe"
+            executable.parent.mkdir()
+            executable.write_bytes(b"fixture")
+            with patch.object(smoke.sys, "platform", "win32"), \
+                    patch.object(smoke, "free_port", return_value=50000) as ports, \
+                    patch.object(smoke.subprocess, "Popen") as launch, \
+                    self.assertRaisesRegex(RuntimeError, "distinct account-service port"):
+                smoke.smoke(root)
+            self.assertEqual(ports.call_count, 33)
+            launch.assert_not_called()
+
+    def test_series_uses_distinct_worlds_and_stops_each_process(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            executable = root / "Oberin Server/Oberin Server.exe"
+            executable.parent.mkdir()
+            executable.write_bytes(b"fixture")
+            worlds, processes = [], []
+            def launch(*args, **kwargs):
+                world = Path(kwargs["env"]["OBERIN_RUNTIME_SERVER_ROOT"])
+                self.assertTrue(world.is_dir())
+                self.assertEqual(list(world.iterdir()), [])
+                worlds.append(world)
+                (world / "CC Status").write_text("On\n")
+                process = Mock()
+                process.poll.return_value = None
+                processes.append(process)
+                return process
+            with patch.object(smoke.sys, "platform", "win32"), \
+                    patch.object(smoke, "free_port", side_effect=range(50000, 50010)), \
+                    patch.object(smoke.subprocess, "Popen", side_effect=launch), \
+                    patch.object(smoke, "wait_until_ready", return_value={"passed": True}):
+                smoke.smoke_series(root, starts=5)
+            self.assertEqual(len(set(worlds)), 5)
+            self.assertTrue(all(not world.exists() for world in worlds))
+            for process in processes:
+                process.terminate.assert_called_once()
+                process.wait.assert_called_once_with(timeout=10)
+
     def test_gameplay_fixture_checks_both_transports_before_launch(self):
         tcp, reserved, other, available = [MagicMock() for _ in range(4)]
         tcp.__enter__.return_value.getsockname.return_value = ("127.0.0.1", 50100)

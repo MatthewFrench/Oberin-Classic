@@ -108,7 +108,7 @@ def main():
             run(sys.executable, "tools/ci/packaged_playtest.py")
         elif release and sys.platform == "win32":
             run(sys.executable, "tools/ci/windows_package_smoke.py",
-                "--packages", GAME.parent / "dist/release/windows-x86_64")
+                "--packages", GAME.parent / "dist/release/windows-x86_64", "--starts", "5")
 
 
 if __name__ == "__main__":

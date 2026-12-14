@@ -423,110 +423,118 @@ static int _lookup_machine(char *machine, unsigned short default_port, struct so
   return gotAddr;
 } /* _lookup_machine */
 
-//creates a datagram and stream socket on the same port - retries if necessary until success is achieved
+// Create a UDP/TCP pair on one local port. Keep rejected candidate ports bound
+// until the search completes so the OS can choose a different ephemeral port.
 static NMErr _create_sockets(op_socket_t *sockets, word required_port, NMBoolean active)
 {
-	NMErr status = kNMNoError;
-	struct sockaddr_in address;
-	posix_size_type size = sizeof(address);
-	int opt = true;
-
 	DEBUG_ENTRY_EXIT("_create_sockets");
 
-	op_socket_t datagramSockets[64]; //if we dont get it in 64 tries, we dont deserve to get it...
-	op_socket_t streamSocket;
-	long counter = 0;
+	constexpr int maxAttempts = 64;
+	op_socket_t reservedSockets[maxAttempts];
+	int reservedCount = 0;
+	int attempts = 0;
+	int lastError = 0;
+	word lastPort = required_port;
+	const char* failedOperation = "socket";
+	NMErr status = kNMOpenFailedErr;
+	sockets[_datagram_socket] = INVALID_SOCKET;
+	sockets[_stream_socket] = INVALID_SOCKET;
 
-	while (true)
+	// Windows can reserve TCP ports independently of UDP. Let TCP select an
+	// ephemeral port, then check UDP, instead of starting with a UDP-only port
+	// that may be excluded for TCP. Fixed ports and POSIX retain UDP-first order.
+	int firstType = _datagram_socket;
+#ifdef OP_API_NETWORK_WINSOCK
+	if (required_port == 0)
+		firstType = _stream_socket;
+#endif
+	const int secondType = firstType == _datagram_socket ? _stream_socket : _datagram_socket;
+	const int socketTypes[NUMBER_OF_SOCKETS] = {SOCK_DGRAM, SOCK_STREAM};
+	const int attemptLimit = required_port ? 1 : maxAttempts;
+	const int opt = true;
+	const auto configureSocket = [&](op_socket_t socket, int type) {
+		// Preserve the existing reuse and listener latency options.
+		if (required_port || type == _stream_socket)
+		{
+			const int result = setsockopt(socket, SOL_SOCKET, SO_REUSEADDR,
+				(const char*)&opt, sizeof(opt));
+			DEBUG_NETWORK_API("setsockopt for reuse address", result);
+			(void)result;
+		}
+		if (!active && type == _stream_socket)
+		{
+			const int result = setsockopt(socket, IPPROTO_TCP, TCP_NODELAY,
+				(const char*)&opt, sizeof(opt));
+			DEBUG_NETWORK_API("setsockopt for no delay", result);
+			(void)result;
+		}
+	};
+
+	for (int attempt = 0; attempt < attemptLimit; ++attempt)
 	{
-		//make a datagram socket, bind it to any port, and try to make a stream socket on that port.
-		//if we don't get the same port, leave it bound for now and move to the next (otherwise we might get same one repeatedly)
-		datagramSockets[counter] = socket(PF_INET,SOCK_DGRAM,0);
-		op_assert(datagramSockets[counter] != INVALID_SOCKET);
+		attempts = attempt + 1;
+		lastPort = required_port;
+		failedOperation = firstType == _stream_socket ? "TCP socket" : "UDP socket";
+		const op_socket_t first = socket(PF_INET, socketTypes[firstType], 0);
+		if (first == INVALID_SOCKET)
+		{
+			lastError = op_errno;
+			break;
+		}
+		reservedSockets[reservedCount++] = first;
+		configureSocket(first, firstType);
 
+		sockaddr_in address = {};
 		address.sin_family = AF_INET;
 		address.sin_addr.s_addr = tcp_local_bind_address();
 		address.sin_port = htons(required_port);
-
-		//so we can bind to it even if its just been used
-		if (required_port)
+		failedOperation = firstType == _stream_socket ? "TCP bind" : "UDP bind";
+		if (bind(first, (sockaddr*)&address, sizeof(address)) != 0)
 		{
-			status = setsockopt(datagramSockets[counter], SOL_SOCKET, SO_REUSEADDR,(char*)&opt, sizeof(opt));
-			if (status != 0)
-			{
-				DEBUG_NETWORK_API("setsockopt for reuse address", status);
-			}
+			lastError = op_errno;
+			continue;
 		}
-
-		status = bind(datagramSockets[counter],(sockaddr*)&address,sizeof(address));
-		if (!status)
+		posix_size_type size = sizeof(address);
+		failedOperation = "getsockname";
+		if (getsockname(first, (sockaddr*)&address, &size) != 0)
 		{
-			status = getsockname(datagramSockets[counter], (sockaddr*) &address, &size);
-			if (!status)
-			{
-				DEBUG_PRINT("bound a datagram socket to port %d; trying stream",ntohs(address.sin_port));
-				//weve got a bound datagram socket and its port - now try making a stream socket on the same one
-				streamSocket = socket(PF_INET,SOCK_STREAM,0);
-				op_assert(streamSocket != INVALID_SOCKET);
-
-				//so we can bind to it even if its just been used
-				status = setsockopt(streamSocket, SOL_SOCKET, SO_REUSEADDR,(char*)&opt, sizeof(opt));
-				if (status != 0)
-				{
-					DEBUG_NETWORK_API("setsockopt for reuse address", status);
-				}
-
-				//why is this only done when not active? just curious...
-				if (!active)
-				{
-					/* set no delay */
-					status = setsockopt(streamSocket, IPPROTO_TCP, TCP_NODELAY,(char*)&opt, sizeof(opt));
-					DEBUG_NETWORK_API("setsockopt for no delay", status);
-				}
-
-				//port is already correct from our getsockname call
-				address.sin_family = AF_INET;
-				address.sin_addr.s_addr = tcp_local_bind_address();
-
-				status = bind(streamSocket,(sockaddr*)&address,sizeof(address));
-				if (!status)
-				{
-					DEBUG_PRINT("bind worked for stream");
-					//success! return these two sockets
-					sockets[_datagram_socket] = datagramSockets[counter];
-					sockets[_stream_socket] = streamSocket;
-					//decrement our counter so this most recent one isnt destroyed
-					counter--;
-					break;
-				}
-				//if bind failed, kill the stream socket. we only use one of those at once
-				else
-				{
-					DEBUG_NETWORK_API("bind for stream endpoint",status);
-					close(streamSocket);
-				}
-			}
+			lastError = op_errno;
+			continue;
 		}
-		//if we required a certain port and didnt get it, we fail
-		if (required_port)
+		lastPort = ntohs(address.sin_port);
+
+		failedOperation = secondType == _stream_socket ? "TCP socket" : "UDP socket";
+		const op_socket_t second = socket(PF_INET, socketTypes[secondType], 0);
+		if (second == INVALID_SOCKET)
+		{
+			lastError = op_errno;
 			break;
-
-		if (counter > 63)
-			break; //cry uncle if it goes this far
-
-		//well, that one didnt work. increment the counter and try again
-		counter++;
+		}
+		configureSocket(second, secondType);
+		failedOperation = secondType == _stream_socket ? "TCP bind" : "UDP bind";
+		if (bind(second, (sockaddr*)&address, sizeof(address)) == 0)
+		{
+			sockets[firstType] = first;
+			sockets[secondType] = second;
+			reservedSockets[reservedCount - 1] = INVALID_SOCKET;
+			status = kNMNoError;
+			break;
+		}
+		lastError = op_errno;
+		close(second);
 	}
 
-	//cleanup time - go backwards through our array, closing down all the sockets we made
-	while (counter > 0)
+	for (int index = 0; index < reservedCount; ++index)
 	{
-		close(datagramSockets[counter]);
-		counter--;
+		if (reservedSockets[index] != INVALID_SOCKET)
+			close(reservedSockets[index]);
 	}
-
-	if (status == -1)
-		status = kNMOpenFailedErr;
+	if (status != kNMNoError)
+	{
+		LOG_ERROR("OpenPlay could not allocate a local TCP/UDP socket pair: "
+			"operation=%s port=%u attempts=%d OS_error=%d",
+			failedOperation, (unsigned int)lastPort, attempts, lastError);
+	}
 	return status;
 }
 
