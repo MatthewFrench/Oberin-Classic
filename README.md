@@ -4,7 +4,7 @@
 
 Oberin is an online fantasy role-playing game created by David M. Bourg and Glenn Seemann. Choose a Fighter, Ranger, Rogue, Wizard, Cleric or Druid, explore the world, battle creatures, craft items and trade with other players.
 
-[Play](Documentation/FIRST_STEPS.md) · [FAQ](Documentation/FAQ.md) · [Build](BUILDING.md) · [Host a server](HOSTING.md) · [Contribute](CONTRIBUTING.md)
+[Play](Documentation/FIRST_STEPS.md) · [Community servers](#community-servers) · [FAQ](Documentation/FAQ.md) · [Build](BUILDING.md) · [Host a server](HOSTING.md) · [Contribute](CONTRIBUTING.md)
 
 [oberin.io](https://oberin.io/) · [oberin.org](https://oberin.org/) · [oberin.net](https://oberin.net/) · [Join the Oberin Discord](https://discord.gg/JhkeSwHfcT)
 
@@ -16,14 +16,22 @@ This repository includes the native client, server and game resources. Build you
 
 ## Play without building
 
-The source code is licensed under AGPL-3.0. The [game assets](ASSETS_LICENSE.md) are available separately for noncommercial Oberin use. If downloads are not yet available, see the [build guide](BUILDING.md).
+Open the [latest release](https://github.com/MatthewFrench/Oberin-Classic/releases/latest) and choose the **Client** for Apple silicon Mac, Intel Mac, Windows x64 or Linux x86-64. Extract the whole folder. Game data, graphics, sound and fonts are included.
 
-Open [GitHub Releases](https://github.com/MatthewFrench/Oberin-Classic/releases) and choose the **Client** for Apple silicon Mac, Intel Mac, Windows x64 or Linux x86-64. Extract the whole folder. Game data, graphics, sound and fonts are included.
+**Signed and notarized for Mac.** Starting with v0.1.26, the official Mac client and server apps are signed with Developer ID and notarized by Apple. See the [FAQ](Documentation/FAQ.md) if you get a launch alert.
 
 - **Join a remote world.** Start the client, select **Other** and enter the address from your host.
 - **Play locally.** Also download the matching **Server** and use its [local world launcher](HOSTING.md#first-local-server). Leave **Local Server** selected in the client, then click **Create a Character**.
 
 See [Your first session](Documentation/FIRST_STEPS.md) for controls and account setup. The [release workflow](.github/CI.md) describes how packages are built and checked.
+
+## Community servers
+
+Looking for people to play with? Check [GitHub Discussions](https://github.com/MatthewFrench/Oberin-Classic/discussions) or the [Oberin Discord](https://discord.gg/JhkeSwHfcT). In the client, choose **Other** and enter the host’s game address.
+
+**Hosting an Oberin Classic world?** [Open an issue](https://github.com/MatthewFrench/Oberin-Classic/issues/new?template=community_server.yml), [start a discussion](https://github.com/MatthewFrench/Oberin-Classic/discussions/new?category=show-and-tell), or reach out on [Discord](https://discord.gg/JhkeSwHfcT). Share your server name, public game address, supported version, and how players can get an account. I’ll list your server here and on Discord so players can find it and join.
+
+If your world is invite-only, share a public contact method instead of the address. The [hosting guide](HOSTING.md) covers local play, private networks, port forwarding, and hosted servers.
 
 ## Get started
 

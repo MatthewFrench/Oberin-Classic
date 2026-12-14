@@ -669,6 +669,7 @@ void CleanupMultiSession(MultiSessionResources& session)
 {
     // Dispose host first so disconnect/terminate callbacks can still land
     // on connected clients before client teardown.
+    EmitTestProgress("multiclient cleanup begin phase=dispose_host");
     DisposeGame(&session.host_game);
 
     bool had_live_clients = false;
@@ -682,6 +683,7 @@ void CleanupMultiSession(MultiSessionResources& session)
     }
     if (had_live_clients)
     {
+        EmitTestProgress("multiclient cleanup begin phase=drain_clients");
         WaitForDrainQuiescence([&]() {
             bool drained_any = false;
             for (const auto game : session.client_games)
@@ -692,10 +694,12 @@ void CleanupMultiSession(MultiSessionResources& session)
         });
     }
 
-    for (auto& game : session.client_games)
+    for (std::size_t index = 0; index < session.client_games.size(); ++index)
     {
-        DisposeGame(&game);
+        EmitTestProgress("multiclient cleanup begin phase=dispose_client index=" + std::to_string(index));
+        DisposeGame(&session.client_games[index]);
     }
+    EmitTestProgress("multiclient cleanup begin phase=dispose_addresses");
     for (auto& address : session.client_addresses)
     {
         DisposeAddress(&address);
@@ -703,6 +707,7 @@ void CleanupMultiSession(MultiSessionResources& session)
     session.client_games.clear();
     session.client_addresses.clear();
     DisposeProtocolList(&session.protocol_list);
+    EmitTestProgress("multiclient cleanup complete");
 }
 
 std::string Summarize(const char* label, const MessageEventCounts& events)

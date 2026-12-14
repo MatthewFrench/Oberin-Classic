@@ -3026,7 +3026,11 @@ OSStatus nw_DoHost(void) // server
     
     if (status != noErr)
     {
-        // printf("NSpGame_Host returned error %d\n", status);
+        fprintf(stderr,
+                "Oberin could not start gameplay on TCP and UDP port %u (OpenPlay error %d). "
+                "Check whether another server is already using that port.\n",
+                (unsigned int)nw_GetConfiguredServerTcpPort(), (int)status);
+        fflush(stderr);
         if (theList != nil)
             NSpProtocolList_Dispose(theList);
         

@@ -1,0 +1,35 @@
+name: List a community server
+description: Share an Oberin Classic world in the README and on Discord.
+title: "[Server] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Include only details you want listed in the README and on Discord. Keep passwords, account files, and private addresses out of the listing.
+  - type: input
+    id: name
+    attributes:
+      label: Server name
+    validations:
+      required: true
+  - type: input
+    id: address
+    attributes:
+      label: Public game address or invitation contact
+      description: For a private world, give a public way to request an invitation instead.
+      placeholder: play.example.org
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Supported Oberin Classic client version
+    validations:
+      required: true
+  - type: textarea
+    id: joining
+    attributes:
+      label: How to join
+      description: Explain how to create an account or request access. Include any special rules, a website or a contact for updates.
+    validations:
+      required: true

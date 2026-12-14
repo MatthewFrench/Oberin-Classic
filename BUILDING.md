@@ -79,7 +79,7 @@ Use Terminal for the commands below. Architecture-specific and Xcode presets are
 
 Install Git and Python 3.12 with the `py` launcher. In the [Visual Studio installer](https://visualstudio.microsoft.com/downloads/), select **Desktop development with C++**, a Windows SDK, **C++ Clang compiler for Windows**, and **C++ CMake tools for Windows**.
 
-From PowerShell at the repository root, initialize the x64 compiler environment and install the same CMake and Ninja versions as [native CI](.github/workflows/native.yml). The tools and vcpkg checkout below stay under the ignored `.cache/` directory.
+From PowerShell at the repository root, initialize the x64 compiler environment and install the same CMake and Ninja versions as [native CI](.github/workflows/native.yml). The tools and vcpkg checkout below stay under the ignored `.cache/` directory. Use the same PowerShell session for both blocks. This path works without `just`.
 
 ```powershell
 $ErrorActionPreference = "Stop"
@@ -107,6 +107,7 @@ Install static curl with Windows Schannel using CI's pinned vcpkg revision. The 
 
 ```powershell
 $vcpkg = Join-Path $repo ".cache/windows-vcpkg"
+$env:VCPKG_ROOT = $vcpkg
 if (-not (Test-Path "$vcpkg/.git")) {
     git clone https://github.com/microsoft/vcpkg.git $vcpkg
     if ($LASTEXITCODE -ne 0) { throw "vcpkg clone failed" }
@@ -124,7 +125,7 @@ python OberinGame/tools/ci/native_ci.py --release
 if ($LASTEXITCODE -ne 0) { throw "Native validation failed" }
 ```
 
-The last command builds, tests and packages Debug and Release. Confirm that configuration reports `libcurl enabled via CMake package discovery`. These instructions target x64 and assume a fresh CMake build tree. CI obtains its compiler and Windows SDK from its runner image, so those versions may differ from your local Visual Studio installation.
+The last command builds, tests and packages Debug and Release. Confirm that configuration reports `libcurl enabled via CMake package discovery`. A server window opens briefly while the packaged server starts a temporary loopback world and checks both game and registration services. This test leaves your normal worlds alone. The Release folders are under `dist\release\windows-x86_64`. These instructions target x64 and assume a fresh CMake build tree.
 
 Repeat the developer-shell, `PATH`, compiler and toolchain environment setup in a new terminal. For the optional `just` shortcuts, install `Casey.Just` with `winget install --id Casey.Just --exact`. The launch helpers use `py -3`.
 
@@ -229,6 +230,8 @@ python3 OberinGame/tools/run_native.py client
 Add `--headless` for a server without a display, or `--variant release` to launch Release packages. Use `py -3` in place of `python3` on Windows.
 
 ### Direct CMake builds
+
+On Windows, the [PowerShell instructions](#windows) above run the full build for you. For direct CMake configuration in that same shell, add `-DVCPKG_TARGET_TRIPLET=x64-windows-static-md -DOBERIN_REQUIRE_CURL=ON` to each **configure** command below. The triplet must match the installed curl library. If an earlier configuration cached a different triplet, reconfigure with `--fresh`.
 
 From `OberinGame/`, build both Debug applications:
 

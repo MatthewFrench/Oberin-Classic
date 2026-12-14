@@ -33,7 +33,7 @@ A release includes the eight archives below and `SHA256SUMS.txt`, plus GitHub's 
 
 Each download extracts to one **Oberin Client** or **Oberin Server** directory. The checks cover architecture, matching client/server versions, bundled community fonts, game resources, libraries, launchers, license notices and absence of the test driver. Windows packages use static curl with Schannel and include the [redistributable Visual C++ runtime](https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files) from the selected toolchain. Mac packages use SDK curl. Mac verification checks signatures and external developer dependencies. Linux checks the compiled SDL desktop audio and video drivers.
 
-Release builds on macOS and Linux also launch six clients against a temporary local server. They verify new-world registration, the writable world files before first login, reconnection, restored saves and preservation of disabled registration. Every Release bundle is checked against the runtime asset hashes, including the full server settings and all 1,147 historical hall and container files for servers. Run `just playtest` after `just release` to include additional recovery drills. Windows uses the native test suite and ZIP checks.
+Release builds on macOS and Linux also launch six clients against a temporary local server. They verify new-world registration, the writable world files before first login, reconnection, restored saves and preservation of disabled registration. Every Release bundle is checked against the runtime asset hashes, including the full server settings and all 1,147 historical hall and container files for servers. Run `just playtest` after `just release` to include additional recovery drills. Windows also starts the packaged Release server with the native video driver in a disposable local world. The test checks that the server reaches gameplay, answers the account status request and stays running for at least 15 seconds.
 
 ## One-time signing setup
 
@@ -54,6 +54,8 @@ Release builds on macOS and Linux also launch six clients against a temporary lo
 | Apple Account | `APPLE_ID`, `APPLE_TEAM_ID` and an [app-specific password](https://support.apple.com/en-us/102654) stored as `APPLE_APP_SPECIFIC_PASSWORD`. Never use the account login password. |
 
 The signing jobs use a temporary keychain on each hosted Mac. They sign nested code and the app with hardened runtime and secure timestamps, submit each app to [Apple](https://developer.apple.com/documentation/security/notarizing-macos-software-before-distribution), staple its ticket, then extract the final archive and check signatures, tickets and Gatekeeper. Only successfully notarized Mac artifacts use the final download names. Missing secrets, rejected submissions and failed verification block publication. Windows applications are currently unsigned.
+
+The [weekly certificate check](CERTIFICATE_RENEWAL.md) inspects all four public Mac downloads and tracks renewal at 90, 30 and 7 days before expiry. It uses no signing credentials.
 
 ## Recovery and local checks
 

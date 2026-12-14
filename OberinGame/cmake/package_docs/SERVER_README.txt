@@ -23,11 +23,43 @@ in Finder on Mac or Open folder on Windows and Linux to see the active world.
 On Mac the launcher uses ~/Library/Application Support/Oberin/Local World.
 Opening the app directly uses ~/Library/Application Support/Oberin/Server.
 
+Windows startup troubleshooting
+--------------------------------
+Use Extract All on the Windows Server ZIP before opening Start Local World.cmd.
+Keep Oberin Server.exe, every DLL, resources and subfolders together. Quit any
+other Oberin Server first. Leave the launcher's console open while playing.
+
+Starting with v0.1.26, the launcher reports missing package files and keeps
+early exits or errors visible. Note its error and exit code. Paste this path
+into File Explorer's address bar and open the log with Notepad.
+
+  %LOCALAPPDATA%\Oberin\Local World startup.log
+
+The next launch replaces the startup log, so copy the relevant lines first.
+If startup reached application logging, another log may be available here.
+
+  %LOCALAPPDATA%\Oberin\Local World\Oberin Logs\Oberin Error Log
+
+Worlds and accounts are in %LOCALAPPDATA%\Oberin\Local World. Keep that folder
+when replacing or re-extracting the application. Release downloads already
+include the Visual C++ runtime.
+
+To report a failure, include your Windows version, ZIP filename, exit code and
+the last 20-30 lines around the error. Remove passwords, account details,
+player names, chat, IP addresses and personal folder names from that excerpt.
+Do not upload the whole world or Accounts folder.
+
 Mac launch alert
 ----------------
-If macOS cannot verify this app and you trust your download from the official
+Official Mac releases since v0.1.26 are signed with Developer ID and notarized.
+Extract the complete download before opening them. A normal first-open
+confirmation can still appear for a downloaded app. Start Local World.command
+is a separate shell script and may need its own approval. Check the filename
+in any alert. For an older unsigned app, get the current release first.
+
+If macOS cannot verify the file and you trust your download from the official
 release page, click Done. Open Apple menu > System Settings > Privacy & Security.
-Scroll to Security, find this app, click Open Anyway and confirm. The option
+Scroll to Security, find that file, click Open Anyway and confirm. The option
 normally appears for about an hour after the blocked attempt. Do not override
 a warning about damage or detected malware. See the illustrated FAQ at
 https://github.com/MatthewFrench/Oberin-Classic/blob/main/Documentation/FAQ.md
